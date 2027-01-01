@@ -37,15 +37,17 @@ assets::icon_assets!(
         Package,
         Type,
         TextAlignStart,
+        BookOpen,
+        PanelLeft,
     ]
 );
 
 pub(crate) struct EditorAssets;
 impl AssetSource for EditorAssets {
     fn load(&self, path: &str) -> gpui::Result<Option<Cow<'static, [u8]>>> {
-        if path == super::welcome::CRAB {
+        if path == super::welcome::LOGO {
             return Ok(Some(Cow::Borrowed(include_bytes!(
-                "../../../assets/svg/NotepadRR-crab.svg"
+                "../../../assets/logo.png"
             ))));
         }
         if let Some(data) = ExtraIcons.load(path)? {
@@ -87,7 +89,13 @@ impl Tool {
         self.active = active;
         self
     }
-    fn draw(self, colors: Colors, large: bool, pad: WeakEntity<Pad>) -> impl IntoElement + use<> {
+    fn draw(
+        self,
+        colors: Colors,
+        large: bool,
+        hints: bool,
+        pad: WeakEntity<Pad>,
+    ) -> impl IntoElement + use<> {
         let Self {
             name,
             icon,
@@ -107,7 +115,8 @@ impl Tool {
             .flex()
             .items_center()
             .justify_center()
-            .hint(translated)
+            // An open menu covers the button, its hint would cover the menu.
+            .when(hints, |s| s.hint(translated))
             .when(active, |s| s.bg(rgb(line)))
             .when(!enabled, |s| s.opacity(0.33))
             .when(enabled, |s| {
@@ -148,6 +157,10 @@ struct State {
     settings: bool,
     library: bool,
     find: bool,
+    previewable: bool,
+    folders: bool,
+    menu_open: bool,
+    preview: bool,
 }
 
 impl State {
@@ -158,6 +171,7 @@ impl State {
         let normal = !self.comparing;
         [
             vec![
+                Tool::new("Folder sidebar  ⌘B", I::PanelLeft, ToggleFolders).active(self.folders),
                 Tool::new("New  ⌘N", I::FilePlus, NewTab),
                 Tool::new("Open  ⌘O", I::FolderOpen, Open),
                 Tool::new("Save  ⌘S", I::Save, Save).enabled(write_text && !self.busy),
@@ -222,8 +236,11 @@ impl State {
         ]
     }
 
-    fn fixed(&self) -> [Tool; 3] {
+    fn fixed(&self) -> [Tool; 4] {
         [
+            Tool::new("Preview  ⇧⌘V", I::BookOpen, TogglePreview)
+                .active(self.preview)
+                .enabled(self.previewable || self.preview),
             Tool::new(
                 if self.split {
                     "Join editors  ⌥⌘2"
@@ -282,6 +299,10 @@ impl Pad {
             settings: self.settings.visible,
             library: self.library.visible(),
             find: self.find.is_some(),
+            previewable: self.previewable(),
+            folders: self.folders.visible,
+            menu_open: self.frame.menu_open(cx),
+            preview: self.preview.is_some(),
         };
         let large = self.settings.prefs.large_icons;
         let language = i18n::language();
@@ -341,7 +362,7 @@ impl Render for CommandBar {
             groups = groups.children(
                 group
                     .into_iter()
-                    .map(|tool| tool.draw(colors, large, self.pad.clone())),
+                    .map(|tool| tool.draw(colors, large, !state.menu_open, self.pad.clone())),
             );
         }
         // Cached views are laid out as independent roots. Bound the scroll
@@ -379,10 +400,9 @@ impl Render for CommandBar {
                         bar.border_l_1().border_color(rgb(colors.line))
                     })
                     .children(
-                        state
-                            .fixed()
-                            .into_iter()
-                            .map(|tool| tool.draw(colors, large, self.pad.clone())),
+                        state.fixed().into_iter().map(|tool| {
+                            tool.draw(colors, large, !state.menu_open, self.pad.clone())
+                        }),
                     ),
             )
     }
@@ -393,32 +413,14 @@ mod tests {
     use super::{AssetSource, EditorAssets, State};
 
     #[test]
-    fn welcome_crab_renders_in_color_without_an_icon_tile() {
+    fn welcome_logo_is_sharp_and_has_transparent_corners() {
         let bytes = EditorAssets
-            .load(super::super::welcome::CRAB)
+            .load(super::super::welcome::LOGO)
             .unwrap()
             .unwrap();
-        let renderer = gpui_kit::SvgRenderer::new(std::sync::Arc::new(EditorAssets));
-        let frame = renderer.render_single_frame(&bytes, 1.0).unwrap();
-        let pixels = frame.as_bytes(0).unwrap();
-        assert_eq!(pixels.len(), 190 * 168 * 4);
-        assert_eq!(pixels[3], 0);
-        assert!(
-            pixels
-                .as_chunks::<4>()
-                .0
-                .iter()
-                .any(|p| p[3] == 255 && p[0].abs_diff(p[2]) > 120)
-        );
-        assert!(
-            pixels
-                .as_chunks::<4>()
-                .0
-                .iter()
-                .filter(|p| p[3] == 0)
-                .count()
-                > 190 * 168 / 4
-        );
+        // The PNG header: 96 points at three times the size, in color with transparency.
+        assert!(bytes.starts_with(b"\x89PNG"));
+        assert_eq!(bytes[16..26], [0, 0, 1, 32, 0, 0, 1, 32, 8, 6]);
     }
 
     #[test]

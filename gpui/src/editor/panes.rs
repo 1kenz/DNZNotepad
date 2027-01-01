@@ -711,7 +711,7 @@ impl Pad {
             cx.notify();
             return;
         }
-        if self.map.take().is_some() {
+        if self.map.take().is_some() | self.preview.take().is_some() {
             self.frame.dirty = true;
         }
         self.stop_recording();
@@ -902,6 +902,7 @@ impl Pad {
             h_resizable("editor-columns")
         };
         group
+            .with_handle_appearance(chrome::divider(chrome::Colors::current(cx)))
             .children(pair.into_iter().enumerate().map(|(side, i)| {
                 resizable_panel().child(
                     div()

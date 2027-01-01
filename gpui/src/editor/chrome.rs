@@ -57,11 +57,11 @@ impl Colors {
     pub fn current(cx: &App) -> Self {
         if Theme::global(cx).is_dark() {
             Self {
-                bg: 0x101012,
-                ink: 0xf4f4f5,
-                line: 0x303034,
-                soft: 0x1b1b1e,
-                muted: 0xb0b0b8,
+                bg: 0x262624,
+                ink: 0xeceae4,
+                line: 0x3e3d3a,
+                soft: 0x1f1e1d,
+                muted: 0xb5b2a8,
             }
         } else {
             Self {
@@ -107,6 +107,75 @@ pub(super) trait Hint: StatefulInteractiveElement + Sized {
 }
 impl<E: StatefulInteractiveElement> Hint for E {}
 
+/// Width of the folder and project sidebar in a new window.
+pub(super) const SIDE_WIDTH: Pixels = px(242.);
+
+/// The right edge of the sidebar while it is dragged.
+struct SideEdge;
+
+impl Render for SideEdge {
+    fn render(&mut self, _: &mut Window, _: &mut Context<Self>) -> impl IntoElement {
+        Empty
+    }
+}
+
+impl Pad {
+    /// An empty sidebar whose right edge can be dragged. Every window starts with the usual width.
+    pub(super) fn side_panel(&self, colors: Colors, w: &Window, cx: &Context<Self>) -> Div {
+        use gpui_kit::base::{HandleEdge, resize_handle};
+        let limit = viewport(w).width * 0.6;
+        let width = self.side_width.min(limit);
+        let edge = resize_handle("side-edge", Axis::Horizontal)
+            .inside(HandleEdge::Trailing)
+            .with_appearance(divider(colors))
+            .on_drag(SideEdge, |_, _, _, cx| cx.new(|_| SideEdge));
+        div()
+            .relative()
+            .flex()
+            .flex_col()
+            .flex_shrink_0()
+            .w(width)
+            .on_drag_move(
+                cx.listener(move |p, drag: &DragMoveEvent<SideEdge>, _, cx| {
+                    let width = drag.event.position.x - drag.bounds.left();
+                    p.side_width = width.min(limit).max(px(160.));
+                    cx.notify();
+                }),
+            )
+            .child(edge)
+    }
+}
+
+/// The line between two views. A grip in its middle shows that it can be dragged.
+pub(super) fn divider(colors: Colors) -> gpui_kit::base::ResizeHandleRenderer {
+    std::rc::Rc::new(move |handle, _, _| {
+        use gpui_kit::base::ResizeHandleState::Idle;
+        let held = handle.state() != Idle;
+        let sideways = handle.axis() == Axis::Horizontal;
+        let bar = |length: Option<Pixels>, width: f32| {
+            let bar = div().bg(rgb(if held { colors.muted } else { colors.line }));
+            match (sideways, length) {
+                (true, Some(length)) => bar.w(px(width)).h(length),
+                (true, None) => bar.w(px(width)).h_full(),
+                (false, Some(length)) => bar.h(px(width)).w(length),
+                (false, None) => bar.h(px(width)).w_full(),
+            }
+        };
+        let grip = bar(Some(px(36.)), 5.).absolute().rounded_full();
+        Some(
+            div()
+                .relative()
+                .size_full()
+                .flex()
+                .items_center()
+                .justify_center()
+                .child(bar(None, if held { 2. } else { 1. }))
+                .child(grip)
+                .into_any_element(),
+        )
+    })
+}
+
 fn icon(path: &'static str, size: f32) -> Icon {
     Icon::default().path(path).size(px(size))
 }
@@ -133,7 +202,7 @@ impl Pad {
             .into_any_element()
     }
 
-    fn group_tabs(&self, side: Option<usize>) -> impl Iterator<Item = usize> + '_ {
+    pub(super) fn group_tabs(&self, side: Option<usize>) -> impl Iterator<Item = usize> + '_ {
         (0..self.tabs.len()).filter(move |&i| side.is_none_or(|s| self.tab_in_view(i, s)))
     }
 
@@ -141,7 +210,7 @@ impl Pad {
         if self.panes.split() && self.panes.review.is_none() {
             if let Some(pair) = self.pane_indices() {
                 for (side, i) in pair.into_iter().enumerate() {
-                    if let Some(position) = self.group_tabs(Some(side)).position(|k| k == i) {
+                    if let Some(position) = self.strip_position(Some(side), i) {
                         let scroll = if side == 0 {
                             &self.tab_scroll
                         } else {
@@ -152,11 +221,13 @@ impl Pad {
                 }
             }
         } else {
-            self.tab_scroll.scroll_to_item(self.active);
+            let position = self.strip_position(None, self.active);
+            self.tab_scroll
+                .scroll_to_item(position.unwrap_or(self.active));
         }
     }
 
-    fn open_from_strip(
+    pub(super) fn open_from_strip(
         &mut self,
         side: Option<usize>,
         i: usize,
@@ -192,7 +263,14 @@ impl Pad {
         let selected = side
             .and_then(|s| self.pane_indices().map(|pair| pair[s]))
             .unwrap_or(self.active);
-        let tabs: Vec<_> = self.group_tabs(side).collect();
+        let entries = self.strip_entries(side);
+        let tabs: Vec<_> = entries
+            .iter()
+            .filter_map(|entry| match entry {
+                tab_groups::Entry::Tab(i) => Some(*i),
+                tab_groups::Entry::Header(..) => None,
+            })
+            .collect();
         let scroll = if side == Some(1) {
             &self.secondary_scroll
         } else {
@@ -233,21 +311,30 @@ impl Pad {
                 s.flex_wrap().min_h(px(height)).max_h(px(height * 3.))
             })
             .track_scroll(scroll)
-            .children(tabs.into_iter().map(|i| {
+            .children(entries.into_iter().map(|entry| {
+                let i = match entry {
+                    tab_groups::Entry::Tab(i) => i,
+                    tab_groups::Entry::Header(group, count) => {
+                        return self.group_header(side, group, count, height, colors, cx);
+                    }
+                };
                 let tab = &self.tabs[i];
                 let active = i == selected;
                 let focused = side.is_none_or(|s| self.active_side() == s);
                 let pinned = tab.pinned;
                 let selected_color = tab.tab_color;
-                let swatch = selected_color.and_then(|c| {
-                    [0xf06362, 0xf5a639, 0x3bb782, 0x5297f8, 0xaa81ec]
-                        .get(c as usize)
-                        .copied()
-                });
+                let swatch = selected_color.and_then(tab_groups::color);
+                let group = tab.group.clone();
+                let group_color = group.as_ref().and_then(|g| tab_groups::color(g.color));
+                let drop_group = group.clone();
                 let tr = i18n::labels();
                 let title = tab.display_title(prefs.first_line_title, cx);
                 let id = tab.editor.entity_id();
                 let layout = self.settings.extra.tabs.clone();
+                let preview = tab
+                    .file
+                    .as_ref()
+                    .and_then(|file| markdown::preview_label(file.path()));
                 let target = cx.weak_entity();
                 let path = tab
                     .file
@@ -271,6 +358,7 @@ impl Pad {
                                     p.drop_in_view(drag.0, side, w, cx);
                                 }
                                 p.drop_tab(drag.0, i, cx);
+                                p.set_group(drag.0, drop_group.clone(), cx);
                             },
                         ))
                     })
@@ -298,6 +386,17 @@ impl Pad {
                             .w(px(1.))
                             .bg(rgb(line)),
                     )
+                    .when_some(group_color, |s, color| {
+                        s.child(
+                            div()
+                                .absolute()
+                                .left_0()
+                                .right_0()
+                                .bottom_0()
+                                .h(px(2.))
+                                .bg(rgb(color)),
+                        )
+                    })
                     .pl_3()
                     .pr_2()
                     .gap_2()
@@ -311,6 +410,11 @@ impl Pad {
                         p.open_from_strip(side, i, w, cx);
                         if !pinned && prefs.double_close && ev.click_count() == 2 {
                             p.close(w, cx);
+                        }
+                    }))
+                    .on_aux_click(cx.listener(move |p, ev: &ClickEvent, w, cx| {
+                        if ev.is_middle_click() && !pinned {
+                            p.close_from_strip(side, i, w, cx);
                         }
                     }))
                     .child(
@@ -389,6 +493,8 @@ impl Pad {
                                     };
                                     p.open_from_strip(side, index, w, cx);
                                     match title {
+                                        "Markdown Preview" => p.show_markdown(w, cx),
+                                        "HTML Preview" => p.preview_html(cx),
                                         "Pin Tab" | "Unpin Tab" => p.toggle_pin(cx),
                                         "Move Tab to New Window" => p.new_window(Some(id), cx),
                                         "Move Tab to Other Window…" => p.move_other(w, cx),
@@ -400,7 +506,11 @@ impl Pad {
                             })
                         };
                         use rspad::recovery::preferences::desktop::Item;
-                        layout.iter().fold(menu, |menu, &command| {
+                        let menu = match preview {
+                            Some(label) => menu.item(item(label)).separator(),
+                            None => menu,
+                        };
+                        let menu = layout.iter().fold(menu, |menu, &command| {
                             if command != Item::Color {
                                 let title = if command == Item::Pin && pinned {
                                     "Unpin Tab"
@@ -436,8 +546,17 @@ impl Pad {
                                         )
                                     })
                             })
-                        })
+                        });
+                        if pinned {
+                            return menu;
+                        }
+                        let (group, target) = (group.clone(), target.clone());
+                        menu.separator()
+                            .submenu(tr("Tab Group"), w, cx, move |menu, _, cx| {
+                                tab_groups::menu(menu, id, group.as_ref(), &target, cx)
+                            })
                     })
+                    .into_any_element()
             }))
             // This sibling only occupies unused space. Tab, close and navigation
             // clicks never bubble through it, including double-click-to-close.
@@ -449,7 +568,8 @@ impl Pad {
                             if let Some(side) = side {
                                 p.drop_in_view(drag.0, side, w, cx);
                             }
-                            p.drop_tab(drag.0, usize::MAX, cx)
+                            p.drop_tab(drag.0, usize::MAX, cx);
+                            p.set_group(drag.0, None, cx);
                         }))
                     })
                     .flex_1()

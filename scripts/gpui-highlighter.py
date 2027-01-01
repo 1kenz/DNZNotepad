@@ -100,6 +100,55 @@ pub use input_adapter::extract_fold_ranges;
 #[cfg(feature = "syntect")]
 pub use syntect_backend::{SyntectDocument, syntect_code, syntect_folds, syntect_names};
 """)
+    # Draw a faint line between groups of menus, as the toolbar does, and show clearly which
+    # menu is under the pointer. frame.rs adds the width of the lines.
+    menus = dest / "src/menu/app_menu_bar.rs"
+    replace_once(menus, "                    .children(self.menus.clone()),", """                    .children(self.menus.iter().enumerate().flat_map(|(ix, menu)| {
+                        let line = self.menus.len() > 8 && matches!(ix, 4 | 8 | 11);
+                        let line = line.then(|| {
+                            div().flex_shrink_0().mx(px(4.)).h(px(14.)).w(px(1.))
+                                .bg(cx.theme().border).into_any_element()
+                        });
+                        line.into_iter().chain([menu.clone().into_any_element()])
+                    })),""")
+    replace_once(menus, """            .id(self.ix)
+            .relative()
+""", """            .id(self.ix)
+            .relative()
+            .rounded(px(5.))
+            .hover(|this| this.bg(cx.theme().border))
+            .when(is_open, |this| this.bg(cx.theme().accent))
+""")
+    replace_once(menus, "    fn has_activated_menu(", "    pub fn has_activated_menu(")
+    # Long menus were cut at half of the window. Use its height, without the title row.
+    popup = menus.with_name("popup_menu.rs")
+    replace_once(popup, """            let window_half_height = window.window_bounds().get_bounds().size.height * 0.5;
+            window_half_height.min(rems(28.125).to_pixels(window.rem_size()))""",
+                 "            (window.viewport_size().height - px(52.)).max(px(120.))")
+    # Only a plain list of choices opens at its checked item. A menu of commands opens at its top.
+    replace_once(popup, "checked_ix.filter(|ix| *ix > 0) else {",
+                 "checked_ix.filter(|ix| *ix > 0 && !self.menu_items.iter().any(PopupMenuItem::is_separator)) else {")
+    replace_once(menus, "    InteractiveElementExt as _, Selectable,", "    ActiveTheme as _, InteractiveElementExt as _, Selectable,")
+    # Colors that tell the parts of a Markdown page apart. All reach 4.5:1 on the page.
+    replace_once(dest / "src/text/mod.rs", """        .with_inline_code(gpui::HighlightStyle {
+            background_color: Some(theme.accent),
+""", """        .with_heading({
+            let colors = if theme.is_dark() { [0xff9562, 0x9bd089] } else { [0xb8430f, 0x2c7038] };
+            move |level| gpui::StyleRefinement::default()
+                .text_color(gpui::rgb(colors[usize::from(level > 2)]))
+        })
+        .with_blockquote_style(
+            gpui::StyleRefinement::default()
+                .bg(theme.muted)
+                .py(gpui::px(8.))
+                .pr(gpui::px(12.))
+                .text_color(theme.foreground)
+                .border_color(gpui::rgb(if theme.is_dark() { 0xff9562 } else { 0xd95117 })),
+        )
+        .with_inline_code(gpui::HighlightStyle {
+            color: Some(gpui::rgb(if theme.is_dark() { 0xf0a8c4 } else { 0xa02c62 }).into()),
+            background_color: Some(theme.muted),
+""")
     # Let the enclosing markup.heading scope style reStructuredText underlines.
     replace_once(base / "syntect_backend.rs",
                  '|| is("punctuation.definition.comment")',
