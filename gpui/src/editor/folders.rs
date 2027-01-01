@@ -2,7 +2,7 @@
 //! expanded directories are read or watched, and only while the dock is open.
 use super::{
     Pad, PathBuf,
-    chrome::{self, Colors, Hint as _},
+    chrome::{Colors, Hint as _},
     i18n,
 };
 use gpui_kit::assets::IconName as I;
@@ -454,7 +454,8 @@ impl Pad {
             .tooltip(move |w, cx| Tooltip::new(tip.clone()).build(w, cx))
             .on_click(cx.listener(move |p, ev: &ClickEvent, w, cx| {
                 p.folders.selected = Some(path.clone());
-                if ev.click_count() >= 2 {
+                // The second click of a double click must not undo the first.
+                if ev.click_count() == 1 {
                     p.folder_action(if dir { "Toggle" } else { "Open" }, Some(&path), w, cx);
                 }
                 cx.notify();
@@ -579,14 +580,8 @@ impl Pad {
         .min_h_0()
         .w_full();
         Some(
-            div()
-                .flex()
-                .flex_col()
-                .flex_shrink_0()
-                .w(px(242.).min(chrome::viewport(w).width * 0.42))
+            self.side_panel(colors, w, cx)
                 .bg(rgb(bg))
-                .border_r_1()
-                .border_color(rgb(line))
                 .child(header)
                 .child(tools)
                 .when(f.roots.is_empty(), |d| {
