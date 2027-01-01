@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A text editor for the Mac with built-in JSON and XML tools. Open source, no plugins, no telemetry. Based on NotepadRR.">
+<meta property="og:title" content="DNZ Notepad"><meta property="og:description" content="A calm text editor for the Mac with built-in JSON and XML tools."><meta property="og:type" content="website"><meta property="og:image" content="https://1kenz.github.io/dnz-notepad/assets/social.jpg"><meta name="theme-color" content="#a3c347">
+<link rel="icon" href="assets/favicon.png">
+<title>DNZ Notepad, a calm text editor for the Mac</title>
+<style>
+@font-face{font-family:Gabarito;src:url(assets/gabarito-latin-wght-normal.woff2);font-weight:400 900;font-display:swap}
+:root{--lime:#cfe05d;--leaf:#4f8a2b;--forest:#154115;--deep:#082f18;--paper:#fbfdf6;--ink:#10291a;--muted:#48604f;--beetle:#d92d16;--line:#d4dfca}
+*{box-sizing:border-box;margin:0}img{height:auto}html{scroll-behavior:smooth}
+body{font:400 1.125rem/1.6 Gabarito,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:3px solid var(--beetle);outline-offset:3px;border-radius:4px}::selection{background:var(--lime);color:var(--ink)}
+.wrap{width:min(1180px,100% - 3rem);margin-inline:auto}
+.hero{position:relative;color:#fff;background:radial-gradient(60rem 34rem at 74% 4%,#dcea6bcc,#dcea6b00 70%),linear-gradient(176deg,#a3c347 0,#548427 20%,#27551c 48%,#154115 70%,var(--deep) 100%);overflow:hidden;padding-bottom:20rem}
+nav{position:relative;z-index:3;display:flex;gap:1.75rem;align-items:center;padding:1.4rem 0;font-weight:500;color:#0b2413}
+nav b{font-size:1.3rem;margin-right:auto}nav a{text-decoration:none;min-height:24px}nav a:hover{text-decoration:underline}
+.copy{position:relative;z-index:3;max-width:34rem;padding:6.5rem 0 7rem}
+h1{font-size:clamp(3rem,6.4vw,5.4rem);line-height:.98;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+.copy p{font-size:1.3rem;line-height:1.5;margin:1.5rem 0 2rem;max-width:29rem;color:#f3f9e6}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none}
+.btn.a{background:var(--lime);color:var(--ink)}.btn.a:hover{background:#e0ee84}.btn.b{border:2px solid #ffffff90}.btn.b:hover{background:#ffffff1f}
+.copy .note{font-size:1rem;margin:1.2rem 0 0}
+.scene{position:absolute;z-index:1;width:min(740px,57vw);aspect-ratio:1;right:max(-3rem,calc(50vw - 700px));top:2.6rem}
+.scene img{width:100%;height:auto;display:block;position:relative}
+.scene svg{position:absolute;inset:0;overflow:visible;width:100%;height:100%}
+.window{position:relative;z-index:4;margin-top:-17rem}.window img,.shot{width:100%;display:block;border-radius:12px;box-shadow:0 0 0 1px #0b241326,0 40px 70px -30px #06200f99}
+h2{font-size:clamp(2rem,3.9vw,3.1rem);line-height:1.08;letter-spacing:-.015em;font-weight:700;text-wrap:balance}
+.lead{font-size:1.25rem;color:var(--muted);max-width:36rem;margin-top:1rem}
+section{padding:7rem 0 0}
+.pair{display:grid;grid-template-columns:5fr 7fr;gap:4rem;align-items:center}
+.morph{--t:.5;margin-top:7rem;padding:5.5rem 0;background:color-mix(in oklab,#a9cf63 calc(var(--t)*100%),#dcc8b4)}.morph .lead{color:#2a3d22}
+.cmp{position:relative;margin-top:2.5rem;border-radius:12px;overflow:hidden;touch-action:pan-y;background:#fff;box-shadow:0 0 0 1px #0b241340,0 30px 50px -30px #06200f99}.cmp img{display:block;width:100%;user-select:none}
+.cmp .b{position:absolute;inset:0;clip-path:inset(0 0 0 calc(var(--t)*100%))}.bar{position:absolute;inset:0 auto 0 calc(var(--t)*100%);width:3px;margin-left:-1.5px;background:var(--beetle);pointer-events:none}.bar i{position:absolute;top:62%;left:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:var(--beetle);display:grid;place-items:center}.bar svg{width:34px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}.cmp:has(:focus-visible){outline:3px solid var(--beetle);outline-offset:4px}.cap{display:flex;justify-content:space-between;margin-top:.9rem;font-weight:600}
+.origin{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:2.5rem;border-top:2px solid var(--ink)}.origin>div{padding:1.6rem 2rem 0 0}.origin>div+div{padding-left:2rem;border-left:1px solid var(--line)}.origin h3{font-size:1.5rem;font-weight:700;margin-bottom:.8rem}.origin ul{padding:0;list-style:none}.origin li{padding:.55rem 0;border-top:1px solid var(--line)}
+.night{background:#1f1e1d;color:#eceae4;margin-top:7rem;padding:6rem 0 0;overflow:hidden}.night .lead{color:#b5b2a8}.night .shot{margin-top:3rem;border-radius:12px 12px 0 0;box-shadow:0 0 0 1px #ffffff22}
+.wont{display:grid;grid-template-columns:1fr 1fr;gap:4rem}dl{display:grid;gap:1.6rem}dt{font-weight:700;font-size:1.3rem}dd{margin:.2rem 0 0;color:var(--muted)}
+pre{background:var(--ink);color:#e9f3dc;padding:1.5rem;border-radius:12px;overflow:auto;font:500 .95rem/1.8 ui-monospace,Menlo,monospace}
+footer{margin-top:7rem;background:var(--deep);color:#dbe8d2;padding:3rem 0}footer .wrap{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}footer p{max-width:44rem;font-size:1rem}footer img{width:72px}
+@media(max-width:860px){.hero{padding-bottom:9rem}.scene{position:relative;right:auto;top:0;width:min(440px,86vw);margin:-1rem auto .5rem}.copy{padding:0 0 3rem}.window{margin-top:-7rem}.pair,.wont,.origin{grid-template-columns:1fr;gap:2rem}.origin{gap:0}.origin>div,.origin>div+div{padding:1.6rem 0 0;border-left:0}.cmp img{width:190%;max-width:none}.morph{margin-top:5rem}nav{gap:1rem}nav .x{display:none}section{padding-top:5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<nav aria-label="Main"><b>DNZ Notepad</b><a class="x" href="#tools">Tools</a><a class="x" href="#origin">Origin</a><a class="x" href="#privacy">Privacy</a><a class="x" href="#build">Build</a><a href="https://github.com/1kenz/dnz-notepad">GitHub</a></nav>
+<div class="scene"><svg viewBox="110 110 804 804" aria-hidden="true"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3fbb4"/><stop offset=".12" stop-color="#dfe85c"/><stop offset=".45" stop-color="#cbe34e"/><stop offset=".68" stop-color="#a5c41f"/><stop offset=".8" stop-color="#6c8f05"/><stop offset="1" stop-color="#4f7202"/></linearGradient></defs>
+<g transform="translate(840 353) rotate(-35.15)"><rect x="-5000" y="-22" width="8000" height="44" fill="url(#s)"/></g></svg><img src="assets/chameleon.webp" alt="A chameleon asleep on a green stem with a ladybird on its head" width="804" height="804"></div>
+<div class="copy"><h1>A text editor that stays calm</h1><p>Tabs, macros and the familiar Notepad++ menus on your Mac, with JSON, XML, Markdown and HTML tools already inside.</p>
+<div class="btns"><a class="btn a" href="#build">Build it from source</a><a class="btn b" href="https://github.com/1kenz/dnz-notepad">View the code</a></div><p class="note">Built on the open-source editor <a href="https://github.com/0xymg/notepadrr">NotepadRR</a>. For Macs with Apple silicon and macOS 14 or later. In development, no release yet.</p></div>
+</div></header>
+<div class="wrap window"><img src="assets/split.webp" width="1800" height="1145" alt="DNZ Notepad with a JSON file and a TypeScript file side by side"></div>
+<main><section id="tools" class="morph"><div class="wrap"><h2>One line in, a readable file out</h2><p class="lead">Drag the handle. Format, minify or validate JSON and XML from the Format menu. Key order, duplicate keys and numbers stay as you wrote them.</p>
+<div class="cmp"><img src="assets/after.webp" width="1800" height="1145" alt="The JSON file after Format JSON, indented over 23 lines"><div class="b"><img src="assets/before.webp" alt="The same JSON file before, on a single line"></div><div class="bar"><i><svg viewBox="0 0 34 20" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3 3 10l7 7M24 3l7 7-7 7"/></svg></i></div><input type="range" min="0" max="100" value="50" aria-label="Show more of the file before or after formatting"></div>
+<div class="cap"><span>After Format JSON</span><span>Before</span></div></div></section>
+<section><div class="wrap"><h2>Read Markdown as a page</h2><p class="lead">Beside the source while you write, or alone when you only want to read. HTML files open as a finished page, too. Neither preview loads anything from the internet.</p><img class="shot" style="margin-top:2.5rem" src="assets/markdown.webp" alt="Markdown source on the left, the finished page with a picture on the right" loading="lazy"></div></section>
+<section><div class="wrap"><h2>Keep a project together</h2><p class="lead">Your folders on the left, one click to open a file. Give related tabs a group with a name and a colour.</p><img class="shot" style="margin-top:2.5rem" src="assets/workspace.webp" alt="Folder sidebar on the left, two tabs in a purple group called Notes" loading="lazy"></div></section>
+<section><div class="wrap"><h2>See what changed, down to the word</h2><p class="lead">Open two files and compare them side by side or in one column.</p><img class="shot" style="margin-top:2.5rem" src="assets/compare.webp" alt="Two versions of a YAML file compared, changed words highlighted" loading="lazy"></div></section>
+<div class="night"><div class="wrap"><h2>It changes colour at night</h2><p class="lead">Light, dark, or whatever your Mac is set to. Syntax colours for 171 modes, menus in 12 languages.</p><img class="shot" src="assets/dark.webp" alt="The same two files in the dark theme" loading="lazy"></div></div>
+<section id="origin"><div class="wrap"><h2>Standing on a good branch</h2><p class="lead">DNZ Notepad starts from <a href="https://github.com/0xymg/notepadrr">NotepadRR 1.0.3</a> by Yunus Melih Gözütok. Nearly all of the editor is his work. This is who made what.</p>
+<div class="origin"><div><h3>From NotepadRR</h3><ul><li>Tabs, split view, macros and sessions</li><li>Comparison, search and replace in folders</li><li>Syntax colours, dark theme, 12 interface languages</li><li>Large files, log viewer and crash recovery</li></ul></div>
+<div><h3>Added in DNZ Notepad</h3><ul><li>JSON, XML, Base64 and URL tools</li><li>Markdown pages with colours for headings, code and file paths</li><li>HTML, CSS and JavaScript preview</li><li>Tab groups with names</li><li>Signed updates that ask first and never install themselves</li><li>Quick commands in the macOS menu bar</li><li>A backup on every save by default, security tests and a threat model</li></ul></div></div></div></section>
+<section id="privacy"><div class="wrap wont"><div><h2>What it leaves alone</h2><p class="lead">Your files hold passwords, logs and half-finished thoughts. The editor treats them that way.</p></div><dl>
+<div><dt>No plugins to trust</dt><dd>The functions you need most are built in. The editor cannot load plugins.</dd></div><div><dt>No telemetry</dt><dd>It works offline. Only the update check uses the network by itself, and it asks you first.</dd></div><div><dt>No surprise installs</dt><dd>Updates are signed with a hardware key and checked before you see them. You click install.</dd></div></dl></div></section>
+<section id="build"><div class="wrap pair"><div><h2>Build it on your Mac</h2><p class="lead">You need a Mac with Apple silicon, Rust 1.95, Python 3 and the full version of Xcode.</p></div><pre tabindex="0">git clone https://github.com/1kenz/dnz-notepad
+cd dnz-notepad
+xcodebuild -downloadComponent MetalToolchain
+scripts/fetch.sh
+scripts/gpui.sh build
+scripts/package-gpui.sh
+open "dist/gpui/DNZ Notepad.app"</pre></div></section></main>
+<footer><div class="wrap"><img src="assets/icon.webp" alt=""><p>DNZ Notepad is open source under the MIT license and based on <a href="https://github.com/0xymg/notepadrr">NotepadRR</a> by Yunus Melih Gözütok. It is not affiliated with Notepad++ or NotepadRR.</p></div></footer>
+<script>const m=document.querySelector(".morph"),r=m.querySelector("input"),s=()=>m.style.setProperty("--t",r.value/100);r.addEventListener("input",s);s()</script>
+</body></html>
