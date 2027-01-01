@@ -157,7 +157,7 @@ fn commands() -> Vec<Command> {
     collect(
         Menu::new("File").items([
             MenuItem::action("Edit Large File", EditLargeFile),
-            MenuItem::action("Quit NotepadRR", Quit),
+            MenuItem::action("Quit DNZ Notepad", Quit),
         ]),
         &mut Vec::new(),
         &mut entries,
@@ -1076,7 +1076,7 @@ mod tests {
             "Text Direction LTR",
             "Print Now",
             "Convert to CR (Classic Mac)",
-            "About NotepadRR",
+            "About DNZ Notepad",
             "Debug Info…",
         ] {
             assert_eq!(

@@ -721,7 +721,7 @@ mod tests {
             "Düzeyi Katla",
             "Pano Geçmişi",
             "Yardım",
-            "NotepadRR Hakkında",
+            "DNZ Notepad Hakkında",
             "Hata Ayıklama Bilgileri…",
             "Şimdi Yazdır",
             "Sağdan Sola Metin Yönü",

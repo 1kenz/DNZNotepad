@@ -274,7 +274,7 @@ impl Pad {
 impl Pad {
     pub(super) fn install_cli(&mut self, w: &mut Window, cx: &mut Context<Self>) {
         let prompt=w.prompt(PromptLevel::Info,i18n::labels()("Install the nrr command?"),
-            Some(i18n::labels()("Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.")),
+            Some(i18n::labels()("Create a link in ~/.local/bin to this copy of DNZ Notepad. Your shell settings and existing commands will stay unchanged.")),
             &[i18n::answer("Cancel"), i18n::answer("Install")],cx);
         cx.spawn_in(w, async move |view, cx| {
             if let Ok(1) = prompt.await {
@@ -298,7 +298,12 @@ impl Pad {
         .detach();
     }
 
-    fn receive_item(&mut self, item: Item, w: &mut Window, cx: &mut Context<Self>) -> Task<()> {
+    pub(super) fn receive_item(
+        &mut self,
+        item: Item,
+        w: &mut Window,
+        cx: &mut Context<Self>,
+    ) -> Task<()> {
         match item {
             Item::Text(text) => {
                 self.insert(None, text, w, cx);
