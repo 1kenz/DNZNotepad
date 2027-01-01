@@ -537,7 +537,7 @@ fn finish(
     file.object(root, &format!("<</Type/Catalog/Pages {tree} 0 R>>"));
     file.object(
         info,
-        &format!("<</Title<FEFF{}>/Producer(NotepadRR)>>", utf16(&name)),
+        &format!("<</Title<FEFF{}>/Producer(DNZ Notepad)>>", utf16(&name)),
     );
     Ok(file.finish(root, info))
 }
@@ -602,7 +602,7 @@ async fn show_dialog(data: &[u8], title: &str) -> Result<()> {
     };
     // SAFETY: the name ends with a zero and the new descriptor belongs to the file alone.
     let mut file = unsafe {
-        let fd = libc::memfd_create(c"NotepadRR.pdf".as_ptr(), libc::MFD_CLOEXEC);
+        let fd = libc::memfd_create(c"DNZNotepad.pdf".as_ptr(), libc::MFD_CLOEXEC);
         if fd < 0 {
             return Err(io::Error::last_os_error().into());
         }

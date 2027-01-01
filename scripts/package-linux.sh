@@ -1,8 +1,10 @@
 #!/bin/bash
 # Build the Debian and RPM packages and the AppImage for Linux, or a diagnostic copy of the editor.
 set -euo pipefail
+# These packages would add the package repository of the upstream project.
+echo "DNZNotepad has no Linux packages yet" >&2; exit 1
 cd "$(dirname "$0")/.."
-id=me.ymg.notepadrr
+id=com.dnz.notepad
 name=$(cat PRODUCT_NAME)
 version=$(awk -F '"' '/^version = "/ {print $2; exit}' gpui/Cargo.toml)
 # All systems share the build number of the Mac bundle.
@@ -89,7 +91,7 @@ done
 install -D -m 644 LICENSE "$usr/share/doc/notepadrr/copyright"
 
 summary='text editor with the tabs, menus and tools of Notepad++'
-description='NotepadRR is a graphical editor for text files and source code. It has syntax
+description='DNZNotepad is a graphical editor for text files and source code. It has syntax
 highlighting for more than 170 languages, find and replace across folders,
 split views, macros and sessions, and it remembers unsaved text.'
 mkdir "$tree/DEBIAN" "$stage/debian"
@@ -100,7 +102,7 @@ cat > "$tree/DEBIAN/control" <<CONTROL
 Package: notepadrr
 Version: $release-$build
 Architecture: $debian
-Maintainer: NotepadRR <0xymg@users.noreply.github.com>
+Maintainer: DNZNotepad <0xymg@users.noreply.github.com>
 Installed-Size: $(du -sk "$usr" | cut -f1)
 Depends: $depends, fonts-dejavu-core | fonts-noto-mono | fonts-liberation
 Recommends: libvulkan1, mesa-vulkan-drivers, xdg-desktop-portal, xdg-utils, curl | wget

@@ -45,7 +45,7 @@ for processor in $processors; do
     gzip -9 --keep --no-name "$index"
 done
 field=APT::FTPArchive::Release
-apt-ftparchive -o $field::Origin=NotepadRR -o $field::Label=NotepadRR -o $field::Suite=stable \
+apt-ftparchive -o $field::Origin=DNZNotepad -o $field::Label=DNZNotepad -o $field::Suite=stable \
     -o $field::Codename=stable -o $field::Components=main \
     -o "$field::Architectures=${processors//binary-/}" release "$suite" > "$folder/Release"
 mv "$folder/Release" "$suite/Release"
@@ -71,7 +71,7 @@ SOURCES
 # and never sees a new version. dnf does not know the line and skips it.
 cat > "$folder/notepadrr.repo" <<REPO
 [notepadrr]
-name=NotepadRR
+name=DNZNotepad
 baseurl=$url/rpm/\$basearch
 gpgkey=$url/notepadrr.asc
 gpgcheck=1
