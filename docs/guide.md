@@ -1,24 +1,24 @@
 # Editor guide
 
-NotepadRR runs on Apple Silicon and Intel Macs with macOS 14 or newer, and on [Linux](#linux). This guide names the menus and keys of a Mac. Both app builds use the single line in [PRODUCT_NAME](../PRODUCT_NAME). To rename the app, edit that line, quit the previous build and rebuild the desired bundle. The executable, menus and window titles follow the new name. The GPUI bundle displays **NotepadRR** and uses **nrr** as its short name. The app identifier is `me.ymg.notepadrr`.
+DNZ Notepad is released for Macs with Apple silicon and macOS 14 or newer. There are no packages for Intel Macs or Linux. The sections about [Linux](#linux) come from NotepadRR and describe code that is still in the source. The app uses the single line in [PRODUCT_NAME](../PRODUCT_NAME). To rename the app, edit that line, quit the previous build and rebuild the desired bundle. The executable, menus and window titles follow the new name. The GPUI bundle displays **DNZ Notepad** and uses **nrr** as its short name. The app identifier is `com.dnz.notepad`.
 
-Before switching from `notepad-rust-rust.app`, save any unsaved tabs, quit the old app and disable its Finder extension to prevent duplicate menus. Install `NotepadRR.app` and enable its extension separately. The new app starts with fresh settings and session storage. Your previous profile stays on disk. If you used the old app as your default editor, select NotepadRR again.
+Before switching from `notepad-rust-rust.app`, save any unsaved tabs, quit the old app and disable its Finder extension to prevent duplicate menus. Install `DNZ Notepad.app` and enable its extension separately. The new app starts with fresh settings and session storage. Your previous profile stays on disk. If you used the old app as your default editor, select DNZ Notepad again.
 
 ### Before you upgrade
 
-Save important files and quit the editor before upgrading. Existing users can copy `~/Library/Application Support/me.ymg.notepadrr` to a private backup location while the app is closed. The profile may contain unsaved text. Keep it out of issue reports.
+Save important files and quit the editor before upgrading. Existing users can copy `~/Library/Application Support/com.dnz.notepad` to a private backup location while the app is closed. The profile may contain unsaved text. Keep it out of issue reports.
 
 If you see **Discard and Quit**, local recovery could not save your edits. Cancel and save your work if you want to keep it. If a document, project or window changes while the confirmation is open, the editor cancels the exit. Review all windows before quitting again.
 
 ### Terminal command
 
-Homebrew links `nrr` when it installs the app. Without Homebrew, move **NotepadRR.app** to `/Applications` or `~/Applications`, then open it. NotepadRR creates a link at `~/.local/bin/nrr` on first launch. This step skips existing commands found in the app’s PATH, `~/.local/bin`, `/opt/homebrew/bin` or `/usr/local/bin`. It leaves shell startup files alone. Removing the link after setup keeps it uninstalled.
+Homebrew links `nrr` when it installs the app. Without Homebrew, move **DNZ Notepad.app** to `/Applications` or `~/Applications`, then open it. DNZ Notepad creates a link at `~/.local/bin/nrr` on first launch. This step skips existing commands found in the app’s PATH, `~/.local/bin`, `/opt/homebrew/bin` or `/usr/local/bin`. It leaves shell startup files alone. Removing the link after setup keeps it uninstalled.
 
-To reinstall, choose **Settings → Install nrr Command…** or run `/Applications/NotepadRR.app/Contents/MacOS/NotepadRR --cli --install`. Check with `command -v nrr` and `nrr --version`. If needed, add `export PATH="$HOME/.local/bin:$PATH"` to your shell startup file and open a new Terminal window.
+To reinstall, choose **Settings → Install nrr Command…** or run `/Applications/DNZ Notepad.app/Contents/MacOS/DNZ Notepad --cli --install`. Check with `command -v nrr` and `nrr --version`. If needed, add `export PATH="$HOME/.local/bin:$PATH"` to your shell startup file and open a new Terminal window.
 
 | Command | Result |
 | --- | --- |
-| `nrr` | Launch NotepadRR or bring it to the front. |
+| `nrr` | Launch DNZ Notepad or bring it to the front. |
 | `nrr .` | Show the current folder in **Folder as Workspace**. Expand subfolders and open files as needed. |
 | `nrr --help` or `nrr --version` | Print usage or version without launching the editor. |
 | `nrr README.md "my notes.txt"` | Open existing files in tabs. Use `--` before names starting with a dash. |
@@ -37,11 +37,11 @@ nrr --new-window --goto 42 gpui/src/main.rs
 
 ## Linux
 
-NotepadRR runs on Wayland and X11 desktops with glibc 2.35 or later, such as Ubuntu 22.04, Debian 12 and Fedora 36. It draws with Vulkan or OpenGL ES. Without a graphics driver, as in some virtual machines, it draws in software. Vulkan software drivers are in `mesa-vulkan-drivers`.
+DNZ Notepad runs on Wayland and X11 desktops with glibc 2.35 or later, such as Ubuntu 22.04, Debian 12 and Fedora 36. It draws with Vulkan or OpenGL ES. Without a graphics driver, as in some virtual machines, it draws in software. Vulkan software drivers are in `mesa-vulkan-drivers`.
 
 - **Debian, Ubuntu, Fedora and openSUSE:** add the [package repository](https://github.com/0xymg/linux-packages#readme). Updates then come with those of your system. The next two ways install a single package. From 1.0.2 on, such a package adds the repository itself. To switch that off, remove `/etc/apt/sources.list.d/notepadrr.sources`, `/etc/yum.repos.d/notepadrr.repo` or on openSUSE `/etc/zypp/repos.d/notepadrr.repo`. Later versions leave it that way.
-- **Debian and Ubuntu:** install the package from the [release](https://github.com/0xymg/notepadrr/releases) with `sudo apt install ./NotepadRR-VERSION-linux-ARCH.deb`. It includes the `nrr` command.
-- **Fedora and openSUSE:** run `sudo dnf install ./NotepadRR-VERSION-linux-ARCH.rpm`. On openSUSE, use `sudo zypper install --allow-unsigned-rpm` with the same file.
+- **Debian and Ubuntu:** install the package from the [release](https://github.com/0xymg/notepadrr/releases) with `sudo apt install ./DNZNotepad-VERSION-linux-ARCH.deb`. It includes the `nrr` command.
+- **Fedora and openSUSE:** run `sudo dnf install ./DNZNotepad-VERSION-linux-ARCH.rpm`. On openSUSE, use `sudo zypper install --allow-unsigned-rpm` with the same file.
 - **Homebrew:** run `brew install 0xymg/tap/notepadrr`.
 - **Other distributions:** make the AppImage executable and run it. For the `nrr` command, choose **Settings → Install nrr Command…** and keep the AppImage where it is.
 
@@ -61,9 +61,9 @@ Other differences from the Mac:
 
 - Settings, sessions and recovered text are in `~/.local/share/notepadrr`, or in the folder of that name below `XDG_DATA_HOME`.
 - There is one running editor for each user. Files from the file manager, `notepadrr` or `nrr` open in its active window. **Preferences → Multi-Instance & Date** can send them to a new one.
-- The dialogs to open, save and print come from the desktop through `xdg-desktop-portal` and its backend, such as `xdg-desktop-portal-gtk`. Install them if NotepadRR reports that a dialog is unavailable. **Print Now** needs `lp` from CUPS.
+- The dialogs to open, save and print come from the desktop through `xdg-desktop-portal` and its backend, such as `xdg-desktop-portal-gtk`. Install them if DNZ Notepad reports that a dialog is unavailable. **Print Now** needs `lp` from CUPS.
 - PDFs and printouts use DejaVu Sans Mono, Noto Sans Mono, Liberation Mono or DejaVu Sans.
-- Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose **Open With**. There are no counterparts to the Finder menus and Quick Look.
+- Your desktop decides which application opens a type of file. Choose DNZ Notepad in its settings, or right-click a file in the file manager and choose **Open With**. There are no counterparts to the Finder menus and Quick Look.
 - **Always on Top** works on X11. Wayland leaves it to the menu of the title bar.
 - The update check needs `curl` or `wget`. It waits for a release that has the AppImage for your processor, and its notice opens the page of that release. With the [package repository](https://github.com/0xymg/linux-packages#readme) the version then comes with the updates of your system. Replace a single package or the AppImage by hand.
 - A change by another program can go unnoticed if it keeps the size of the file and follows the change before it within a few milliseconds. Linux stamps a file with the time of the last timer tick, which can lie up to 10 ms back.
@@ -97,13 +97,13 @@ Open **Run → Run…** with **F5**. Enter the absolute path to the executable f
 | `$(NAME_PART)`, `$(EXT_PART)` | Filename stem and final suffix, including the dot |
 | `$(CURRENT_LINE)`, `$(CURRENT_COLUMN)` | One-based editor position, relative to the visible page for paged files |
 
-NotepadRR splits the command into arguments before inserting these values. Spaces inside a filename stay in the same argument. There is no implicit shell, pipe, glob or environment expansion. File variables require a saved document. Save edits first if you want another application to see them.
+DNZ Notepad splits the command into arguments before inserting these values. Spaces inside a filename stay in the same argument. There is no implicit shell, pipe, glob or environment expansion. File variables require a saved document. Save edits first if you want another application to see them.
 
 To keep a command, give it a unique name and click **Save**. It appears in the **Run** menu across windows. Selecting it opens the editable command for review. Choose **Save** to update it or **Remove** to delete it. Saving and loading a session never launch a program. Up to 32 templates are stored locally in `commands-v1.json` in the app profile, with a combined 64 KiB limit.
 
 ## Welcome and tabs
 
-NotepadRR starts with your previous tabs or, if there are none, with a blank text document ready for typing. A file you open next takes the place of that document unless you have edited it.
+DNZ Notepad starts with your previous tabs or, if there are none, with a blank text document ready for typing. A file you open next takes the place of that document unless you have edited it.
 
 Close the last tab with **⌘W** or its close button to go to the welcome screen. You can open a file or folder, pick one of the five most recent files, or reopen a closed file with **⇧⌘T**. A new window also starts with the welcome screen.
 
@@ -134,11 +134,11 @@ Buttons, tabs and the status bar show their tooltip at once. Rows in side panels
 
 Save All skips untouched blank tabs, locked tabs and read-only pages. Cancelling a dialog, a failed write or a revision conflict stops the remaining saves. Files already saved stay on disk. Project workspace XML has its own Save command.
 
-**Edit → Read-Only in NotepadRR → Read-Only on Current Document** locks editing in this tab without changing permissions on disk. Unlock it to save changes to the original. **Save a Copy As…** is available for a locked, fully loaded document. **Search → Change History** jumps forward or backward through up to 8,192 changed lines in this tab, grouped by whether a save covered the edit. Next Change and Previous Change wrap through both groups. The gutter shows amber for lines touched since the last save and green for changes covered by the saved snapshot. Undo and Redo count as edits. Both views of a clone share the same markers. Clear Change History removes the markers and navigation entries without changing the text, saved revision, undo stack or bookmarks. Reloading resets this list.
+**Edit → Read-Only in DNZ Notepad → Read-Only on Current Document** locks editing in this tab without changing permissions on disk. Unlock it to save changes to the original. **Save a Copy As…** is available for a locked, fully loaded document. **Search → Change History** jumps forward or backward through up to 8,192 changed lines in this tab, grouped by whether a save covered the edit. Next Change and Previous Change wrap through both groups. The gutter shows amber for lines touched since the last save and green for changes covered by the saved snapshot. Undo and Redo count as edits. Both views of a clone share the same markers. Clear Change History removes the markers and navigation entries without changing the text, saved revision, undo stack or bookmarks. Reloading resets this list.
 
-**Preferences → Backup** controls what happens before Save or Save All overwrites a file. **None** is the default. **Simple backup** keeps the previous disk bytes in `latest.bak`. **Verbose backup** keeps a timestamped copy per save. Existing profiles with backup enabled keep verbose mode. Switching modes leaves existing backups in place. If copying fails, the save stops. A failed save does not replace the previous simple backup. An interrupted save or failed rotation can leave an additional timestamped copy.
+**Preferences → Backup** controls what happens before Save or Save All overwrites a file. **Simple backup** is the default and keeps the previous disk bytes in `latest.bak`. **Verbose backup** keeps a timestamped copy per save. Existing profiles with backup enabled keep verbose mode. Switching modes leaves existing backups in place. If copying fails, the save stops. A failed save does not replace the previous simple backup. An interrupted save or failed rotation can leave an additional timestamped copy.
 
-By default, copies stay in the local profile. **Browse…** selects an existing directory and tests a write inside its private `NotepadRR Backups` subfolder. Choose a trusted location. If a cloud provider syncs that folder, it can also sync the contents of the backups. Picking a location leaves the backup mode unchanged. **Use default folder** switches back to the profile. Switching folders leaves previous copies in place. Select the previous directory again to browse them.
+By default, copies stay in the local profile. **Browse…** selects an existing directory and tests a write inside its private `DNZNotepad Backups` subfolder. Choose a trusted location. If a cloud provider syncs that folder, it can also sync the contents of the backups. Picking a location leaves the backup mode unchanged. **Use default folder** switches back to the profile. Switching folders leaves previous copies in place. Select the previous directory again to browse them.
 
 Copies are organized by source path. Each folder includes a hidden `.source` file identifying the original path. Use **File → Open Containing Folder → Show Backups for This File** to inspect copies for the current path. **Show Backups in Finder** under Backup opens the full collection, including older versions created before 0.9.35 and files saved under previous names. Open the backup in a separate tab and use **Save a Copy As…** to recover it to another path. Copies can contain sensitive data and are independent of draft recovery.
 
@@ -156,17 +156,48 @@ Enable **Print formfeed as page break** to treat U+000C as a page boundary. An i
 
 ## Updates
 
-**Preferences → MISC. → Updater proxy** follows macOS network settings by default. To use an HTTP proxy for the HTTPS update request, enter a host and port such as `proxy.example.org:3128` and choose **Apply**. Credentials and URL prefixes are rejected. **Use system settings** removes the override. Use **Check for Updates…** to see a connection failure and retry. The setting affects the next request, including the first one after a restart.
+DNZ Notepad asks once whether it may look for updates on GitHub every day. It never installs anything on its own. **Preferences → MISC. → Updates** turns the check, the automatic download and beta versions on or off.
 
-Once preferences load on each launch, NotepadRR checks the latest public release on GitHub over HTTPS. The request contains no document text, file paths or account credentials. Editing and session recovery continue while the request runs. Automatic checks stay quiet unless a newer eligible version is available. GitHub answers 60 such requests an hour for one network address. Past that, the automatic check stays quiet and a manual one reports a failure until the hour is over. Regular builds follow stable releases. An RC build checks the 30 most recent releases for a newer stable version or a later candidate with the same major, minor and patch numbers. For example, 1.0.0-rc.1 can offer 1.0.0-rc.2 and 1.0.0. It ignores 1.1.0-rc.1.
+Every update is checked against a built-in key. **Install…** opens the disk image. Quit DNZ Notepad, then drag the new version into Applications. A build without a key in `update-keys.txt` has no update source and never uses the network for updates.
 
-Use **NotepadRR → Check for Updates…** in the macOS menu bar or **Settings → Check for Updates…** inside the window to see the result. If a check is already running, the command shows its progress. Choose **Retry** after a connection error, **View Release** to open the matching GitHub page, or **Dismiss** to close the banner. Download and installation are manual. If you installed NotepadRR with Homebrew, run `brew upgrade notepadrr` instead. It quits the editor, replaces the app and keeps your tabs and unsaved text. On Linux with the package repository, update your system instead.
+## Menu bar
 
-If the list contains only betas or candidates for another version, a manual RC check reports that no compatible release was found. If a newer release lacks its Mac installer or checksum, wait for the upload to finish and choose **Retry**. Neither case interrupts startup.
+On a Mac the icon in the menu bar offers a new document, a new document from the clipboard, recent files and **Format JSON in Clipboard**. It reads the clipboard only for the two clipboard commands. Turn it off in **Preferences → General → Show in Menu Bar**.
 
-For maintainers, publish a full [GitHub Release](https://github.com/0xymg/notepadrr/releases) with a version tag such as `v0.9.47` and upload both `NotepadRR-0.9.47-68-arm64-notarized.dmg` and the matching `.dmg.sha256` file, substituting the release version and build number. Upload the same pair ending in `-x86_64-notarized.dmg` for Intel Macs. For Linux, upload everything that [`scripts/package-linux.sh`](#building-linux-packages) writes for both processors. The editor there looks for its AppImage and the checksum. The checker waits for a nonempty uploaded pair with the same build and version for the processor it was built for. Local and intermediate signed images do not trigger a banner. This checks availability only. Verify the downloaded image separately. The checker accepts tags with or without a leading `v` and ignores drafts. Mark a candidate such as `v1.0.0-rc.1` as a prerelease on GitHub. Publish a stable version with a matching numeric tag and the prerelease flag off. The Releases button provides a manual link if the check fails or no release exists. Pushing a commit or a tag alone does not trigger a notification.
+## Markdown preview
 
-Then raise `version` and every `sha256` in the [Homebrew tap](https://github.com/0xymg/homebrew-tap/blob/main/Casks/notepadrr.rb), so that `brew upgrade` finds the release. Publish the Debian and RPM packages in [their repositories](#building-linux-packages).
+Choose **View → Markdown Preview** (**⇧⌘V**) or the book in the toolbar. The page follows your text while you type. **Reading View** hides the source.
+
+Headings, links, quotes and code have their own colors, and so do file paths such as `src/main.rs`. The text grows and shrinks with the font size of the editor. Drag the line between source and page to change their widths.
+
+The preview loads nothing from the internet, so remote images show their description instead. Images beside the document appear if they are PNG, JPEG, GIF or WebP files in the same project. Web links open in your browser, and links to other Markdown files of the project open in the editor. The limit is 1 MiB.
+
+## HTML preview
+
+Right-click the tab of an HTML file and choose **HTML Preview**, or press **⇧⌘V**. The page opens in its own window with its CSS and images and follows your text, saved or not. Buttons show it at the width of a phone or a tablet.
+
+JavaScript is off until you choose **Run JavaScript**. Nothing is loaded from the internet, so libraries from a CDN stay away. Only files of the same project are shown, without hidden files.
+
+## Tab groups
+
+Right-click a tab and choose **Tab Group → New Group…**, then type a name. Drag other tabs onto the name to add them, or onto a tab outside of the group to take them out. Click the name to fold the group. A folded group shows its number of tabs and the current one. Right-click the name to rename, recolor, ungroup or close the group. Groups come back with the session. Pinned tabs cannot join one.
+
+A click with the middle mouse button closes a tab.
+
+## Format tools
+
+**Format** has tools for JSON, XML, Base64 and URLs. They use the selection, or the whole document without one. Each change is one undo step, and an error leaves the text as it was.
+
+| Command | Behavior |
+| --- | --- |
+| Format JSON, Minify JSON | Change only the whitespace between tokens. Key order, duplicate keys and numbers stay as written. Comments and trailing commas are errors. |
+| Format XML | Indents elements that contain only elements. Elements with text, CDATA or `xml:space` keep their exact content. A document with a DTD is refused. |
+| Validate JSON, Validate XML | Show the result or the position of the first error in the status bar. |
+| Escape, Unescape JSON String | Convert between text and the inside of a JSON string. |
+| Base64 Encode, Decode | Use UTF-8. Decoding accepts line breaks, missing padding and the URL-safe alphabet. Binary results are refused. |
+| URL Encode, Decode | Percent-encode one component. `+` is left alone. |
+
+Input is limited to 64 MiB and nesting to 256 levels.
 
 ## Finder integration
 
@@ -176,57 +207,57 @@ If shortcuts disappear after an upgrade, run `python3 scripts/check-installation
 
 To check a specific installation, run `python3 scripts/check-installation.py --expect 1.0.3 88` with the release and build you copied. The check stops if a different build is installed. It also reports an outdated extension version when PlugInKit supplies one. A second registration alone is informational if the correct copy is preferred.
 
-If you open NotepadRR from its disk image, a read-only volume or a temporary macOS App Translocation folder, choose **Continue Editing** to use the editor. You can search file associations and see current defaults. To change them or configure Finder, copy the app to Applications, quit the temporary copy, eject the installer and open the installed copy.
+If you open DNZ Notepad from its disk image, a read-only volume or a temporary macOS App Translocation folder, choose **Continue Editing** to use the editor. You can search file associations and see current defaults. To change them or configure Finder, copy the app to Applications, quit the temporary copy, eject the installer and open the installed copy.
 
-If the preferred path starts with `/Volumes/NotepadRR`, macOS selected the copy on the installer. This can happen even when both extensions appear enabled.
+If the preferred path starts with `/Volumes/DNZ Notepad`, macOS selected the copy on the installer. This can happen even when both extensions appear enabled.
 
-1. Once copying finishes, eject the mounted NotepadRR installers in Finder. Open `/Applications/NotepadRR.app`.
-2. If the menus are still missing, open **System Settings → General → Login Items & Extensions → By App** and click ⓘ beside **NotepadRR**. Switch **File Provider** off and back on, then click **Done**. Earlier versions may call it **Finder**. Leave Quick Look enabled.
-3. Run the check again. Right-click a folder background for **New File** and a single TXT or CSV for **Open with NotepadRR**. Press Space on a text file to check the preview.
+1. Once copying finishes, eject the mounted DNZ Notepad installers in Finder. Open `/Applications/DNZ Notepad.app`.
+2. If the menus are still missing, open **System Settings → General → Login Items & Extensions → By App** and click ⓘ beside **DNZ Notepad**. Switch **File Provider** off and back on, then click **Done**. Earlier versions may call it **Finder**. Leave Quick Look enabled.
+3. Run the check again. Right-click a folder background for **New File** and a single TXT or CSV for **Open with DNZ Notepad**. Press Space on a text file to check the preview.
 
-Run `scripts/package-dmg.sh` to create a disk image for the processor of your Mac, or [name the other one](#building-for-another-processor). Drag the app onto the Applications shortcut, eject the disk image and start the installed app. By default the app and both extensions are locally signed. For distribution, see [Notarizing a release](#notarizing-a-release).
+Run `scripts/package-dmg.sh` to create a disk image. Drag the app onto the Applications shortcut, eject the disk image and start the installed app. By default the app and both extensions are locally signed. For distribution, see [Notarizing a release](#notarizing-a-release).
 
-On first launch from Applications after installing or upgrading to 0.9.13, NotepadRR requests the plain text association from macOS once. If Finder shortcuts are enabled and NotepadRR is already your default text editor, the setup sheet stays hidden, even on first launch. Otherwise **Welcome to NotepadRR** introduces two independent settings.
+On first launch from Applications after installing or upgrading to 0.9.13, DNZ Notepad requests the plain text association from macOS once. If Finder shortcuts are enabled and DNZ Notepad is already your default text editor, the setup sheet stays hidden, even on first launch. Otherwise **Welcome to DNZ Notepad** introduces two independent settings.
 
-- **Finder shortcuts → Open Settings…** opens the macOS extension controls. Enable NotepadRR under File Providers, then switch back to the editor. A green check appears when Finder reports that the extension is enabled.
-- **Default text editor → Set as Default** asks macOS to open plain text files with NotepadRR. Confirm if macOS asks. Leave this option alone to keep your current editor.
+- **Finder shortcuts → Open Settings…** opens the macOS extension controls. Enable DNZ Notepad under File Providers, then switch back to the editor. A green check appears when Finder reports that the extension is enabled.
+- **Default text editor → Set as Default** asks macOS to open plain text files with DNZ Notepad. Confirm if macOS asks. Leave this option alone to keep your current editor.
 
 **Start Editing** or Escape closes the welcome screen without changing either setting. On later launches, the editor only shows a reminder if the Finder extension is off or missing. **Not Now** dismisses that reminder until the next launch. If the extension is missing, reinstall the complete app from the disk image.
 
-**Open with NotepadRR** in the Finder extension sends the selected paths to the editor using a temporary named pasteboard. The launch URL carries a one-time identifier. The editor accepts the selection for up to 60 seconds and releases it on receipt. The extension leaves the general clipboard alone. macOS may still ask the editor for access to a protected folder.
+**Open with DNZ Notepad** in the Finder extension sends the selected paths to the editor using a temporary named pasteboard. The launch URL carries a one-time identifier. The editor accepts the selection for up to 60 seconds and releases it on receipt. The extension leaves the general clipboard alone. macOS may still ask the editor for access to a protected folder.
 
 After an update, quit the previous app and replace the entire bundle in Applications. Eject the installer, launch the installed copy, then try the shortcut on a sample CSV. If Finder still shows the old permission alert, relaunch Finder. Use **File → Open…** (⌘O) to pick the file directly.
 
-**Open With** works independently of the extension. Select text files and choose NotepadRR from the standard Finder menu. A new launch waits for session recovery, then opens the files in tabs. Selecting a file already open activates its tab and keeps unsaved changes.
+**Open With** works independently of the extension. Select text files and choose DNZ Notepad from the standard Finder menu. A new launch waits for session recovery, then opens the files in tabs. Selecting a file already open activates its tab and keeps unsaved changes.
 
-The Finder context menu section shows whether macOS enabled the extension. Click **Manage Finder Extensions…** to open System Settings. On macOS 27, go to **General → Login Items & Extensions → By App**, click ⓘ next to **NotepadRR**, enable **File Provider** and click **Done**. Earlier versions may call this setting **Finder**. Switch back to NotepadRR to refresh the status, or click **Refresh**. The standard Open With menu and the default editor setting also work with the extension off.
+The Finder context menu section shows whether macOS enabled the extension. Click **Manage Finder Extensions…** to open System Settings. On macOS 27, go to **General → Login Items & Extensions → By App**, click ⓘ next to **DNZ Notepad**, enable **File Provider** and click **Done**. Earlier versions may call this setting **Finder**. Switch back to DNZ Notepad to refresh the status, or click **Refresh**. The standard Open With menu and the default editor setting also work with the extension off.
 
-Try the menu in a local folder. If it is missing, check that you launched the copy in Applications, ejected the installer and enabled that copy's extension. You can inspect registration with `pluginkit -mAvv -i me.ymg.notepadrr.finder`.
+Try the menu in a local folder. If it is missing, check that you launched the copy in Applications, ejected the installer and enabled that copy's extension. You can inspect registration with `pluginkit -mAvv -i com.dnz.notepad.finder`.
 
 | Right-click target | Action |
 | --- | --- |
 | Empty space in a Finder folder | **New File → Text File** suggests `Untitled.txt`. |
 | Empty space in a Finder folder | **New File → Rich Text Document** creates a valid `.rtf` and opens it in your system RTF editor. |
 | Empty space in a Finder folder | **New File → Blank Document** suggests `Untitled` without an extension. |
-| One or more recognized text or source files | **Open with NotepadRR** opens the selection in tabs. |
+| One or more recognized text or source files | **Open with DNZ Notepad** opens the selection in tabs. |
 
-The save dialog starts in the clicked folder. Choose an unused name and confirm to create the file. The editor will not overwrite an existing file from this menu. Text and blank files open in NotepadRR. The extension requests menus for folders under the filesystem root. It does not scan directories, read document contents or apply badges.
+The save dialog starts in the clicked folder. Choose an unused name and confirm to create the file. The editor will not overwrite an existing file from this menu. Text and blank files open in DNZ Notepad. The extension requests menus for folders under the filesystem root. It does not scan directories, read document contents or apply badges.
 
 ### Default editor
 
-NotepadRR requests the `.txt` default once from the installed copy in **Applications** or **~/Applications**. If prompted by macOS, confirm or decline. After that, changing the default in Finder or declining the request prevents another automatic attempt. The welcome sheet still offers a manual retry.
+DNZ Notepad requests the `.txt` default once from the installed copy in **Applications** or **~/Applications**. If prompted by macOS, confirm or decline. After that, changing the default in Finder or declining the request prevents another automatic attempt. The welcome sheet still offers a manual retry.
 
 1. Open **Settings → Preferences → File Association → Manage file associations…**.
 2. Search for a suffix such as `.csv` or a language such as **Rust**. The list includes 394 built-in extensions and any extensions from your user-defined languages. The current default app appears beside each extension.
 3. Choose **Set as Default…** on the desired row and check the affected extensions before confirming. The list refreshes when macOS responds.
 
-macOS assigns defaults by file type. For example, `.md` and `.markdown` can share a default, as can `.txt` and `.text`. A filename such as `Makefile` has no extension to assign. For ambiguous extensions such as `.ts`, NotepadRR targets a text type when available. Other formats using the same suffix can still open in their own apps.
+macOS assigns defaults by file type. For example, `.md` and `.markdown` can share a default, as can `.txt` and `.text`. A filename such as `Makefile` has no extension to assign. For ambiguous extensions such as `.ts`, DNZ Notepad targets a text type when available. Other formats using the same suffix can still open in their own apps.
 
 To switch to a different app, select a representative file in Finder, press ⌘I, choose the app under **Open with** and click **Change All**.
 
 ### Quick Look
 
-Select a file in Finder and press **Space** to preview it. Press **Space** again to close the preview. Quick Look works independently of the Finder context menu and your default editor. macOS chooses the preview provider for each file type. If needed, check **System Settings → General → Login Items & Extensions → Quick Look** for **NotepadRR Quick Look**.
+Select a file in Finder and press **Space** to preview it. Press **Space** again to close the preview. Quick Look works independently of the Finder context menu and your default editor. macOS chooses the preview provider for each file type. If needed, check **System Settings → General → Login Items & Extensions → Quick Look** for **DNZ Notepad Quick Look**.
 
 The extension supports plain text, logs, Markdown, CSV, TSV, JSON, XML, YAML, TOML and common source files. It displays the saved text, including markup, without starting the editor. It reads up to 128 KiB plus one byte to detect truncation. Open the file to read beyond the cutoff. UTF-8, UTF-16 and UTF-32 with a byte order mark, and a Windows-1252 fallback for unmarked text are supported.
 
@@ -242,12 +273,10 @@ Use a Mac with one valid **Developer ID Application** identity and its private k
 
 ```sh
 NRR_ORDER=1 scripts/notarize.sh TEAM_ID
-# The image for Intel Macs
-NRR_ARCH=x86_64 NRR_ORDER=1 scripts/notarize.sh TEAM_ID
 # To use a different existing notarytool keychain profile
 NRR_ORDER=1 scripts/notarize.sh TEAM_ID PROFILE_NAME
 # Reuse a trusted local build that passed the checks below and was made with NRR_ORDER=1
-scripts/notarize.sh TEAM_ID PROFILE_NAME --prepared-app /path/to/NotepadRR.app
+scripts/notarize.sh TEAM_ID PROFILE_NAME --prepared-app /path/to/DNZ Notepad.app
 ```
 
 Replace `TEAM_ID` with the ten-character team identifier. The default profile is `notepadrr`. If unavailable, the script offers interactive setup with your Apple Account email and an app-specific password. Enter that password only at the secure notarytool prompt. Press Return at the email prompt to stop without updating the profile.
@@ -257,7 +286,7 @@ The script signs both embedded extensions and the app with hardened runtime and 
 The prepared app must match the current project version, build, architecture, identifiers and entitlements. Use only a trusted build you produced. The packager signs a staging copy and leaves the original in place. To repeat the release checks on a downloaded image, place the checksum beside it and run the following command from the project root.
 
 ```sh
-bash scripts/verify-release.sh /path/to/NotepadRR-0.9.47-68-arm64-notarized.dmg TEAM_ID
+bash scripts/verify-release.sh /path/to/DNZNotepad-0.9.47-68-arm64-notarized.dmg TEAM_ID
 ```
 
 The check compares the filename and checksum, validates the outer signature, ticket and Gatekeeper assessment, mounts the image read-only and verifies both extensions and the app. It does not open the editor.
@@ -265,8 +294,8 @@ The check compares the filename and checksum, validates the outer signature, tic
 Rehearse an upgrade with two trusted bundles in a temporary directory. The test uses a disposable home for the CLI and the current Rust recovery store for both profile snapshots. It preserves the edited profile separately, restores the old app and original profile, then switches back to the candidate and checks the newer edits. Live Finder registration, user defaults and graphical session restoration need a separate Mac test.
 
 ```sh
-NRR_UPGRADE_FROM=/path/to/previous/NotepadRR.app \
-NRR_UPGRADE_TO=/path/to/candidate/NotepadRR.app \
+NRR_UPGRADE_FROM=/path/to/previous/DNZ Notepad.app \
+NRR_UPGRADE_TO=/path/to/candidate/DNZ Notepad.app \
 cargo test --locked --test upgrade -- --ignored
 ```
 
@@ -301,25 +330,7 @@ cargo fetch --locked --manifest-path gpui/Cargo.toml --config "$PWD/target/gpui-
 scripts/gpui.sh test --locked
 ```
 
-### Building for another processor
-
-Apple Silicon and Intel Macs have separate builds, so nobody downloads code for a processor they do not have. The scripts build for the Mac they run on. To build for Intel Macs on Apple Silicon, install the Rust library and the dependencies for that target once. Rosetta runs the result.
-
-```sh
-softwareupdate --install-rosetta
-rustup target add x86_64-apple-darwin
-cargo fetch --locked --manifest-path gpui/Cargo.toml --config "$PWD/target/gpui-compat/config.toml" --target x86_64-apple-darwin
-```
-
-Then set `NRR_ARCH` to `x86_64` for the packaging scripts. The app goes to `dist/gpui-x86_64`.
-
-```sh
-NRR_ARCH=x86_64 scripts/package-dmg.sh
-scripts/gpui.sh test --locked --target x86_64-apple-darwin
-NRR_TEST_APP=dist/gpui-x86_64/NotepadRR.app scripts/test-finder.sh
-```
-
-Rosetta checks the code but not the graphics driver. Try a release on an Intel Mac before publishing it.
+### Build cache and launch options
 
 By default the build uses a staged offline cache if `target/gpui-cargo/registry/index` exists. To use the standard Cargo cache after fetching there, run `CARGO_HOME="$HOME/.cargo" scripts/package-gpui.sh`.
 
@@ -327,7 +338,7 @@ The first window prepares Metal pipelines in parallel with AppKit startup. If th
 
 - Use ⌘N/O/S/W, ⇧⌘S and Control-Tab for documents. Use ⌘F and ⌥⌘F for search and replacement. Toggle wrap with ⌥⌘W. Fold and unfold with ⌥⌘[ and ⌥⌘].
 - Save checks the original file revision. Save and Save As use the encoding shown in the status bar. Save As requires an unused filename. The AppKit bundle retains its original profile and recovery history.
-- Local recovery is on by default. Draft text is stored in plain text under `~/Library/Application Support/me.ymg.notepadrr`, with a private directory and owner-only files. Normal checkpoints retain one older generation. File → Toggle Local Recovery removes both checkpoints when turned off. Damaged records moved aside during recovery may remain in the profile.
+- Local recovery is on by default. Draft text is stored in plain text under `~/Library/Application Support/com.dnz.notepad`, with a private directory and owner-only files. Normal checkpoints retain one older generation. File → Toggle Local Recovery removes both checkpoints when turned off. Damaged records moved aside during recovery may remain in the profile.
 - If an interruption prevents cleanup, turning recovery back on removes any remaining checkpoints before accepting new ones. While recovery is off, late writes cannot recreate them. If a window reports an invalid active tab or a relative file path, the editor keeps both existing copies. Save your documents directly if the status bar reports a recovery failure.
 - With draft recovery on, the editor schedules a checkpoint after 750 ms of inactivity or, by default, five seconds of continuous edits. **Preferences → Backup** lets you set the continuous editing interval to 1, 5, 10, 30 or 60 seconds. Quitting with ⌘Q or closing the last window flushes the current state. Closing a dirty tab and choosing Discard removes that draft. Keep a saved copy of important work. A crash can lose changes since the last completed write.
 - Restoring a draft retains its original encoding and on-disk revision. If another program changed the file, use Save As for whole documents. For ranges, see the precautions below. Unmodified tabs reopen from disk. A second process cannot write the same recovery profile.
@@ -359,7 +370,7 @@ NRR_ARCH=x86_64 scripts/package-linux.sh
 `scripts/linux-repository.sh` turns the packages into repositories for `apt`, `dnf` and `zypper`, signed with your GPG key. It needs `apt-utils`, `createrepo-c`, `gpg` and `rpm`. Give it the name of the key, the address where people will find the folder, a new folder and the packages. Use the key of the last release: the files on people's systems name it, and `apt` refuses a repository that another key signed. Pass the packages of one version for both processors. The script takes every file it gets, and `dist` keeps older versions:
 
 ```sh
-scripts/linux-repository.sh KEY https://0xymg.github.io/linux-packages target/linux-repository dist/NotepadRR-VERSION-BUILD-linux-*.{deb,rpm}
+scripts/linux-repository.sh KEY https://0xymg.github.io/linux-packages target/linux-repository dist/DNZNotepad-VERSION-BUILD-linux-*.{deb,rpm}
 ```
 
 A web server can offer the folder as it is. It has one file for each kind of system: `notepadrr.sources` belongs in `/etc/apt/sources.list.d` and `notepadrr.repo` in `/etc/yum.repos.d`, or give its address to `zypper addrepo`. The packages bring the same files from `linux`, and the script warns if they differ.
@@ -372,13 +383,13 @@ cd target/linux-packages
 rm -rf apt rpm
 cp -R ../linux-repository/. .
 git add --all
-git commit --amend --reset-author -m "Offer NotepadRR VERSION"
+git commit --amend --reset-author -m "Offer DNZ Notepad VERSION"
 git push --force
 ```
 
 ### Monitoring and large files
 
-NotepadRR checks open files in the background about every two seconds. An exclamation mark on a tab indicates an external change or an inaccessible file. Choose **Preferences → MISC. → File Status Auto-Detection → Update unmodified files silently** to reload clean tabs automatically. You can also scroll to the end after each refresh. With that option off, the editor tries to retain your cursor and scroll position. A missing file, modified buffer or cloned document keeps its contents and displays a warning. Monitoring has its own refresh cycle.
+DNZ Notepad checks open files in the background about every two seconds. An exclamation mark on a tab indicates an external change or an inaccessible file. Choose **Preferences → MISC. → File Status Auto-Detection → Update unmodified files silently** to reload clean tabs automatically. You can also scroll to the end after each refresh. With that option off, the editor tries to retain your cursor and scroll position. A missing file, modified buffer or cloned document keeps its contents and displays a warning. Monitoring has its own refresh cycle.
 
 To change a paged document, stop monitoring and choose **File → Edit Large File**. The editor checks the disk revision. Up to 128 MiB on disk, it loads the whole file in the background with a 192 MiB decoded limit. Saving in this mode also checks the encoded size.
 
@@ -434,12 +445,12 @@ Open **Settings → Preferences…**. Buttons and checkboxes take effect immedia
 | Multi-Instance & Date | Route incoming Finder and CLI requests to new windows. Each CLI invocation or group of files delivered together by Finder opens in at most one new window. Finder’s New File command waits for successful creation before opening a text tab. Cancelling the save panel leaves the window count unchanged. Already open files retain their original window. A request containing only open files does not create an empty window. Show the time first in short and long date stamps. Edit the custom date format through **Edit → Insert → Date Time (customized)**. |
 | Delimiter | Enter an opening and closing character. Option-double-click inside a pair to select its contents. Nested distinct pairs and optional multiline selection work within 64 KiB on either side. Additional word characters affect double-click and web search word selection. |
 | Performance | Choose a threshold of 1–2046 MiB. Select syntax highlighting, completion and smart highlighting independently to disable them above the threshold. Turning off the restriction remembers the threshold across launches. Each feature’s own size limits and paged file restrictions still apply. Reset preferences clears the remembered value. |
-| Cloud & Link | Select a folder managed by your sync provider. NotepadRR loads an existing `NotepadRR-settings-v1.json` or creates one from current editor preferences. It reads the file at startup and updates it when editor preferences change. The last writer wins. Keep documents, local paths, context menus, proxy, shortcuts and commands separate. **No Cloud** stops mirroring. Enable ⌘-click to open HTTP and HTTPS links. |
+| Cloud & Link | Select a folder managed by your sync provider. DNZ Notepad loads an existing `DNZNotepad-settings-v1.json` or creates one from current editor preferences. It reads the file at startup and updates it when editor preferences change. The last writer wins. Keep documents, local paths, context menus, proxy, shortcuts and commands separate. **No Cloud** stops mirroring. Enable ⌘-click to open HTTP and HTTPS links. |
 | Search Engine | Choose DuckDuckGo, Google, Yahoo!, Stack Overflow or a custom HTTPS URL with one `$(CURRENT_WORD)` in its query. Only **Search on Internet** submits a query. The command uses the selected text or the word at the caret, up to 4096 UTF-8 bytes. |
 | MISC. | Set automatic file reload and scroll behavior, Control-Tab ordering, tab previews, confirmation before Save All and the updater proxy. |
 | Context Menus | Toggle commands and use the arrows to reorder them. At least one command stays in each menu. Reset the editor or tab menu independently. Invalid lists revert to their own defaults. The Finder extension has separate menus. |
 
-**File → Open in Default Viewer** checks whether NotepadRR itself owns the file type. **View → Launch in Browser** offers Safari, Chrome, Firefox, Edge and Brave. On Linux, Chromium takes the place of Safari. Both commands require a saved, unchanged tab. They pass a local file URL to the system. The status bar distinguishes a missing browser, a missing default viewer and a file type already assigned to NotepadRR. With automatic reload off, the editor can accept a metadata-only update to a clean, regular UTF-8 file up to 10 MiB after verifying the file identity, modification time and exact bytes. Modified tabs keep the normal conflict warning.
+**File → Open in Default Viewer** checks whether DNZ Notepad itself owns the file type. **View → Launch in Browser** offers Safari, Chrome, Firefox, Edge and Brave. On Linux, Chromium takes the place of Safari. Both commands require a saved, unchanged tab. They pass a local file URL to the system. The status bar distinguishes a missing browser, a missing default viewer and a file type already assigned to DNZ Notepad. With automatic reload off, the editor can accept a metadata-only update to a clean, regular UTF-8 file up to 10 MiB after verifying the file identity, modification time and exact bytes. Modified tabs keep the normal conflict warning.
 
 **Format → Random Case** changes the selection or the current line when there is no selection. A changed result uses one editor replacement. The command leaves punctuation and emoji in place. Choose **Settings → Edit Context Menus…** to add it to the editor menu.
 
@@ -500,7 +511,7 @@ Reimport older XML definitions to pick up numeric lists and paired delimiters. R
 
 Use **Folding** to set open, middle and close markers for two code groups and comments. On **Delimiters**, enter alternatives separated by spaces and select **Pair** to match by position. In **Styles & Nesting**, select a comment or delimiter and choose the token groups allowed inside it. Colors accept six hex digits. Leave blank to use the theme.
 
-**Export XML…** writes a new UTF-8 UserLang 2.1 file. NotepadRR parses it again before writing and refuses a lossy conversion of the supported rules. A simple definition expands into advanced rules on export. The optional `nrrFunction` attribute carries the function keyword between NotepadRR installations. Unknown XML fields, comments, custom fonts and formatting are not preserved.
+**Export XML…** writes a new UTF-8 UserLang 2.1 file. DNZ Notepad parses it again before writing and refuses a lossy conversion of the supported rules. A simple definition expands into advanced rules on export. The optional `nrrFunction` attribute carries the function keyword between DNZ Notepad installations. Unknown XML fields, comments, custom fonts and formatting are not preserved.
 
 Manual selection overrides file detection. A custom extension overrides a built-in association. Choose **Automatic** to follow the filename again. Custom names appear under **User Defined** in both Language menus and in **Search Languages**. The language file is independent of draft recovery. It accepts up to 512 KiB total and 2,048 keywords per language.
 
@@ -556,7 +567,7 @@ The [language registry](../gpui/src/editor/languages.rs) lists all 171 modes and
 
 Fully loaded documents with only CR line breaks use LF in the editor for line numbering and searching. Save, Save All, Save As and Save a Copy As write CR again. Select **Format → Convert to CR (Classic Mac)** to request this output explicitly. Choose **Convert to LF** or **Convert to CRLF** to switch back. Opening a document with mixed line endings leaves its line breaks intact. Read-only pages keep their original byte offsets.
 
-Choose **Help → About NotepadRR** for the app version and license. **Help → Debug Info…** shows build and system details, available editor features and bundled extensions. It omits document text and paths. Review the report before clicking Copy. The dialog does not submit a report.
+Choose **Help → About DNZ Notepad** for the app version and license. **Help → Debug Info…** shows build and system details, available editor features and bundled extensions. It omits document text and paths. Review the report before clicking Copy. The dialog does not submit a report.
 
 ### Selection and window controls in 0.9.26
 
@@ -574,7 +585,7 @@ Use **Begin/End Select in Column Mode** to select a rectangle in either directio
 | --- | --- |
 | Hide Lines (⌃⌥H) | Collapse the current line or selected lines, including the row containing the end of the selection. The first and last document lines stay visible. Expand overlapping folds first. |
 | Show All Lines | Expand hidden lines and syntax folds. Hiding lines changes the view only. Refreshing syntax highlighting preserves manually hidden lines. Edits above a hidden range move it with the text. An edit that touches the range or either boundary expands it. |
-| Always on Top | Toggle floating level for the current macOS window. Other NotepadRR windows keep their own settings. |
+| Always on Top | Toggle floating level for the current macOS window. Other DNZ Notepad windows keep their own settings. |
 | Post-It Mode (F12) | Float the editor with a thin draggable title strip. Use the exit control, F12 or Escape to return to the previous layout and pin setting. Close an open dialog first if it handles Escape. |
 
 ### Editing commands in 0.9.25
@@ -587,11 +598,11 @@ Use **Begin/End Select in Column Mode** to select a rectangle in either directio
 
 **Search → Find (Volatile) Next** (⌃⌥F3) searches for one selected range of up to 8,192 bytes as literal text. Add Shift for **Previous**. Both commands ignore case, wrap at the end or beginning of the document and preserve the Find dialog. For paged files the scope is the loaded page.
 
-**Edit → Read-Only in NotepadRR** can lock or unlock every eligible tab in the current window. Tabs that are saving, loading, monitoring a log or displaying a read-only page are skipped. The commands leave permissions on disk and other windows unchanged.
+**Edit → Read-Only in DNZ Notepad** can lock or unlock every eligible tab in the current window. Tabs that are saving, loading, monitoring a log or displaying a read-only page are skipped. The commands leave permissions on disk and other windows unchanged.
 
 **Edit → Paste Special** works with a single selection or cursor.
 
-HTML and RTF accept UTF-8 and Unicode byte order marks, including UTF-16 LE and BE. A byte order mark takes priority. The HTML reader checks the first 4 KiB for a meta charset. The RTF reader checks the first 1 KiB of the header for a code page such as `\ansicpg1254`. RTF with a plain `\ansi` header falls back to Windows-1252 if UTF-8 decoding fails. NotepadRR inserts the source without rendering markup or loading attachments. Both the original data and decoded text must fit within 16 MiB.
+HTML and RTF accept UTF-8 and Unicode byte order marks, including UTF-16 LE and BE. A byte order mark takes priority. The HTML reader checks the first 4 KiB for a meta charset. The RTF reader checks the first 1 KiB of the header for a code page such as `\ansicpg1254`. RTF with a plain `\ansi` header falls back to Windows-1252 if UTF-8 decoding fails. DNZ Notepad inserts the source without rendering markup or loading attachments. Both the original data and decoded text must fit within 16 MiB.
 
 | Command | Result |
 | --- | --- |
@@ -704,13 +715,13 @@ In the results panel, use ↑ and ↓ to select, ← and → to fold or expand, 
 
 On paged tabs, Find All in All Pages searches the entire file in the background. Current page only and In selection search loaded text. Find All in All Opened Documents includes entire paged files. Clicking a hit loads all pages needed to select the whole match.
 
-All Pages streams bounded patterns. For an open-ended match like `BEGIN.*END`, lookaround or a backreference, NotepadRR can decode the entire file up to 64 MiB on disk. Backtracking limits still apply. Above that size, a regular expression such as `BEGIN.*END` can stream if it cannot consume a newline or depend on an absolute file anchor, and each line fits in the scan window. The window starts at 1 MiB and grows to 8 MiB of file data as needed. For longer lines, use a literal or bounded expression such as `ERROR.{0,80}`. Lookaround, backreferences and unbounded multiline patterns still need the whole-file fallback. Bounded expressions can have a calculated maximum match width of up to 1 MiB in UTF-8 bytes, including when the file uses UTF-16. The regex compiler’s own size limit still applies. Current page only and In selection accept unbounded regex on the loaded text. Set the Find All result limit to 100, 500, 1,000 or 5,000 in **Preferences → Searching**. The viewer checks file identity and version before jumping to a result.
+All Pages streams bounded patterns. For an open-ended match like `BEGIN.*END`, lookaround or a backreference, DNZ Notepad can decode the entire file up to 64 MiB on disk. Backtracking limits still apply. Above that size, a regular expression such as `BEGIN.*END` can stream if it cannot consume a newline or depend on an absolute file anchor, and each line fits in the scan window. The window starts at 1 MiB and grows to 8 MiB of file data as needed. For longer lines, use a literal or bounded expression such as `ERROR.{0,80}`. Lookaround, backreferences and unbounded multiline patterns still need the whole-file fallback. Bounded expressions can have a calculated maximum match width of up to 1 MiB in UTF-8 bytes, including when the file uses UTF-16. The regex compiler’s own size limit still applies. Current page only and In selection accept unbounded regex on the loaded text. Set the Find All result limit to 100, 500, 1,000 or 5,000 in **Preferences → Searching**. The viewer checks file identity and version before jumping to a result.
 
 ### Folders and Document Map
 
-**File → Open Folder as Workspace…** adds one or more folders to the left sidebar. **View → Folder as Workspace** hides or reopens it. The sidebar shares space with the Project Panels. Local recovery remembers the folder paths.
+**File → Open Folder as Workspace…** adds one or more folders to the left sidebar. **⌘B**, the first button of the toolbar or **View → Folder as Workspace** hides or reopens it. The sidebar shares space with the Project Panels. Local recovery remembers the folder paths.
 
-Double-click a file to open it. Click a disclosure arrow to expand a folder. Right-click a folder for **Find in Files…** with the directory filled in. Use **Locate current file** to expand the path to the active tab. Right-click a root for **Add**, **Remove** or **Remove All**. Removing a folder from the sidebar keeps its files on disk.
+Click a file to open it and a folder to expand or collapse it. Drag the right edge of the sidebar to change its width until you close the window. Right-click a folder for **Find in Files…** with the directory filled in. Use **Locate current file** to expand the path to the active tab. Right-click a root for **Add**, **Remove** or **Remove All**. Removing a folder from the sidebar keeps its files on disk.
 
 While the sidebar is open, the editor checks expanded directories for changes every two seconds. Right-click a folder and choose **Refresh** to rescan immediately. The tree skips dotfiles and symbolic links. It shows up to 20,000 rows and stops descending at depth 64. Collapse unrelated branches to make room.
 
@@ -799,12 +810,12 @@ Mark All with Bookmark line and Invert Bookmarks allow up to 10,000 resulting bo
 
 The window header gives menus priority over the document title. When space runs out, the filename stays visible on its tab. Look under **…** for menus that no longer fit. The macOS menu bar keeps its full set of menus.
 
-- **File → New Window** (⇧⌘N) opens a separate welcome screen. Open files from Finder in the active window. If a file is already open, NotepadRR brings its window and tab forward.
+- **File → New Window** (⇧⌘N) opens a separate welcome screen. Open files from Finder in the active window. If a file is already open, DNZ Notepad brings its window and tab forward.
 - Right-click a tab or open the **Window** menu. **Move Tab to New Window** detaches the live editor. **Move Tab to Other Window…** lists destinations by their current tab, or opens a new window if this is the only one. Finish saves and comparisons before moving a tab.
 - **View → Move to Other View** moves a tab to the other group. Drag a tab between strips or double-click unused space to create a document in that group. Drag the divider to resize. **View → Rotate Views** switches between side-by-side and stacked panes.
 - **View → Clone to Other View** shows the same document in both groups. Press ⌥⌘O to switch sides. Edits, undo and saving operate on one document. Changing tabs preserves clones. Closing one copy leaves the other open. Paged and monitored files cannot be cloned. Press ⌥⌘2 to join the panes.
 - **Save All** applies to the current window. Disk replacements protect open documents and project files across all windows. Settings, custom keyboard shortcuts and user-defined languages are shared.
-- Use **⌘Q** to keep all windows together with local recovery enabled. Each window reopens with its own tabs, active document, folder roots and projects. Split and clone layouts retain both panes, the active side and scroll positions when the referenced tabs can be restored. Closing a window while others remain removes it from the session. NotepadRR asks before discarding unsaved changes in that window.
+- Use **⌘Q** to keep all windows together with local recovery enabled. Each window reopens with its own tabs, active document, folder roots and projects. Split and clone layouts retain both panes, the active side and scroll positions when the referenced tabs can be restored. Closing a window while others remain removes it from the session. DNZ Notepad asks before discarding unsaved changes in that window.
 
 ### View controls and panels
 
@@ -818,7 +829,7 @@ The window header gives menus priority over the document title. When space runs 
 
 **File → Load Session…** also recognizes Notepad++ XML. **File → Export Notepad++ Session…** writes a new XML file with file references, selected tabs, views, scroll positions, selections, bookmarks, folds and tab colors. Save your documents before exporting a session. Session files omit drafts and backup contents. XML paths may be absolute Mac paths or relative to the XML folder. Normal loading skips Windows drive letters and UNC paths. The two-pane model restores the active pair or a clone when possible. A changed document, different wrapping or an unavailable fold can shift the restored view.
 
-**File → Relink Session…** opens a moved NotepadRR or Notepad++ session under a new root. Choose the session, check the old common folder shown in the prompt and choose its local counterpart. For example, if the prompt shows `C:\work\demo`, select the Mac copy of `demo`. A file at `src\main.rs` within that project must still be in `src/main.rs`. With one file, select its enclosing folder. Save another session to keep the new paths. The original session remains unchanged.
+**File → Relink Session…** opens a moved DNZ Notepad or Notepad++ session under a new root. Choose the session, check the old common folder shown in the prompt and choose its local counterpart. For example, if the prompt shows `C:\work\demo`, select the Mac copy of `demo`. A file at `src\main.rs` within that project must still be in `src/main.rs`. With one file, select its enclosing folder. Save another session to keep the new paths. The original session remains unchanged.
 
 For XML sessions, choose a separate folder for each Windows drive or UNC share. **Skip this folder** leaves that location out. Missing files and links outside the chosen folder are skipped. Paths containing `..` are rejected. Relinking uses the folder structure, so check that you have the right project before editing.
 
@@ -842,13 +853,13 @@ Right-click a tab and choose **Pin Tab** or **Unpin Tab**. Pinned tabs stay at t
 | Play the last recording | ⌥⌘P |
 | Open saved macros | ⇧⌘M |
 
-Split pairs the active tab with its previous neighbor, or with the next tab when the first is active. If only one tab is open, Split creates a blank second tab. Click a pane to work in it. Join keeps all documents open. Local recovery and saved NotepadRR sessions retain group membership, shared documents and orientation when both selected documents are restored. The divider size and the extra cursor of a background clone are temporary.
+Split pairs the active tab with its previous neighbor, or with the next tab when the first is active. If only one tab is open, Split creates a blank second tab. Click a pane to work in it. Join keeps all documents open. Local recovery and saved DNZ Notepad sessions retain group membership, shared documents and orientation when both selected documents are restored. The divider size and the extra cursor of a background clone are temporary.
 
 Compare reads the current text including unsaved edits. Choose Unified or Side by side and use Previous or Next to move between changes. Done returns to editing. Carriage returns appear as ␍ and a literal marker is escaped with ␛. This is a read-only text comparison, limited to 2 MiB and 50,000 lines per editable tab. Paged files are excluded. Changing either tab invalidates a pending comparison.
 
 Record **Find Next**, **Replace** and **Replace All** to replay a search on new text. The macro stores the pattern, mode, options and replacement. Selection-scoped Replace All uses the selection at playback. Each search runs in the document selected by the preceding steps. A single search across multiple tabs and disk writes are excluded. A missing Find Next match cancels playback so the next command cannot edit the wrong text.
 
-Case changes, sorting, trimming, joining, line movement, duplicate removal and tab conversions replay as commands. For example, record Find Next followed by Uppercase. Running it again capitalizes the new match even if it has a different length. A command recorded on a selection requires a selection at that step. Search and text commands share a 64 MiB scan budget per playback. NotepadRR computes the changes in the background and cancels if you edit the document or move the selection in the meantime.
+Case changes, sorting, trimming, joining, line movement, duplicate removal and tab conversions replay as commands. For example, record Find Next followed by Uppercase. Running it again capitalizes the new match even if it has a different length. A command recorded on a selection requires a selection at that step. Search and text commands share a 64 MiB scan budget per playback. DNZ Notepad computes the changes in the background and cancels if you edit the document or move the selection in the meantime.
 
 Record a keyboard movement or selection and replay it on new text. For example, start at a word, press Option-Shift-Right, type a replacement and stop recording. Start playback at a longer word. The new selection follows the word boundary. Arrow keys, line and document boundaries, word movement and Select All are supported. Vertical playback uses logical lines and character columns. A single deletion works on a grapheme, including combining marks. Mouse gestures, folding and file operations are outside the movement recorder.
 
@@ -858,7 +869,7 @@ Record a keyboard movement or selection and replay it on new text. For example, 
 
 For example, select a word in one tab and a placeholder in the next. In the first tab, record Copy, Next Tab and Paste. When you replay it, the two current selections supply the source and destination. Use a fixed repeat count for macros that switch documents. Review the current tab order first. The recording stores positions and directions without filenames. Navigation to or from a cloned document is unsupported because it has two independent carets.
 
-**Cancelling playback.** Press Escape while playback is pending. Before applying changes, NotepadRR checks the tab order, split view, document revisions, selections and bookmarks. All visited documents must be editable, fully loaded and have a single cursor. A missing or read-only target cancels the entire operation, including clipboard writes.
+**Cancelling playback.** Press Escape while playback is pending. Before applying changes, DNZ Notepad checks the tab order, split view, document revisions, selections and bookmarks. All visited documents must be editable, fully loaded and have a single cursor. A missing or read-only target cancels the entire operation, including clipboard writes.
 
 Record **Copy**, **Cut** or **Paste** with a single cursor in an editable tab. Copy and Cut require a selection. Paste uses the clipboard at the start of playback or the result of an earlier Copy or Cut in the same run. Each clipboard action accepts up to 1 MiB of text. A failed playback leaves the system clipboard untouched. The macro stores these commands without their clipboard contents. Text you type and search strings are still stored.
 
@@ -884,7 +895,7 @@ scripts/gpui.sh clippy --locked --all-targets -- -D warnings
 
 ## AppKit fallback
 
-The remaining sections describe the earlier AppKit build with bundle ID `me.ymg.notepadrr.appkit`.
+The remaining sections describe the earlier AppKit build with bundle ID `com.dnz.notepad.appkit`.
 
 From this directory, with full Xcode, stable Rust 1.95 and Python 3 installed, run the following. On a new machine with an empty registry cache, first run `cargo fetch --locked --target "$(rustc --print host-tuple)"` with internet access.
 
@@ -904,7 +915,7 @@ The build produces a locally ad hoc signed app in dist. Open it in Finder. A cop
 - ⌘F opens Find, ⌥⌘F opens Replace. ⌘G and ⇧⌘G navigate. Select File, Selection, Open Tabs or Folder, then use All. ⇧⌘F selects Folder. Press Escape to cancel. Regex uses Rust regex with multiline anchors and Unicode, $1 and ${name} capture expansion. No Boost lookaround, backreferences in patterns or PCRE2. Escaped mode interprets backslash n, t and r.
 - The Encoding menu separates reopening from conversion. A BOM wins. Reopen discards edits only after confirmation and successful reading. Protected files can be edited in memory then saved elsewhere. If the status says Changed on disk, use Save As or reload. The status EOL is sampled on load.
 - Logs at or above 100 MiB and lines reaching 256 KiB open in a read-only 64 KiB page viewer. Use ⌘[ and ⌘] for pages, ⇧⌘E for the last page, ⇧⌘B for the first. Find advances by case-sensitive UTF-8 literal. Line numbers are page-local.
-- Private settings, manifest and drafts are under ~/Library/Application Support/me.ymg.notepadrr.appkit. Drafts are local plaintext protected by filesystem permissions, with one prior generation. Recovery checkpoints after 750 ms idle, every five seconds and at quit. Turning off recovery stops new checkpoints. Use Clear recovery history to remove prior records. Quit prompts for unsaved work when recovery is off.
+- Private settings, manifest and drafts are under ~/Library/Application Support/com.dnz.notepad.appkit. Drafts are local plaintext protected by filesystem permissions, with one prior generation. Recovery checkpoints after 750 ms idle, every five seconds and at quit. Turning off recovery stops new checkpoints. Use Clear recovery history to remove prior records. Quit prompts for unsaved work when recovery is off.
 
 ## Engineering and verification
 
