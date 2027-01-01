@@ -36,7 +36,7 @@ Char	문자
 Character Panel	문자 패널
 Check for Updates…	업데이트 확인…
 Choose language  ⌥⌘L	언어 선택  ⌥⌘L
-Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	NotepadRR에서 열 파일 확장자를 선택하십시오. 확장자나 언어로 검색하고 현재 기본 앱을 확인할 수 있습니다.
+Choose which file extensions open in DNZ Notepad. Search by extension or language and check the current default app.	DNZ Notepad에서 열 파일 확장자를 선택하십시오. 확장자나 언어로 검색하고 현재 기본 앱을 확인할 수 있습니다.
 Clear	지우기
 Clear 1st Style	스타일 1 지우기
 Clear 2nd Style	스타일 2 지우기
@@ -547,17 +547,13 @@ Unknown command variable.	알 수 없는 명령 변수입니다.
 Save the document first.	먼저 문서를 저장하십시오.
 Invalid file path.	파일 경로가 유효하지 않습니다.
 Command changed in another window. Reopen it.	다른 윈도우에서 명령이 변경되었습니다. 다시 여십시오.
-Releases	릴리스
-View Release	릴리스 보기
-No compatible release was found for this version.	이 버전과 호환되는 릴리스를 찾을 수 없습니다.
-A newer release is missing its Mac installer or checksum. Try again later.	새 릴리스에 Mac 설치 프로그램 또는 체크섬이 없습니다. 나중에 다시 시도하십시오.
 Retry	다시 시도
 Dismiss	닫기
 Couldn’t check for updates. Try again later.	업데이트를 확인할 수 없습니다. 나중에 다시 시도하십시오.
 Checking for updates…	업데이트 확인 중…
 Copy to Clipboard	클립보드에 복사
 Paste Special	특수 붙여넣기
-Read-Only in NotepadRR	NotepadRR 읽기 전용
+Read-Only in DNZ Notepad	DNZ Notepad 읽기 전용
 Date Time (short)	날짜 및 시간 (짧게)
 Date Time (long)	날짜 및 시간 (길게)
 Date Time (customized)	날짜 및 시간 (사용자 지정)
@@ -592,7 +588,7 @@ Text Direction RTL	텍스트 방향 오른쪽→왼쪽
 Print Now	바로 인쇄
 Convert to CR (Classic Mac)	CR로 변환 (클래식 Mac)
 Help	도움말
-About NotepadRR	NotepadRR에 관하여
+About DNZ Notepad	DNZ Notepad에 관하여
 Debug Info…	디버그 정보…
 Highlighting	강조
 Highlight Matching Tags	짝 태그 강조
@@ -616,7 +612,7 @@ Searching…	검색 중…
  · previous results limited	 · 이전 결과 제한됨
 Results changed. Run the original search again.	결과가 변경되었습니다. 원래 검색을 다시 실행하십시오.
 File changed. Run the original search again.	파일이 변경되었습니다. 원래 검색을 다시 실행하십시오.
-Quit NotepadRR	NotepadRR 종료
+Quit DNZ Notepad	DNZ Notepad 종료
 Settings store unavailable	설정 저장소를 사용할 수 없음
 Shortcut conflict. Clear the other assignment first.	단축키가 충돌합니다. 먼저 다른 할당을 지우십시오.
 Shortcut already used by a macro	매크로에서 이미 사용 중인 단축키
@@ -1252,7 +1248,7 @@ Invalid file name	유효하지 않은 파일 이름
 Opened in another application	다른 응용 프로그램에서 열림
 Browser not installed	브라우저가 설치되어 있지 않음
 No default viewer for this file	이 파일의 기본 뷰어가 없음
-NotepadRR is the default viewer for this file	NotepadRR이 이 파일의 기본 뷰어입니다
+DNZ Notepad is the default viewer for this file	DNZ Notepad이 이 파일의 기본 뷰어입니다
 Could not open this file in another application	다른 응용 프로그램에서 이 파일을 열 수 없음
 Select a word or up to 4096 bytes of text	단어 또는 최대 4096바이트의 텍스트를 선택하십시오
 Could not save preferences	환경설정을 저장할 수 없음
@@ -1288,14 +1284,13 @@ New filename	새 파일 이름
 Insert Date and Time	날짜 및 시간 삽입
 Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	yyyy-MM-dd HH:mm:ss와 같은 날짜 패턴을 사용하십시오. 그대로 표시할 단어는 작은따옴표로 묶으십시오.
 Date and time format	날짜 및 시간 형식
-Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	파일 유형을 여는 응용 프로그램은 데스크탑 환경에서 결정합니다. 데스크탑 설정에서 NotepadRR을 선택하거나, 파일 관리자에서 파일을 오른쪽 클릭하고 다음으로 열기를 선택하십시오.
+Your desktop decides which application opens a type of file. Choose DNZ Notepad in its settings, or right-click a file in the file manager and choose Open With.	파일 유형을 여는 응용 프로그램은 데스크탑 환경에서 결정합니다. 데스크탑 설정에서 DNZ Notepad을 선택하거나, 파일 관리자에서 파일을 오른쪽 클릭하고 다음으로 열기를 선택하십시오.
 File changed. Nothing moved.	파일이 변경되었습니다. 아무것도 이동하지 않았습니다.
 Could not move this file to the Trash	이 파일을 휴지통으로 이동할 수 없음
 Open dialog unavailable	열기 대화상자를 사용할 수 없음
 Quit {}	{} 종료
-NotepadRR {0} is available. You have {1}.	NotepadRR {0} 버전을 사용할 수 있습니다. 현재 버전은 {1}입니다.
-NotepadRR {} is up to date.	NotepadRR {}은(는) 최신 버전입니다.
-No public release found on GitHub. You have {}.	GitHub에서 공개 릴리스를 찾을 수 없습니다. 현재 버전은 {}입니다.
+DNZ Notepad {0} is available. You have {1}.	DNZ Notepad {0} 버전을 사용할 수 있습니다. 현재 버전은 {1}입니다.
+DNZ Notepad {} is up to date.	DNZ Notepad {}은(는) 최신 버전입니다.
 1 position	위치 1개
 {} positions	위치 {}개
 Enabled. Right-click a folder background for New File or a text file for Open with {}.	켜져 있습니다. 폴더 배경을 오른쪽 클릭하면 새 파일을 만들고, 텍스트 파일을 오른쪽 클릭하면 {}(으)로 열 수 있습니다.
@@ -1370,7 +1365,7 @@ Changes on disk cannot be undone in the editor.	디스크의 변경 사항은 �
 Document changed. Try again.	문서가 변경되었습니다. 다시 시도하십시오.
 Over 50,000 highlights. Clear this style or narrow your search.	강조 표시가 50,000개를 초과합니다. 이 스타일을 지우거나 검색 범위를 좁히십시오.
 Could not install nrr	nrr을 설치할 수 없음
-Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	~/.local/bin에 이 NotepadRR의 링크를 만듭니다. 셸 설정과 기존 명령어는 변경되지 않습니다.
+Create a link in ~/.local/bin to this copy of DNZ Notepad. Your shell settings and existing commands will stay unchanged.	~/.local/bin에 이 DNZ Notepad의 링크를 만듭니다. 셸 설정과 기존 명령어는 변경되지 않습니다.
 Install	설치
 Install the nrr command?	nrr 명령어를 설치하시겠습니까?
 nrr installed	nrr이 설치됨
@@ -1482,3 +1477,74 @@ Run and Save Macros	매크로 실행 및 저장
 Language exported.	언어를 내보냈습니다.
 Strike	취소선
 Panel {}:	패널 {}:
+Format JSON	JSON 서식 지정
+Minify JSON	JSON 압축
+Validate JSON	JSON 검사
+Escape JSON String	JSON 문자열 이스케이프
+Unescape JSON String	JSON 문자열 이스케이프 해제
+Format XML	XML 서식 지정
+Validate XML	XML 검사
+Encode and Decode	인코딩 및 디코딩
+Base64 Encode	Base64 인코딩
+Base64 Decode	Base64 디코딩
+URL Encode	URL 인코딩
+URL Decode	URL 디코딩
+Valid JSON	유효한 JSON
+Valid XML	유효한 XML
+Nothing to change	변경할 내용 없음
+This build has no update source	이 빌드에는 업데이트 소스가 없습니다
+There is no text to process	처리할 텍스트가 없습니다
+Text is larger than 64 MiB	텍스트가 64 MiB보다 큽니다
+Invalid JSON string escape	잘못된 JSON 문자열 이스케이프
+Invalid Base64 text	잘못된 Base64 텍스트
+Invalid percent encoding	잘못된 퍼센트 인코딩
+The decoded data is binary, not UTF-8 text	디코딩한 데이터는 UTF-8 텍스트가 아닌 바이너리입니다
+Check GitHub for updates once a day? Nothing is installed without your click.	하루에 한 번 GitHub에서 업데이트를 확인할까요? 클릭하지 않으면 아무것도 설치되지 않습니다.
+Downloading DNZ Notepad {}…	DNZ Notepad {} 다운로드 중…
+DNZ Notepad {} is downloaded and verified.	DNZ Notepad {} 다운로드 및 검증이 완료되었습니다.
+Quit DNZ Notepad, then drag the new version into Applications.	DNZ Notepad를 종료한 다음 새 버전을 응용 프로그램으로 드래그하세요.
+The update could not be verified and was discarded.	업데이트를 검증할 수 없어 삭제했습니다.
+Allow	허용
+Don’t Check	확인 안 함
+Download	다운로드
+Release Notes	릴리스 노트
+Skip This Version	이 버전 건너뛰기
+Later	나중에
+Install…	설치…
+Updates	업데이트
+Check for updates once a day	하루에 한 번 업데이트 확인
+Download updates automatically	업데이트 자동 다운로드
+Include beta versions	베타 버전 포함
+Updates are never installed without your click.	클릭하지 않으면 업데이트가 설치되지 않습니다.
+Show in Menu Bar	메뉴 막대에 표시
+New from Clipboard	클립보드에서 새로 만들기
+Format JSON in Clipboard	클립보드의 JSON 서식 지정
+Show DNZ Notepad	DNZ Notepad 보기
+The clipboard has no text	클립보드에 텍스트가 없습니다
+Formatted the JSON in the clipboard	클립보드의 JSON 서식을 지정했습니다
+Markdown Preview	Markdown 미리보기
+Close Markdown Preview	Markdown 미리보기 닫기
+Reading View	읽기 보기
+Open a Markdown file to see its preview.	미리보기를 보려면 Markdown 파일을 여세요.
+The preview is limited to 1 MiB.	미리보기는 1 MiB로 제한됩니다.
+This link was not opened	이 링크를 열지 않았습니다
+Preview  ⇧⌘V	미리보기  ⇧⌘V
+HTML Preview	HTML 미리보기
+Run JavaScript	JavaScript 실행
+Phone	휴대폰
+Tablet	태블릿
+Full Width	전체 너비
+JavaScript and the internet are off	JavaScript와 인터넷이 꺼져 있습니다
+The internet is off	인터넷이 꺼져 있습니다
+The HTML preview could not start	HTML 미리보기를 시작할 수 없습니다
+Folder sidebar  ⌘B	폴더 사이드바  ⌘B
+Tab Group	탭 그룹
+New Group…	새 그룹…
+Remove from Group	그룹에서 제거
+Group {}	그룹 {}
+Rename Group…	그룹 이름 변경…
+Group Color	그룹 색상
+Ungroup Tabs	탭 그룹 해제
+Close Group	그룹 닫기
+Group name	그룹 이름
+Choose another group name	다른 그룹 이름을 선택하세요

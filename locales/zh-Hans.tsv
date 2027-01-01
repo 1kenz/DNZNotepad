@@ -36,7 +36,7 @@ Char	字符
 Character Panel	字符面板
 Check for Updates…	检查更新…
 Choose language  ⌥⌘L	选择语言  ⌥⌘L
-Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	选择用 NotepadRR 打开的文件扩展名。可按扩展名或语言搜索，并查看当前的默认应用。
+Choose which file extensions open in DNZ Notepad. Search by extension or language and check the current default app.	选择用 DNZ Notepad 打开的文件扩展名。可按扩展名或语言搜索，并查看当前的默认应用。
 Clear	清除
 Clear 1st Style	清除样式 1
 Clear 2nd Style	清除样式 2
@@ -547,17 +547,13 @@ Unknown command variable.	未知的命令变量。
 Save the document first.	请先保存文档。
 Invalid file path.	文件路径无效。
 Command changed in another window. Reopen it.	命令已在其他窗口中更改。请重新打开。
-Releases	版本发布
-View Release	查看新版本
-No compatible release was found for this version.	未找到与此版本兼容的发布版本。
-A newer release is missing its Mac installer or checksum. Try again later.	新版本缺少 Mac 安装包或校验和。请稍后再试。
 Retry	重试
 Dismiss	关闭
 Couldn’t check for updates. Try again later.	无法检查更新。请稍后再试。
 Checking for updates…	正在检查更新…
 Copy to Clipboard	复制到剪贴板
 Paste Special	选择性粘贴
-Read-Only in NotepadRR	在 NotepadRR 中只读
+Read-Only in DNZ Notepad	在 DNZ Notepad 中只读
 Date Time (short)	日期时间（短）
 Date Time (long)	日期时间（长）
 Date Time (customized)	日期时间（自定义）
@@ -592,7 +588,7 @@ Text Direction RTL	文字方向从右到左
 Print Now	立即打印
 Convert to CR (Classic Mac)	转换为 CR（经典 Mac）
 Help	帮助
-About NotepadRR	关于 NotepadRR
+About DNZ Notepad	关于 DNZ Notepad
 Debug Info…	调试信息…
 Highlighting	高亮
 Highlight Matching Tags	高亮匹配的标签
@@ -616,7 +612,7 @@ Searching…	正在搜索…
  · previous results limited	 · 之前的结果已截断
 Results changed. Run the original search again.	结果已更改。请重新运行原来的搜索。
 File changed. Run the original search again.	文件已更改。请重新运行原来的搜索。
-Quit NotepadRR	退出 NotepadRR
+Quit DNZ Notepad	退出 DNZ Notepad
 Settings store unavailable	设置存储不可用
 Shortcut conflict. Clear the other assignment first.	快捷键冲突。请先清除另一处的设定。
 Shortcut already used by a macro	快捷键已被某个宏使用
@@ -1252,7 +1248,7 @@ Invalid file name	文件名无效
 Opened in another application	已在其他应用中打开
 Browser not installed	未安装该浏览器
 No default viewer for this file	此文件没有默认查看器
-NotepadRR is the default viewer for this file	NotepadRR 是此文件的默认查看器
+DNZ Notepad is the default viewer for this file	DNZ Notepad 是此文件的默认查看器
 Could not open this file in another application	无法在其他应用中打开此文件
 Select a word or up to 4096 bytes of text	请选中一个单词或不超过 4096 字节的文本
 Could not save preferences	无法保存偏好设置
@@ -1288,14 +1284,13 @@ New filename	新文件名
 Insert Date and Time	插入日期和时间
 Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	请使用日期格式，例如 yyyy-MM-dd HH:mm:ss。原样输出的文字请放在单引号内。
 Date and time format	日期和时间格式
-Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	文件类型由哪个应用打开取决于桌面环境。请在桌面设置中选择 NotepadRR，或在文件管理器中右键点击文件并选择“打开方式”。
+Your desktop decides which application opens a type of file. Choose DNZ Notepad in its settings, or right-click a file in the file manager and choose Open With.	文件类型由哪个应用打开取决于桌面环境。请在桌面设置中选择 DNZ Notepad，或在文件管理器中右键点击文件并选择“打开方式”。
 File changed. Nothing moved.	文件已更改。未移动任何内容。
 Could not move this file to the Trash	无法将此文件移到废纸篓
 Open dialog unavailable	“打开”对话框不可用
 Quit {}	退出 {}
-NotepadRR {0} is available. You have {1}.	NotepadRR {0} 现已推出。当前版本为 {1}。
-NotepadRR {} is up to date.	NotepadRR {} 已是最新版本。
-No public release found on GitHub. You have {}.	在 GitHub 上未找到公开发布版本。当前版本为 {}。
+DNZ Notepad {0} is available. You have {1}.	DNZ Notepad {0} 现已推出。当前版本为 {1}。
+DNZ Notepad {} is up to date.	DNZ Notepad {} 已是最新版本。
 1 position	1 个位置
 {} positions	{} 个位置
 Enabled. Right-click a folder background for New File or a text file for Open with {}.	已启用。右键点击文件夹空白处可新建文件，右键点击文本文件可用 {} 打开。
@@ -1370,7 +1365,7 @@ Changes on disk cannot be undone in the editor.	磁盘上的更改无法在编�
 Document changed. Try again.	文档已更改。请重试。
 Over 50,000 highlights. Clear this style or narrow your search.	高亮超过 50,000 处。请清除此样式或缩小搜索范围。
 Could not install nrr	无法安装 nrr
-Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	将在 ~/.local/bin 中创建指向此 NotepadRR 副本的链接。Shell 设置和现有命令不会改变。
+Create a link in ~/.local/bin to this copy of DNZ Notepad. Your shell settings and existing commands will stay unchanged.	将在 ~/.local/bin 中创建指向此 DNZ Notepad 副本的链接。Shell 设置和现有命令不会改变。
 Install	安装
 Install the nrr command?	安装 nrr 命令？
 nrr installed	nrr 已安装
@@ -1482,3 +1477,74 @@ Run and Save Macros	运行和保存宏
 Language exported.	语言已导出。
 Strike	删除线
 Panel {}:	面板 {}：
+Format JSON	格式化 JSON
+Minify JSON	压缩 JSON
+Validate JSON	验证 JSON
+Escape JSON String	转义 JSON 字符串
+Unescape JSON String	取消转义 JSON 字符串
+Format XML	格式化 XML
+Validate XML	验证 XML
+Encode and Decode	编码与解码
+Base64 Encode	Base64 编码
+Base64 Decode	Base64 解码
+URL Encode	URL 编码
+URL Decode	URL 解码
+Valid JSON	JSON 有效
+Valid XML	XML 有效
+Nothing to change	没有需要更改的内容
+This build has no update source	此版本没有更新来源
+There is no text to process	没有可处理的文本
+Text is larger than 64 MiB	文本大于 64 MiB
+Invalid JSON string escape	JSON 字符串转义无效
+Invalid Base64 text	Base64 文本无效
+Invalid percent encoding	百分号编码无效
+The decoded data is binary, not UTF-8 text	解码后的数据是二进制，不是 UTF-8 文本
+Check GitHub for updates once a day? Nothing is installed without your click.	每天在 GitHub 上检查一次更新吗？未经您点击，不会安装任何内容。
+Downloading DNZ Notepad {}…	正在下载 DNZ Notepad {}…
+DNZ Notepad {} is downloaded and verified.	DNZ Notepad {} 已下载并通过验证。
+Quit DNZ Notepad, then drag the new version into Applications.	请退出 DNZ Notepad，然后将新版本拖到“应用程序”。
+The update could not be verified and was discarded.	更新无法验证，已被丢弃。
+Allow	允许
+Don’t Check	不检查
+Download	下载
+Release Notes	发行说明
+Skip This Version	跳过此版本
+Later	以后
+Install…	安装…
+Updates	更新
+Check for updates once a day	每天检查一次更新
+Download updates automatically	自动下载更新
+Include beta versions	包括测试版
+Updates are never installed without your click.	未经您点击，绝不会安装更新。
+Show in Menu Bar	在菜单栏中显示
+New from Clipboard	从剪贴板新建
+Format JSON in Clipboard	格式化剪贴板中的 JSON
+Show DNZ Notepad	显示 DNZ Notepad
+The clipboard has no text	剪贴板中没有文本
+Formatted the JSON in the clipboard	已格式化剪贴板中的 JSON
+Markdown Preview	Markdown 预览
+Close Markdown Preview	关闭 Markdown 预览
+Reading View	阅读视图
+Open a Markdown file to see its preview.	打开 Markdown 文件以查看预览。
+The preview is limited to 1 MiB.	预览限制为 1 MiB。
+This link was not opened	此链接未打开
+Preview  ⇧⌘V	预览  ⇧⌘V
+HTML Preview	HTML 预览
+Run JavaScript	运行 JavaScript
+Phone	手机
+Tablet	平板
+Full Width	全宽
+JavaScript and the internet are off	JavaScript 和网络已关闭
+The internet is off	网络已关闭
+The HTML preview could not start	无法启动 HTML 预览
+Folder sidebar  ⌘B	文件夹侧边栏  ⌘B
+Tab Group	标签页组
+New Group…	新建组…
+Remove from Group	从组中移除
+Group {}	组 {}
+Rename Group…	重命名组…
+Group Color	组颜色
+Ungroup Tabs	取消标签页分组
+Close Group	关闭组
+Group name	组名称
+Choose another group name	请选择其他组名称

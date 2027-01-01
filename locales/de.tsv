@@ -36,7 +36,7 @@ Char	Zch.
 Character Panel	Zeichentabelle
 Check for Updates…	Nach Updates suchen …
 Choose language  ⌥⌘L	Sprache wählen  ⌥⌘L
-Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	Wählen Sie, welche Dateierweiterungen in NotepadRR geöffnet werden. Suchen Sie nach Erweiterung oder Sprache und prüfen Sie die aktuelle Standard-App.
+Choose which file extensions open in DNZ Notepad. Search by extension or language and check the current default app.	Wählen Sie, welche Dateierweiterungen in DNZ Notepad geöffnet werden. Suchen Sie nach Erweiterung oder Sprache und prüfen Sie die aktuelle Standard-App.
 Clear	Löschen
 Clear 1st Style	1. Stil entfernen
 Clear 2nd Style	2. Stil entfernen
@@ -547,17 +547,13 @@ Unknown command variable.	Unbekannte Befehlsvariable.
 Save the document first.	Speichern Sie zuerst das Dokument.
 Invalid file path.	Ungültiger Dateipfad.
 Command changed in another window. Reopen it.	Der Befehl wurde in einem anderen Fenster geändert. Öffnen Sie ihn erneut.
-Releases	Versionen
-View Release	Version ansehen
-No compatible release was found for this version.	Für diese Version wurde kein kompatibles Release gefunden.
-A newer release is missing its Mac installer or checksum. Try again later.	Bei einer neueren Version fehlt das Mac-Installationsprogramm oder die Prüfsumme. Versuchen Sie es später erneut.
 Retry	Erneut versuchen
 Dismiss	Schließen
 Couldn’t check for updates. Try again later.	Die Suche nach Updates ist fehlgeschlagen. Versuchen Sie es später erneut.
 Checking for updates…	Suche nach Updates …
 Copy to Clipboard	In Zwischenablage kopieren
 Paste Special	Spezielles Einfügen
-Read-Only in NotepadRR	Schreibgeschützt in NotepadRR
+Read-Only in DNZ Notepad	Schreibgeschützt in DNZ Notepad
 Date Time (short)	Datum und Uhrzeit (kurz)
 Date Time (long)	Datum und Uhrzeit (lang)
 Date Time (customized)	Datum und Uhrzeit (angepasst)
@@ -592,7 +588,7 @@ Text Direction RTL	Text von rechts nach links
 Print Now	Jetzt drucken
 Convert to CR (Classic Mac)	In CR umwandeln (klassischer Mac)
 Help	Hilfe
-About NotepadRR	Über NotepadRR
+About DNZ Notepad	Über DNZ Notepad
 Debug Info…	Debug-Informationen …
 Highlighting	Hervorhebung
 Highlight Matching Tags	Zusammengehörige Tags hervorheben
@@ -616,7 +612,7 @@ Searching…	Suche läuft …
  · previous results limited	 · frühere Ergebnisse begrenzt
 Results changed. Run the original search again.	Ergebnisse geändert. Führen Sie die ursprüngliche Suche erneut aus.
 File changed. Run the original search again.	Datei geändert. Führen Sie die ursprüngliche Suche erneut aus.
-Quit NotepadRR	NotepadRR beenden
+Quit DNZ Notepad	DNZ Notepad beenden
 Settings store unavailable	Einstellungsspeicher nicht verfügbar
 Shortcut conflict. Clear the other assignment first.	Tastenkürzel-Konflikt. Entfernen Sie zuerst die andere Zuweisung.
 Shortcut already used by a macro	Tastenkürzel wird bereits von einem Makro verwendet
@@ -1252,7 +1248,7 @@ Invalid file name	Ungültiger Dateiname
 Opened in another application	In einem anderen Programm geöffnet
 Browser not installed	Browser nicht installiert
 No default viewer for this file	Kein Standardprogramm für diese Datei
-NotepadRR is the default viewer for this file	NotepadRR ist das Standardprogramm für diese Datei
+DNZ Notepad is the default viewer for this file	DNZ Notepad ist das Standardprogramm für diese Datei
 Could not open this file in another application	Datei konnte nicht in einem anderen Programm geöffnet werden
 Select a word or up to 4096 bytes of text	Wählen Sie ein Wort oder bis zu 4096 Byte Text aus
 Could not save preferences	Einstellungen konnten nicht gespeichert werden
@@ -1288,14 +1284,13 @@ New filename	Neuer Dateiname
 Insert Date and Time	Datum und Uhrzeit einfügen
 Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	Verwenden Sie ein Datumsmuster wie yyyy-MM-dd HH:mm:ss. Setzen Sie feste Wörter in einfache Anführungszeichen.
 Date and time format	Datums- und Uhrzeitformat
-Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	Ihre Desktop-Umgebung legt fest, welches Programm einen Dateityp öffnet. Wählen Sie NotepadRR in deren Einstellungen oder klicken Sie in der Dateiverwaltung mit der rechten Maustaste auf eine Datei und wählen Sie „Öffnen mit“.
+Your desktop decides which application opens a type of file. Choose DNZ Notepad in its settings, or right-click a file in the file manager and choose Open With.	Ihre Desktop-Umgebung legt fest, welches Programm einen Dateityp öffnet. Wählen Sie DNZ Notepad in deren Einstellungen oder klicken Sie in der Dateiverwaltung mit der rechten Maustaste auf eine Datei und wählen Sie „Öffnen mit“.
 File changed. Nothing moved.	Datei geändert. Es wurde nichts verschoben.
 Could not move this file to the Trash	Diese Datei konnte nicht in den Papierkorb gelegt werden
 Open dialog unavailable	Öffnen-Dialog nicht verfügbar
 Quit {}	{} beenden
-NotepadRR {0} is available. You have {1}.	NotepadRR {0} ist verfügbar. Sie haben {1}.
-NotepadRR {} is up to date.	NotepadRR {} ist aktuell.
-No public release found on GitHub. You have {}.	Auf GitHub wurde keine öffentliche Version gefunden. Sie haben {}.
+DNZ Notepad {0} is available. You have {1}.	DNZ Notepad {0} ist verfügbar. Sie haben {1}.
+DNZ Notepad {} is up to date.	DNZ Notepad {} ist aktuell.
 1 position	1 Position
 {} positions	{} Positionen
 Enabled. Right-click a folder background for New File or a text file for Open with {}.	Eingeschaltet. Klicken Sie mit der rechten Maustaste auf einen Ordnerhintergrund für „Neue Datei“ oder auf eine Textdatei für „Öffnen mit {}“.
@@ -1370,7 +1365,7 @@ Changes on disk cannot be undone in the editor.	Änderungen auf dem Datenträger
 Document changed. Try again.	Dokument geändert. Versuchen Sie es erneut.
 Over 50,000 highlights. Clear this style or narrow your search.	Mehr als 50.000 Hervorhebungen. Entfernen Sie diesen Stil oder grenzen Sie die Suche ein.
 Could not install nrr	nrr konnte nicht installiert werden
-Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	In ~/.local/bin wird ein Link zu dieser Kopie von NotepadRR erstellt. Ihre Shell-Einstellungen und vorhandene Befehle bleiben unverändert.
+Create a link in ~/.local/bin to this copy of DNZ Notepad. Your shell settings and existing commands will stay unchanged.	In ~/.local/bin wird ein Link zu dieser Kopie von DNZ Notepad erstellt. Ihre Shell-Einstellungen und vorhandene Befehle bleiben unverändert.
 Install	Installieren
 Install the nrr command?	Befehl nrr installieren?
 nrr installed	nrr installiert
@@ -1482,3 +1477,74 @@ Run and Save Macros	Makros ausführen und speichern
 Language exported.	Sprache exportiert.
 Strike	Durchgestrichen
 Panel {}:	Bereich {}:
+Format JSON	JSON formatieren
+Minify JSON	JSON verkleinern
+Validate JSON	JSON prüfen
+Escape JSON String	JSON-Zeichenkette maskieren
+Unescape JSON String	JSON-Maskierung aufheben
+Format XML	XML formatieren
+Validate XML	XML prüfen
+Encode and Decode	Kodieren und Dekodieren
+Base64 Encode	Base64 kodieren
+Base64 Decode	Base64 dekodieren
+URL Encode	URL kodieren
+URL Decode	URL dekodieren
+Valid JSON	Gültiges JSON
+Valid XML	Gültiges XML
+Nothing to change	Nichts zu ändern
+This build has no update source	Diese Version hat keine Updatequelle
+There is no text to process	Kein Text zum Verarbeiten
+Text is larger than 64 MiB	Der Text ist größer als 64 MiB
+Invalid JSON string escape	Ungültige JSON-Maskierung
+Invalid Base64 text	Ungültiger Base64-Text
+Invalid percent encoding	Ungültige Prozentkodierung
+The decoded data is binary, not UTF-8 text	Die dekodierten Daten sind binär, kein UTF-8-Text
+Check GitHub for updates once a day? Nothing is installed without your click.	Einmal täglich auf GitHub nach Updates suchen? Ohne Ihren Klick wird nichts installiert.
+Downloading DNZ Notepad {}…	DNZ Notepad {} wird geladen…
+DNZ Notepad {} is downloaded and verified.	DNZ Notepad {} ist geladen und geprüft.
+Quit DNZ Notepad, then drag the new version into Applications.	Beenden Sie DNZ Notepad und ziehen Sie die neue Version in den Ordner „Programme“.
+The update could not be verified and was discarded.	Das Update konnte nicht geprüft werden und wurde verworfen.
+Allow	Erlauben
+Don’t Check	Nicht suchen
+Download	Laden
+Release Notes	Versionshinweise
+Skip This Version	Diese Version überspringen
+Later	Später
+Install…	Installieren…
+Updates	Updates
+Check for updates once a day	Einmal täglich nach Updates suchen
+Download updates automatically	Updates automatisch laden
+Include beta versions	Beta-Versionen einbeziehen
+Updates are never installed without your click.	Ohne Ihren Klick wird kein Update installiert.
+Show in Menu Bar	In der Menüleiste anzeigen
+New from Clipboard	Neu aus der Zwischenablage
+Format JSON in Clipboard	JSON in der Zwischenablage formatieren
+Show DNZ Notepad	DNZ Notepad anzeigen
+The clipboard has no text	Die Zwischenablage enthält keinen Text
+Formatted the JSON in the clipboard	JSON in der Zwischenablage formatiert
+Markdown Preview	Markdown-Vorschau
+Close Markdown Preview	Markdown-Vorschau schließen
+Reading View	Leseansicht
+Open a Markdown file to see its preview.	Öffnen Sie eine Markdown-Datei, um die Vorschau zu sehen.
+The preview is limited to 1 MiB.	Die Vorschau ist auf 1 MiB begrenzt.
+This link was not opened	Dieser Link wurde nicht geöffnet
+Preview  ⇧⌘V	Vorschau  ⇧⌘V
+HTML Preview	HTML-Vorschau
+Run JavaScript	JavaScript ausführen
+Phone	Smartphone
+Tablet	Tablet
+Full Width	Volle Breite
+JavaScript and the internet are off	JavaScript und Internet sind aus
+The internet is off	Das Internet ist aus
+The HTML preview could not start	Die HTML-Vorschau konnte nicht gestartet werden
+Folder sidebar  ⌘B	Ordner-Seitenleiste  ⌘B
+Tab Group	Tab-Gruppe
+New Group…	Neue Gruppe …
+Remove from Group	Aus Gruppe entfernen
+Group {}	Gruppe {}
+Rename Group…	Gruppe umbenennen …
+Group Color	Gruppenfarbe
+Ungroup Tabs	Gruppierung aufheben
+Close Group	Gruppe schließen
+Group name	Gruppenname
+Choose another group name	Wählen Sie einen anderen Gruppennamen
