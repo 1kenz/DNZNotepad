@@ -2,12 +2,14 @@ pub mod cli;
 pub mod document;
 pub mod encoding;
 mod files;
+pub mod formats;
 #[cfg(target_os = "linux")]
 pub mod linux;
 pub mod page_lines;
 pub mod paths;
 pub mod recovery;
 pub mod search;
+pub mod update;
 use serde_json::{Value, json};
 use std::{
     ffi::{CStr, CString, c_char},
