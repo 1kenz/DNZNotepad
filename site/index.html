@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="A text editor for the Mac with built-in JSON and XML tools. Open source, no plugins, no telemetry. Based on NotepadRR.">
-<meta property="og:title" content="DNZ Notepad"><meta property="og:description" content="A calm text editor for the Mac with built-in JSON and XML tools."><meta property="og:type" content="website"><meta property="og:image" content="https://1kenz.github.io/dnz-notepad/assets/social.jpg"><meta name="theme-color" content="#a3c347">
+<meta property="og:title" content="DNZ Notepad"><meta property="og:description" content="A calm text editor for the Mac with built-in JSON and XML tools."><meta property="og:type" content="website"><meta property="og:image" content="https://1kenz.github.io/DNZNotepad/assets/social.jpg"><meta name="theme-color" content="#a3c347">
 <link rel="icon" href="assets/favicon.png">
 <title>DNZ Notepad, a calm text editor for the Mac</title>
 <style>
@@ -41,11 +41,11 @@ footer{margin-top:7rem;background:var(--deep);color:#dbe8d2;padding:3rem 0}foote
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header class="hero"><div class="wrap">
-<nav aria-label="Main"><b>DNZ Notepad</b><a class="x" href="#tools">Tools</a><a class="x" href="#origin">Origin</a><a class="x" href="#privacy">Privacy</a><a class="x" href="#build">Build</a><a href="https://github.com/1kenz/dnz-notepad">GitHub</a></nav>
+<nav aria-label="Main"><b>DNZ Notepad</b><a class="x" href="#tools">Tools</a><a class="x" href="#origin">Origin</a><a class="x" href="#privacy">Privacy</a><a class="x" href="#build">Build</a><a href="https://github.com/1kenz/DNZNotepad">GitHub</a></nav>
 <div class="scene"><svg viewBox="110 110 804 804" aria-hidden="true"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3fbb4"/><stop offset=".12" stop-color="#dfe85c"/><stop offset=".45" stop-color="#cbe34e"/><stop offset=".68" stop-color="#a5c41f"/><stop offset=".8" stop-color="#6c8f05"/><stop offset="1" stop-color="#4f7202"/></linearGradient></defs>
 <g transform="translate(840 353) rotate(-35.15)"><rect x="-5000" y="-22" width="8000" height="44" fill="url(#s)"/></g></svg><img src="assets/chameleon.webp" alt="A chameleon asleep on a green stem with a ladybird on its head" width="804" height="804"></div>
 <div class="copy"><h1>A text editor that stays calm</h1><p>Tabs, macros and the familiar Notepad++ menus on your Mac, with JSON, XML, Markdown and HTML tools already inside.</p>
-<div class="btns"><a class="btn a" href="#build">Build it from source</a><a class="btn b" href="https://github.com/1kenz/dnz-notepad">View the code</a></div><p class="note">Built on the open-source editor <a href="https://github.com/0xymg/notepadrr">NotepadRR</a>. For Macs with Apple silicon and macOS 14 or later. In development, no release yet.</p></div>
+<div class="btns"><a class="btn a" href="#build">Build it from source</a><a class="btn b" href="https://github.com/1kenz/DNZNotepad">View the code</a></div><p class="note">Built on the open-source editor <a href="https://github.com/0xymg/notepadrr">NotepadRR</a>. For Macs with Apple silicon and macOS 14 or later. In development, no release yet.</p></div>
 </div></header>
 <div class="wrap window"><img src="assets/split.webp" width="1800" height="1145" alt="DNZ Notepad with a JSON file and a TypeScript file side by side"></div>
 <main><section id="tools" class="morph"><div class="wrap"><h2>One line in, a readable file out</h2><p class="lead">Drag the handle. Format, minify or validate JSON and XML from the Format menu. Key order, duplicate keys and numbers stay as you wrote them.</p>
@@ -60,8 +60,8 @@ footer{margin-top:7rem;background:var(--deep);color:#dbe8d2;padding:3rem 0}foote
 <div><h3>Added in DNZ Notepad</h3><ul><li>JSON, XML, Base64 and URL tools</li><li>Markdown pages with colours for headings, code and file paths</li><li>HTML, CSS and JavaScript preview</li><li>Tab groups with names</li><li>Signed updates that ask first and never install themselves</li><li>Quick commands in the macOS menu bar</li><li>A backup on every save by default, security tests and a threat model</li></ul></div></div></div></section>
 <section id="privacy"><div class="wrap wont"><div><h2>What it leaves alone</h2><p class="lead">Your files hold passwords, logs and half-finished thoughts. The editor treats them that way.</p></div><dl>
 <div><dt>No plugins to trust</dt><dd>The functions you need most are built in. The editor cannot load plugins.</dd></div><div><dt>No telemetry</dt><dd>It works offline. Only the update check uses the network by itself, and it asks you first.</dd></div><div><dt>No surprise installs</dt><dd>Updates are signed with a hardware key and checked before you see them. You click install.</dd></div></dl></div></section>
-<section id="build"><div class="wrap pair"><div><h2>Build it on your Mac</h2><p class="lead">You need a Mac with Apple silicon, Rust 1.95, Python 3 and the full version of Xcode.</p></div><pre tabindex="0">git clone https://github.com/1kenz/dnz-notepad
-cd dnz-notepad
+<section id="build"><div class="wrap pair"><div><h2>Build it on your Mac</h2><p class="lead">You need a Mac with Apple silicon, Rust 1.95, Python 3 and the full version of Xcode.</p></div><pre tabindex="0">git clone https://github.com/1kenz/DNZNotepad
+cd DNZNotepad
 xcodebuild -downloadComponent MetalToolchain
 scripts/fetch.sh
 scripts/gpui.sh build

@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/banner.jpg" alt="DNZ Notepad, a calm text editor for the Mac. A chameleon sleeps on a green stem."></p>
 
 <p align="center">
-  <a href="https://1kenz.github.io/dnz-notepad/">Website</a> ·
+  <a href="https://1kenz.github.io/DNZNotepad/">Website</a> ·
   <a href="docs/guide.md">Guide</a> ·
   <a href="SECURITY.md">Security</a> ·
   <a href="CHANGELOG.md">Changelog</a>
@@ -68,15 +68,15 @@ On an Intel Mac or Linux, or if you do not need the additions, NotepadRR is the 
 - Only the update check uses the network by itself, and it asks you first.
 - Unsaved text and backups are stored on your Mac as plain text. See [SECURITY.md](SECURITY.md) before you work with secrets.
 
-Found a vulnerability? [Report it privately on GitHub](https://github.com/1kenz/dnz-notepad/security/advisories/new) if it is serious, otherwise [open a pull request](https://github.com/1kenz/dnz-notepad/pulls). See [SECURITY.md](SECURITY.md) for what to include.
+Found a vulnerability? [Report it privately on GitHub](https://github.com/1kenz/DNZNotepad/security/advisories/new) if it is serious, otherwise [open a pull request](https://github.com/1kenz/DNZNotepad/pulls). See [SECURITY.md](SECURITY.md) for what to include.
 
 ## Build on macOS
 
 You need a Mac with Apple silicon, macOS 14 or later, Rust 1.95 or later, Python 3 and the full version of Xcode.
 
 ```sh
-git clone https://github.com/1kenz/dnz-notepad.git
-cd dnz-notepad
+git clone https://github.com/1kenz/DNZNotepad.git
+cd DNZNotepad
 xcodebuild -downloadComponent MetalToolchain
 scripts/fetch.sh
 scripts/gpui.sh build
