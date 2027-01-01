@@ -1,7 +1,7 @@
 //! Desktop-specific options are separate from portable, copyable preferences.
 use super::*;
 const LOCAL: &str = "desktop-v1.json";
-const PORTABLE: &str = "NotepadRR-settings-v1.json";
+const PORTABLE: &str = "DNZNotepad-settings-v1.json";
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub enum Item {
@@ -63,6 +63,23 @@ pub enum Engine {
     Custom(String),
 }
 
+#[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct Updates {
+    /// `None` until the user has answered.
+    pub check: Option<bool>,
+    pub download: bool,
+    pub beta: bool,
+    pub skipped: Option<String>,
+    /// Seconds since 1970 of the last answer from the server.
+    pub last: u64,
+}
+impl Updates {
+    pub fn skips(&self, version: &str) -> bool {
+        self.skipped.as_deref() == Some(version)
+    }
+}
+
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(default)]
 pub struct Options {
@@ -78,6 +95,8 @@ pub struct Options {
     pub backups: Option<PathBuf>,
     pub engine: Engine,
     pub proxy: Option<String>,
+    pub updates: Updates,
+    pub menu_bar: bool,
     #[serde(deserialize_with = "read_editor")]
     pub editor: Vec<Item>,
     #[serde(deserialize_with = "read_tabs")]
@@ -98,6 +117,8 @@ impl Default for Options {
             backups: None,
             engine: Engine::default(),
             proxy: None,
+            updates: Updates::default(),
+            menu_bar: true,
             editor: EDITOR[..6].to_vec(),
             tabs: TABS.to_vec(),
         }

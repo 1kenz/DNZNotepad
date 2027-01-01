@@ -90,6 +90,7 @@ impl Pad {
             return;
         }
         self.settings.extra = next.clone();
+        self.refresh_menu_bar();
         for other in self.peers(cx) {
             other.update(cx, |peer, cx| {
                 peer.settings.extra = next.clone();
@@ -395,7 +396,15 @@ impl Pad {
                 .child(row().child(choose()).child(btn("Use default folder").on_click(cx.listener(|p,_,_,cx|p.change_desktop(cx,|o|o.backups=None)))))
             },
             Page::Misc => {
-                body.child(group("Updater proxy")
+                let updates = &o.updates;
+                let on = updates.check == Some(true);
+                body.child(group("Updates")
+                .child(select("Check for updates once a day",on,false).on_click(cx.listener(move|p,_,_,cx|p.change_desktop(cx,|o|o.updates.check=Some(!on)))))
+                .child(select("Download updates automatically",updates.download,false).on_click(cx.listener(|p,_,_,cx|p.change_desktop(cx,|o|o.updates.download^=true))))
+                .child(select("Include beta versions",updates.beta,false).on_click(cx.listener(|p,_,_,cx|p.change_desktop(cx,|o|o.updates.beta^=true))))
+                .child(div().text_color(rgb(colors.muted)).child(tr(if updates::has_source(){"Updates are never installed without your click."}else{"This build has no update source"})))
+                .child(row().child(btn("Check for Updates…").on_click(cx.listener(|p,_,_,cx|p.check_updates(true,cx))))))
+                .child(group("Updater proxy")
                 .child(field(0,"HTTP proxy (host:port)"))
                 .child(row().child(apply()).child(btn("Use system settings").on_click(cx.listener(|p,_,w,cx|{p.change_desktop(cx,|o|o.proxy=None);if p.settings.feedback.is_empty(){p.desktop_fields(Page::Misc,w,cx);}}))))
                 .child(if o.proxy.is_none(){tr("Using system settings")}else{tr("Custom proxy active")}))
