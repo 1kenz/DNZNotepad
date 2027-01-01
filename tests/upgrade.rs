@@ -57,10 +57,10 @@ fn offline_upgrade_and_rollback() {
     let new = PathBuf::from(std::env::var_os("NRR_UPGRADE_TO").expect("candidate app"));
     let temp = tempfile::tempdir().unwrap();
     let home = temp.path();
-    let installed = home.join("NotepadRR.app");
-    let exe = installed.join("Contents/MacOS/NotepadRR");
+    let installed = home.join("DNZ Notepad.app");
+    let exe = installed.join("Contents/MacOS/DNZ Notepad");
     let link = home.join(".local/bin/nrr");
-    let profile = home.join("Library/Application Support/me.ymg.notepadrr");
+    let profile = home.join("Library/Application Support/com.dnz.notepad");
     let backup = home.join("previous.app");
     let version = |program: &Path| run(program, &["--version"], home);
     let associations = || run(&exe, &["--list-file-associations"], home);

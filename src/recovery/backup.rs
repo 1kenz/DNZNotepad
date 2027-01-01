@@ -34,7 +34,7 @@ impl Store {
             if !parent.is_absolute() || !parent.symlink_metadata()?.is_dir() {
                 return Err(io::Error::other("Choose an existing backup directory"));
             }
-            parent.canonicalize()?.join("NotepadRR Backups")
+            parent.canonicalize()?.join("DNZNotepad Backups")
         } else {
             self.dir.join("Backups")
         };
@@ -43,7 +43,7 @@ impl Store {
 
     pub fn check_backup_folder(&self, parent: &Path) -> io::Result<()> {
         let mut probe = NamedTempFile::new_in(self.backups_in(Some(parent))?)?;
-        probe.write_all(b"NotepadRR")?;
+        probe.write_all(b"DNZ Notepad")?;
         probe.as_file().sync_all()?;
         probe.close()
     }

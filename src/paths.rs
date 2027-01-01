@@ -23,15 +23,15 @@ pub(crate) fn data_home() -> io::Result<PathBuf> {
 /// Sessions, preferences and backups below the given home folder.
 pub fn data_in(home: &Path) -> PathBuf {
     home.join(if cfg!(target_os = "macos") {
-        "Library/Application Support/me.ymg.notepadrr"
+        "Library/Application Support/com.dnz.notepad"
     } else {
-        ".local/share/notepadrr"
+        ".local/share/dnznotepad"
     })
 }
 
 pub fn data() -> io::Result<PathBuf> {
     #[cfg(target_os = "linux")]
-    return Ok(data_home()?.join("notepadrr"));
+    return Ok(data_home()?.join("dnznotepad"));
     #[cfg(not(target_os = "linux"))]
     Ok(data_in(&home()?))
 }
