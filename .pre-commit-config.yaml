@@ -1,0 +1,15 @@
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.18.0
+    hooks:
+      - id: gitleaks
+  - repo: local # always last (git-workflow.md §13)
+    hooks:
+      - id: dnz-watermark
+        name: dnz-watermark
+        entry: dnz-wm mark
+        args: [--no-zw] # public repository (git-workflow.md §13)
+        language: system
+        types: [text]
+        # Only files written for DNZ. The rest is third-party MIT code and must not carry the mark.
+        files: ^(src/(formats|update)\.rs|gpui/src/editor/(html_preview|markdown|markdown/paths|menu_bar|tab_groups|updates|updates/transport)\.rs|mac/StatusItem\.m)$

@@ -1,6 +1,6 @@
 ---
 name: Report a bug
-about: Help reproduce a problem in NotepadRR
+about: Help reproduce a problem in DNZ Notepad
 title: ''
 labels: bug
 ---
@@ -17,7 +17,7 @@ Describe the result and what you expected instead. If you saw missing edits or a
 
 ## Environment
 
-- NotepadRR version and build from About
+- DNZ Notepad version and build from About
 - macOS version and Mac model, or Linux distribution, desktop and whether it uses Wayland or X11
 - Fresh install or upgrade, including previous version
 - For file problems, include the encoding, approximate size and line endings
