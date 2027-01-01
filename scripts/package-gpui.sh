@@ -3,8 +3,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 name=$(cat PRODUCT_NAME)
 [[ "$name" =~ ^[A-Za-z0-9][A-Za-z0-9.\ _-]*$ ]] || exit 1
-id="me.ymg.notepadrr"
-short_name=nrr
+id="com.dnz.notepad"
+short_name="$name"
 version=$(awk -F '"' '/^version = "/ {print $2; exit}' gpui/Cargo.toml)
 # Keep the release tag separate from Apple's numeric marketing version.
 if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-rc\.[1-9][0-9]*)?$ ]]; then
@@ -12,17 +12,16 @@ if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-rc\.[1-9][0-9]*)?$ ]]; then
     exit 1
 fi
 marketing_version=${version%%-*}
-# Build for this Mac unless NRR_ARCH names a processor.
-case "${NRR_ARCH:-}" in
-    "") triple= ;;
-    arm64) triple=aarch64-apple-darwin ;;
-    x86_64) triple=x86_64-apple-darwin ;;
-    *) echo "NRR_ARCH must be arm64 or x86_64, got $NRR_ARCH" >&2; exit 1 ;;
-esac
+# DNZ Notepad is released for Macs with Apple silicon only.
+if [[ "${NRR_ARCH:-$(uname -m)}" != arm64 ]]; then
+    echo "DNZ Notepad is built for Apple silicon only, got ${NRR_ARCH:-$(uname -m)}" >&2
+    exit 1
+fi
+triple=${NRR_ARCH:+aarch64-apple-darwin}
 if [[ "${1:-}" == "--diagnostics" ]]; then
     directory=$(mktemp -d "$PWD/target/test-gpui-XXXXXX")
     id="$id.check.$(basename "$directory")"
-    name="${name}Check"
+    name="${name// /}Check"
     short_name="$name"
     app="$directory/$name.app"
     features="--features diagnostics"
@@ -66,13 +65,9 @@ if [[ -n "${NRR_ORDER:-}" ]]; then
     scripts/gpui.sh build --locked ${triple:+--target "$triple"} $features
     python3 scripts/order-file.py check "$executable" "$NRR_ORDER_FILE"
 fi
-if [[ "${1:-}" != "--diagnostics" ]] && nm -j -U "$executable" | grep -q NRRUpdateFixture; then
-    echo "The release contains diagnostics code" >&2
-    exit 1
-fi
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 cp assets/AppIcon.icns "$app/Contents/Resources/AppIcon.icns"
-cp assets/svg/NotepadRR-crab.svg "$app/Contents/Resources/"
+cp assets/logo.png mac/MenuBarIcon.png mac/MenuBarIcon@2x.png "$app/Contents/Resources/"
 cp "$executable" "$app/Contents/MacOS/.$name.new"
 mv -f "$app/Contents/MacOS/.$name.new" "$app/Contents/MacOS/$name"
 cat > "$app/Contents/Info.plist" <<PLIST
@@ -85,13 +80,25 @@ cat > "$app/Contents/Info.plist" <<PLIST
 <key>CFBundleExecutable</key><string>$name</string>
 <key>CFBundleIdentifier</key><string>$id</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleVersion</key><string>88</string>
+<key>CFBundleVersion</key><string>1</string>
 <key>CFBundleShortVersionString</key><string>$marketing_version</string>
 <key>NRRReleaseVersion</key><string>$version</string>
 <key>NSHighResolutionCapable</key><true/>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 </dict></plist>
 PLIST
+cp LICENSE THIRD-PARTY-LICENSES.txt "$app/Contents/Resources/"
+# macOS 26 and later put an icon without layers on a smaller plate.
+icons=$(mktemp -d)
+if xcrun actool design/icon/AppIcon.icon --compile "$icons" --platform macosx --minimum-deployment-target 14.0 \
+    --app-icon AppIcon --output-partial-info-plist "$icons/partial.plist" --output-format human-readable-text \
+    --errors --warnings >&2 && [[ -f "$icons/Assets.car" ]]; then
+    cp "$icons/Assets.car" "$app/Contents/Resources/"
+    plutil -insert CFBundleIconName -string AppIcon "$app/Contents/Info.plist"
+else
+    echo "The layered icon was not built. The app uses AppIcon.icns." >&2
+fi
+rm -rf "$icons"
 if [[ "${1:-}" != "--diagnostics" ]]; then
     # Keep test apps out of Finder's list of document and URL handlers.
     python3 - "$app/Contents/Info.plist" "$app/Contents/MacOS/$name" <<'PYPLIST'
@@ -203,7 +210,7 @@ PYPLIST
         exit 1
     fi
     build=$(plutil -extract CFBundleVersion raw "$app/Contents/Info.plist")
-    for plugin in NotepadRR NotepadRRPreview; do
+    for plugin in DNZNotepad DNZNotepadPreview; do
         info="$app/Contents/PlugIns/$plugin.appex/Contents/Info.plist"
         [[ "$(plutil -extract CFBundleVersion raw "$info")" == "$build" ]]
         [[ "$(plutil -extract CFBundleShortVersionString raw "$info")" == "$marketing_version" ]]

@@ -15,11 +15,12 @@ symbols = stage.parent.parent / "gpui/src/editor/symbols"
 virtual = symbols.parent / "virtual_space.rs"
 virtual_patch = Path(__file__).with_name("gpui-virtual.py")
 bulk = symbols.parent / "bulk_edit.rs"
+paths = symbols.parent / "markdown/paths.rs"
 edits_patch = Path(__file__).with_name("gpui-edits.py")
 cursor_patch = (Path(__file__).with_name("patches") / "gpui-base-input.patch").read_bytes()
 lines_patch = (Path(__file__).with_name("patches") / "gpui-base-lines.patch").read_bytes()
 a11y_patch = (Path(__file__).with_name("patches") / "gpui-base-a11y.patch").read_bytes()
-signature = (cursor_patch + lines_patch + a11y_patch + Path(__file__).read_bytes() + virtual.read_bytes() + virtual_patch.read_bytes() + bulk.read_bytes() + edits_patch.read_bytes() + (symbols / "markers.rs").read_bytes()
+signature = (cursor_patch + lines_patch + a11y_patch + Path(__file__).read_bytes() + virtual.read_bytes() + virtual_patch.read_bytes() + bulk.read_bytes() + paths.read_bytes() + edits_patch.read_bytes() + (symbols / "markers.rs").read_bytes()
              + (symbols / "paint.rs").read_bytes())
 
 if not marker.exists() or marker.read_bytes() != signature:
@@ -552,6 +553,38 @@ unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("qnx"))'
     # a megabyte took 40 ms for every key and every blink of the caret.
     subprocess.run(["/usr/bin/patch", "-f", "-s", "-F0", "-p2"], cwd=dest,
                    input=a11y_patch, check=True)
+    # Give file paths on a Markdown page a color of their own.
+    shutil.copyfile(paths, dest / "src/text/nrr_paths.rs")
+    node = dest / "src/text/node.rs"
+    text = node.read_text()
+    old = "append_node_highlights(&mut highlights, node_highlights);"
+    assert text.count(old) == 4, "unexpected GPUI text highlights"
+    parts = text.split(old)
+    # The second one only measures, and a color does not change the width.
+    for i in (1, 3, 4):
+        parts[i - 1] += "nrr_mark_paths(inline_node, offset, node_cx, &mut node_highlights);\n"
+    text = old.join(parts)
+    node.write_text(text.replace("fn append_node_highlights(", """fn nrr_mark_paths(
+    node: &InlineNode,
+    offset: usize,
+    node_cx: &NodeContext,
+    highlights: &mut Vec<(Range<usize>, InlineHighlight)>,
+) {
+    let inside = |range: &Range<usize>, wanted: fn(&TextMark) -> bool| {
+        node.marks.iter().any(|(at, mark)| wanted(mark) && at.start <= range.start && range.end <= at.end)
+    };
+    let color = gpui::rgb(if node_cx.style.is_dark() { 0x7fd4d0 } else { 0x0b6a72 });
+    for range in super::nrr_paths::paths(&node.text, |range| inside(range, |mark| mark.code)) {
+        if !inside(&range, |mark| mark.link.is_some()) {
+            let style = HighlightStyle { color: Some(color.into()), ..Default::default() };
+            highlights.push((offset + range.start..offset + range.end, style.into()));
+        }
+    }
+}
+
+fn append_node_highlights(""", 1))
+    module = dest / "src/text/mod.rs"
+    module.write_text(module.read_text().replace("mod node;", "mod node;\nmod nrr_paths;", 1))
     runpy.run_path(str(edits_patch), init_globals={"base": dest / "src/input/base", "bulk": bulk})
     marker.write_bytes(signature)
 with (stage / os.environ.get("NRR_PATCH_CONFIG", "config.toml")).open("a") as config:

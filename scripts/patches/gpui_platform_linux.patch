@@ -9,7 +9,7 @@
 --- a/gpui_platform_linux/src/linux/nrr.rs
 +++ b/gpui_platform_linux/src/linux/nrr.rs
 @@ -0,0 +1,59 @@
-+//! What NotepadRR needs beyond the interface of `gpui::Platform`. All of it belongs to the main thread.
++//! What DNZNotepad needs beyond the interface of `gpui::Platform`. All of it belongs to the main thread.
 +use std::{cell::RefCell, path::PathBuf};
 +
 +type Bytes = (&'static str, Vec<u8>);

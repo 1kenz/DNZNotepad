@@ -14,6 +14,7 @@ mod desktop;
 mod file_actions;
 mod frame;
 mod history;
+mod html_preview;
 mod i18n;
 mod native_menu;
 mod panels;
@@ -27,6 +28,7 @@ mod shortcuts;
 mod smart;
 mod switcher;
 mod symbols;
+mod tab_groups;
 mod tags;
 mod toolbar;
 mod tools;
@@ -60,6 +62,8 @@ mod folders;
 mod library;
 mod lines;
 mod macros;
+mod markdown;
+mod menu_bar;
 mod monitor;
 mod page_status;
 mod paging;
@@ -146,6 +150,7 @@ actions!(
         ToggleFolders,
         OpenFolder,
         ToggleMap,
+        TogglePreview,
         ToggleDocuments,
         ToggleResults,
         FindInResults,
@@ -263,13 +268,29 @@ pub fn register(cx: &mut App) {
     gpui_kit::component::tooltip::TooltipDefaults::new()
         .with_show_delay(std::time::Duration::ZERO)
         .install(cx);
+    // A warm dark gray instead of the library's near-black. The colors match chrome::Colors.
+    let dark = serde_json::from_str(include_str!("../../assets/dark-theme.json"))
+        .expect("the dark theme is part of the application");
+    use gpui_kit::component::Theme;
+    let theme = Theme::global_mut(cx);
+    theme.dark_theme = std::rc::Rc::new(dark);
+    // The row under the pointer was nearly white on white.
+    let mut light = (*theme.light_theme).clone();
+    light.colors.accent = Some("#e6e6e9".into());
+    light.colors.link = Some("#1259c3".into());
+    light.colors.link_hover = Some("#0b3f8f".into());
+    theme.light_theme = std::rc::Rc::new(light);
+    let mode = theme.mode;
+    Theme::change(mode, None, cx);
     // Every blink draws the window, and the graphics driver keeps 90 MiB for a
     // process that draws. The caret stays on after ten seconds without input.
     gpui_kit::component::Theme::global_mut(cx).cursor_blink =
         input::CursorBlink::default().with_idle_timeout(std::time::Duration::from_secs(10));
     let keys = [
         KeyBinding::new("cmd-shift-l", ShowWindows, None),
+        KeyBinding::new("cmd-b", ToggleFolders, None),
         KeyBinding::new("cmd-,", ShowSettings, None),
+        KeyBinding::new("cmd-shift-v", TogglePreview, None),
         KeyBinding::new("cmd-=", ZoomIn, None),
         KeyBinding::new("cmd-+", ZoomIn, None),
         KeyBinding::new("cmd--", ZoomOut, None),
@@ -366,6 +387,7 @@ pub fn register(cx: &mut App) {
     #[cfg(target_os = "linux")]
     let keys = linux::keys(keys, cx);
     cx.bind_keys(keys);
+    menu_bar::register(cx);
     #[cfg(target_os = "linux")]
     linux::register(cx);
     #[cfg(not(target_os = "linux"))]
@@ -375,7 +397,7 @@ pub fn register(cx: &mut App) {
 fn native_menus(items: Vec<Menu>, cx: &mut App) {
     let tr = i18n::labels();
     let app_menu = Menu::new(PRODUCT.trim()).items([
-        MenuItem::action(tr("About NotepadRR"), AboutNotepad),
+        MenuItem::action(tr("About DNZ Notepad"), AboutNotepad),
         MenuItem::Separator,
         MenuItem::action(tr("Check for Updates…"), CheckUpdates),
         MenuItem::action(tr("Settings…"), ShowSettings),
@@ -391,6 +413,7 @@ struct ViewChecks {
     outline: bool,
     folders: bool,
     map: bool,
+    preview: bool,
     documents: bool,
     clipboard: bool,
     characters: bool,
@@ -399,7 +422,7 @@ struct ViewChecks {
 
 fn help_menu() -> Menu {
     Menu::new("Help").items([
-        MenuItem::action("About NotepadRR", AboutNotepad),
+        MenuItem::action("About DNZ Notepad", AboutNotepad),
         MenuItem::action("Debug Info…", DebugInfo),
         MenuItem::Separator,
         MenuItem::action("Check for Updates…", CheckUpdates),
@@ -410,7 +433,6 @@ fn settings_menu() -> Menu {
     Menu::new("Settings").items([
         MenuItem::action("Preferences…", ShowSettings),
         MenuItem::action("Edit Context Menus…", CustomizeMenus),
-        MenuItem::action("Check for Updates…", CheckUpdates),
         MenuItem::action("Style Configurator…", ShowStyles),
         MenuItem::action("Shortcut Mapper…", ShowShortcuts),
         MenuItem::action("Import shortcuts.xml…", shortcuts::Transfer::Import),
@@ -553,7 +575,7 @@ fn file_menu(has_document: bool, paged: bool) -> Menu {
     if cfg!(not(target_os = "macos")) {
         items.extend([
             MenuItem::Separator,
-            MenuItem::action("Quit NotepadRR", Quit),
+            MenuItem::action("Quit DNZ Notepad", Quit),
         ]);
     }
     Menu::new("File").items(items)
@@ -675,6 +697,7 @@ fn document_menus(
             ])),
             MenuItem::action("Folder as Workspace", ToggleFolders).checked(checks.folders),
             MenuItem::action("Document Map", ToggleMap).checked(checks.map),
+            MenuItem::action("Preview", TogglePreview).checked(checks.preview),
             MenuItem::action("Document List", ToggleDocuments).checked(checks.documents),
             MenuItem::action("Function List", ShowFunctionList).checked(checks.outline),
             #[cfg(target_os = "macos")]
@@ -706,30 +729,34 @@ fn document_menus(
             MenuItem::action("Next Page", NextPage),
             MenuItem::action("Last Page", LastPage),
         ]),
-        Menu::new("Format").items([
-            MenuItem::action("Uppercase", LineUpper),
-            MenuItem::action("Lowercase", LineLower),
-            MenuItem::action("Proper Case", transform::Edit(transform::Op::Proper(true))),
-            MenuItem::action(
-                "Proper Case (blend)",
-                transform::Edit(transform::Op::Proper(false)),
-            ),
-            MenuItem::action(
-                "Sentence case",
-                transform::Edit(transform::Op::Sentence(true)),
-            ),
-            MenuItem::action(
-                "Sentence case (blend)",
-                transform::Edit(transform::Op::Sentence(false)),
-            ),
-            MenuItem::action("Invert Case", transform::Edit(transform::Op::Invert)),
-            MenuItem::action("Random Case", transform::Edit(transform::Op::RandomCase)),
-            MenuItem::Separator,
-            MenuItem::action("Convert to LF", LineLf),
-            MenuItem::action("Convert to CRLF", LineCrlf),
-            MenuItem::action("Convert to CR (Classic Mac)", LineCr)
-                .checked(tabs.get(active).is_some_and(|t| t.classic_mac)),
-        ]),
+        Menu::new("Format").items(
+            [
+                MenuItem::action("Uppercase", LineUpper),
+                MenuItem::action("Lowercase", LineLower),
+                MenuItem::action("Proper Case", transform::Edit(transform::Op::Proper(true))),
+                MenuItem::action(
+                    "Proper Case (blend)",
+                    transform::Edit(transform::Op::Proper(false)),
+                ),
+                MenuItem::action(
+                    "Sentence case",
+                    transform::Edit(transform::Op::Sentence(true)),
+                ),
+                MenuItem::action(
+                    "Sentence case (blend)",
+                    transform::Edit(transform::Op::Sentence(false)),
+                ),
+                MenuItem::action("Invert Case", transform::Edit(transform::Op::Invert)),
+                MenuItem::action("Random Case", transform::Edit(transform::Op::RandomCase)),
+                MenuItem::Separator,
+                MenuItem::action("Convert to LF", LineLf),
+                MenuItem::action("Convert to CRLF", LineCrlf),
+                MenuItem::action("Convert to CR (Classic Mac)", LineCr)
+                    .checked(tabs.get(active).is_some_and(|t| t.classic_mac)),
+            ]
+            .into_iter()
+            .chain(transform::format_items()),
+        ),
         encoding_menu(tabs.get(active)),
         syntax::language_menu(selected, defs),
         Menu::new("Lines").items(
@@ -794,6 +821,7 @@ struct Tab {
     pinned: bool,
     session_view: Option<usize>,
     tab_color: Option<u8>,
+    group: Option<rspad::recovery::TabGroup>,
     read_only: bool,
     history: history::Shared,
     selection_anchor: Option<(usize, bool)>,
@@ -844,7 +872,11 @@ pub struct Pad {
     smart: smart::State,
     projects: projects::Projects,
     folders: folders::Folders,
+    side_width: Pixels,
+    group_name: Option<tab_groups::Rename>,
     map: Option<document_map::Map>,
+    preview: Option<markdown::Preview>,
+    html: html_preview::State,
     documents: documents::Documents,
     writing_files: bool,
     panes: panes::Panes,
@@ -878,6 +910,7 @@ pub struct Pad {
 impl Pad {
     pub(crate) fn new(window: &mut Window, cx: &mut Context<Self>, source: WindowSource) -> Self {
         let frame = frame::Frame::new(window, cx);
+        frame.watch_menus(cx);
         let settings = settings::Settings::default();
         settings.sync_theme(window, cx);
         cx.observe_window_activation(window, |pad, w, cx| {
@@ -911,7 +944,11 @@ impl Pad {
             smart: Default::default(),
             projects: projects::Projects::default(),
             folders: Default::default(),
+            side_width: chrome::SIDE_WIDTH,
+            group_name: None,
             map: None,
+            preview: None,
+            html: Default::default(),
             documents: Default::default(),
             writing_files: false,
             panes: panes::Panes::default(),
@@ -1118,6 +1155,7 @@ impl Pad {
             pinned: false,
             session_view: None,
             tab_color: None,
+            group: None,
             read_only: false,
             history,
             selection_anchor: None,
@@ -1208,6 +1246,7 @@ impl Pad {
                     }
                     this.status.clear();
                     this.schedule(cx);
+                    this.refresh_html(cx);
                     cx.notify();
                 }
             },
@@ -1721,6 +1760,11 @@ impl Render for Pad {
         self.end_empty_post_it(w);
         let post_it = self.views.options.post_it;
         let focus_mode = (self.views.options.focus || post_it) && !self.tabs.is_empty();
+        let reading_view = !focus_mode
+            && self
+                .preview
+                .as_ref()
+                .is_some_and(markdown::Preview::reading);
         self.update_menus(w, cx);
         let colors = chrome::Colors::current(cx);
         let chrome::Colors {
@@ -1856,6 +1900,7 @@ impl Render for Pad {
         let page = current.file.as_ref().and_then(Source::page);
         root.on_action(cx.listener(|p, _: &ToggleDocuments, _, cx| p.toggle_documents(cx)))
             .on_action(cx.listener(|p, _: &ToggleMap, w, cx| p.toggle_map(w, cx)))
+            .on_action(cx.listener(|p, _: &TogglePreview, w, cx| p.preview_active(w, cx)))
             .on_action(cx.listener(|p, _: &ShowFunctionList, w, cx| p.toggle_outline(w, cx)))
             .on_action(cx.listener(|p, _: &CompleteWord, w, cx| p.complete(w, cx)))
             .on_action(cx.listener(|p, _: &SignatureHint, w, cx| p.signature_hint(w, cx)))
@@ -2244,7 +2289,10 @@ impl Render for Pad {
                     .on_action(cx.listener(|p, _: &Wrap, w, cx| p.toggle_wrap(w, cx)))
             })
             .capture_action(cx.listener(|p, _: &input::Escape, w, cx| {
-                if p.cancel_playback(cx) || p.cancel_project_name(w, cx) {
+                if p.cancel_playback(cx)
+                    || p.cancel_project_name(w, cx)
+                    || p.cancel_group_name(w, cx)
+                {
                     cx.stop_propagation();
                 } else if p.panes.comparing() {
                     p.exit_review(w, cx);
@@ -2410,8 +2458,8 @@ impl Render for Pad {
                             .children(self.folder_panel(colors, w, cx))
                             .children(self.project_panel(colors, w, cx))
                     })
-                    .child(
-                        div()
+                    .child({
+                        let source = div()
                             .flex()
                             .flex_col()
                             .flex_1()
@@ -2419,8 +2467,14 @@ impl Render for Pad {
                             .when(show_tabs && self.vertical_tabs(), |s| {
                                 s.flex_row().child(self.tab_strip(colors, cx))
                             })
-                            .child(self.content(line, soft, muted, cx)),
-                    )
+                            .child(self.content(line, soft, muted, cx));
+                        let preview = self.preview_panel(colors, cx).filter(|_| !focus_mode);
+                        match preview {
+                            Some(page) if reading_view => page,
+                            Some(page) => markdown::beside(source, page, colors),
+                            None => source.into_any_element(),
+                        }
+                    })
                     .when(!focus_mode, |s| {
                         s.children(self.outline_panel(colors, w, cx))
                             .children(self.map_panel(colors, w, cx))

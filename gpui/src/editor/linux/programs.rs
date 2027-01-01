@@ -7,7 +7,7 @@ use std::{
     time::{Duration, Instant},
 };
 
-const ID: &str = "me.ymg.notepadrr.desktop";
+const ID: &str = "com.dnz.notepad.desktop";
 
 /// Ask for a file to open.
 pub(in crate::editor) fn choose(

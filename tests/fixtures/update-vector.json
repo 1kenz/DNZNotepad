@@ -1,0 +1,13 @@
+{
+  "note": "Test data only. The key comes from a public test seed and must never be trusted by an application.",
+  "public_key": "A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=",
+  "app": "com.dnz.example",
+  "expected_version": "1.2.3",
+  "file_content": "abc",
+  "feed": {
+    "payload": "eyJzY2hlbWEiOjEsImFwcCI6ImNvbS5kbnouZXhhbXBsZSIsInZlcnNpb24iOiIxLjIuMyIsIm5vdGVzX3VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS8xa2Vuei9kbnotcmVsZWFzZXMvcmVsZWFzZXMvdGFnL2V4YW1wbGUtdjEuMi4zIiwiZmlsZXMiOlt7InBsYXRmb3JtIjoibWFjb3MtYXJtNjQiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vMWtlbnovZG56LXJlbGVhc2VzL3JlbGVhc2VzL2Rvd25sb2FkL2V4YW1wbGUtdjEuMi4zL2EuZG1nIiwic2l6ZSI6Mywic2hhMjU2IjoiYmE3ODE2YmY4ZjAxY2ZlYTQxNDE0MGRlNWRhZTIyMjNiMDAzNjFhMzk2MTc3YTljYjQxMGZmNjFmMjAwMTVhZCJ9XX0=",
+    "signatures": [
+      "L28FApHxbvqliisRMHzc3KFjIAyY4qXy3/RdQwMicjPibmLCZFGWYbyJ2Ha4DMIb2ltKuxcILX+DI0Q0kiRuDA=="
+    ]
+  }
+}

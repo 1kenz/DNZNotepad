@@ -16,6 +16,10 @@ tempfile="3"
 memchr="2"
 globset="0.4"
 libc="0.2"
+base64="0.22.1"
+roxmltree="0.21"
+ring="0.17"
+semver={version="1", features=["serde"]}
 
 [lib]
 crate-type=["staticlib","rlib"]

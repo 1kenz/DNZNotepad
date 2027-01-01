@@ -14,13 +14,13 @@ pub(in crate::editor) fn about(w: &mut Window, cx: &mut App) {
         tr("An independent project bringing the Notepad++ experience to Linux in Rust.");
     let version = tr("Version");
     let detail = format!(
-        "{version} {} ({})\n\n{description}\n\nMIT · github.com/0xymg/notepadrr",
+        "{version} {} ({})\n\n{description}\n\nBased on NotepadRR (MIT) · github.com/0xymg/notepadrr",
         env!("CARGO_PKG_VERSION"),
         build()
     );
     let answer = w.prompt(
         PromptLevel::Info,
-        "NotepadRR",
+        "DNZ Notepad",
         Some(&detail),
         &[i18n::answer("OK"), PromptButton::new("GitHub")],
         cx,
@@ -45,7 +45,7 @@ fn system() -> String {
 /// Only what the program can do and where it runs. Never the files of the user.
 pub(in crate::editor) fn debug_info(w: &mut Window, cx: &mut App) {
     let report = format!(
-        "NotepadRR {} (build {})\n{} · {}\nDisplay: {}\nUI: {}\nSyntax highlighting: {}\nLanguage modes: {}\nEncodings: {}",
+        "DNZ Notepad {} (build {})\n{} · {}\nDisplay: {}\nUI: {}\nSyntax highlighting: {}\nLanguage modes: {}\nEncodings: {}",
         env!("CARGO_PKG_VERSION"),
         build(),
         system(),

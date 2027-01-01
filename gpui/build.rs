@@ -36,18 +36,18 @@ fn main() {
     println!("cargo:rerun-if-changed=../mac/Finder/WelcomePanel.m");
     println!("cargo:rerun-if-changed=../mac/Finder/Selection.h");
     println!("cargo:rerun-if-changed=../mac/Finder/Selection.m");
-    println!("cargo:rerun-if-changed=../mac/Updates.m");
+    println!("cargo:rerun-if-changed=../mac/StatusItem.m");
+    println!("cargo:rerun-if-changed=../mac/HtmlPreview.m");
     println!("cargo:rerun-if-changed=../mac/DocumentActions.m");
     let mut native = cc::Build::new();
     if diagnostics {
-        println!("cargo:rerun-if-changed=../mac/UpdateFixture.h");
         println!("cargo:rerun-if-changed=../mac/AccessibilityReader.m");
-        native.define("NRR_DIAGNOSTIC_UPDATES", None);
         native.file("../mac/AccessibilityReader.m");
     }
     native
         .file("../mac/DocumentActions.m")
-        .file("../mac/Updates.m")
+        .file("../mac/StatusItem.m")
+        .file("../mac/HtmlPreview.m")
         .file("../mac/Finder/Selection.m")
         .file("../mac/Finder/WelcomePanel.m")
         .file("../mac/Finder/Associations.m")

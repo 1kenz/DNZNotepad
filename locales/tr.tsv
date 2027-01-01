@@ -36,7 +36,7 @@ Char	Kar.
 Character Panel	Karakter Paneli
 Check for Updates…	Güncellemeleri Denetle…
 Choose language  ⌥⌘L	Dil seç  ⌥⌘L
-Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	NotepadRR ile açılacak uzantıları seçin. Uzantı veya dil arayıp geçerli varsayılan uygulamayı inceleyin.
+Choose which file extensions open in DNZ Notepad. Search by extension or language and check the current default app.	DNZ Notepad ile açılacak uzantıları seçin. Uzantı veya dil arayıp geçerli varsayılan uygulamayı inceleyin.
 Clear	Temizle
 Clear 1st Style	1. Stili Temizle
 Clear 2nd Style	2. Stili Temizle
@@ -547,17 +547,13 @@ Unknown command variable.	Bilinmeyen komut değişkeni.
 Save the document first.	Önce belgeyi kaydedin.
 Invalid file path.	Geçersiz dosya yolu.
 Command changed in another window. Reopen it.	Komut başka bir pencerede değişti. Yeniden açın.
-Releases	Sürümler
-View Release	Sürümü Gör
-No compatible release was found for this version.	Bu sürümle uyumlu bir yayın bulunamadı.
-A newer release is missing its Mac installer or checksum. Try again later.	Yeni sürümün Mac yükleyicisi veya sağlama toplamı eksik. Daha sonra tekrar deneyin.
 Retry	Yeniden Dene
 Dismiss	Kapat
 Couldn’t check for updates. Try again later.	Güncellemeler denetlenemedi. Daha sonra tekrar deneyin.
 Checking for updates…	Güncellemeler denetleniyor…
 Copy to Clipboard	Panoya Kopyala
 Paste Special	Özel Yapıştır
-Read-Only in NotepadRR	NotepadRR’de Salt Okunur
+Read-Only in DNZ Notepad	DNZ Notepad’de Salt Okunur
 Date Time (short)	Tarih ve Saat (kısa)
 Date Time (long)	Tarih ve Saat (uzun)
 Date Time (customized)	Tarih ve Saat (özel)
@@ -592,7 +588,7 @@ Text Direction RTL	Sağdan Sola Metin Yönü
 Print Now	Şimdi Yazdır
 Convert to CR (Classic Mac)	CR’ye Dönüştür (Klasik Mac)
 Help	Yardım
-About NotepadRR	NotepadRR Hakkında
+About DNZ Notepad	DNZ Notepad Hakkında
 Debug Info…	Hata Ayıklama Bilgileri…
 Highlighting	Vurgulama
 Highlight Matching Tags	Eşleşen Etiketleri Vurgula
@@ -616,7 +612,7 @@ Searching…	Aranıyor…
  · previous results limited	 · önceki sonuçlar sınırlı
 Results changed. Run the original search again.	Sonuçlar değişti. İlk aramayı yeniden çalıştırın.
 File changed. Run the original search again.	Dosya değişti. İlk aramayı yeniden çalıştırın.
-Quit NotepadRR	NotepadRR’dan Çık
+Quit DNZ Notepad	DNZ Notepad’dan Çık
 Settings store unavailable	Ayar deposuna erişilemiyor
 Shortcut conflict. Clear the other assignment first.	Kısayol çakışıyor. Önce diğer atamayı kaldırın.
 Shortcut already used by a macro	Bu kısayolu bir makro kullanıyor
@@ -1252,7 +1248,7 @@ Invalid file name	Geçersiz dosya adı
 Opened in another application	Başka bir uygulamada açıldı
 Browser not installed	Tarayıcı yüklü değil
 No default viewer for this file	Bu dosya için varsayılan görüntüleyici yok
-NotepadRR is the default viewer for this file	Bu dosyanın varsayılan görüntüleyicisi NotepadRR
+DNZ Notepad is the default viewer for this file	Bu dosyanın varsayılan görüntüleyicisi DNZ Notepad
 Could not open this file in another application	Dosya başka bir uygulamada açılamadı
 Select a word or up to 4096 bytes of text	Bir kelime veya en fazla 4096 bayt metin seçin
 Could not save preferences	Tercihler kaydedilemedi
@@ -1288,14 +1284,13 @@ New filename	Yeni dosya adı
 Insert Date and Time	Tarih ve Saat Ekle
 Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	yyyy-MM-dd HH:mm:ss gibi bir tarih kalıbı yazın. Düz metinleri tek tırnak içine alın.
 Date and time format	Tarih ve saat biçimi
-Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	Bir dosya türünü hangi uygulamanın açacağını masaüstünüz belirler. Masaüstü ayarlarından NotepadRR’ı seçin ya da dosya yöneticisinde bir dosyaya sağ tıklayıp Birlikte Aç’ı kullanın.
+Your desktop decides which application opens a type of file. Choose DNZ Notepad in its settings, or right-click a file in the file manager and choose Open With.	Bir dosya türünü hangi uygulamanın açacağını masaüstünüz belirler. Masaüstü ayarlarından DNZ Notepad’ı seçin ya da dosya yöneticisinde bir dosyaya sağ tıklayıp Birlikte Aç’ı kullanın.
 File changed. Nothing moved.	Dosya değişti. Hiçbir şey taşınmadı.
 Could not move this file to the Trash	Bu dosya Çöp Sepeti’ne taşınamadı
 Open dialog unavailable	Aç penceresi kullanılamıyor
 Quit {}	{} uygulamasından çık
-NotepadRR {0} is available. You have {1}.	NotepadRR {0} çıktı. Yüklü sürüm {1}.
-NotepadRR {} is up to date.	NotepadRR {} güncel.
-No public release found on GitHub. You have {}.	GitHub’da yayımlanmış sürüm bulunamadı. Yüklü sürüm {}.
+DNZ Notepad {0} is available. You have {1}.	DNZ Notepad {0} çıktı. Yüklü sürüm {1}.
+DNZ Notepad {} is up to date.	DNZ Notepad {} güncel.
 1 position	1 konum
 {} positions	{} konum
 Enabled. Right-click a folder background for New File or a text file for Open with {}.	Etkin. Yeni dosya oluşturmak için klasörün boş alanına, {} ile açmak için bir metin dosyasına sağ tıklayın.
@@ -1370,7 +1365,7 @@ Changes on disk cannot be undone in the editor.	Diskteki değişiklikler düzenl
 Document changed. Try again.	Belge değişti. Tekrar deneyin.
 Over 50,000 highlights. Clear this style or narrow your search.	50.000 vurgudan fazla. Bu stili temizleyin veya aramayı daraltın.
 Could not install nrr	nrr kurulamadı
-Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	~/.local/bin içinde bu NotepadRR kopyasına bir bağlantı oluşturulur. Kabuk ayarlarınız ve var olan komutlar değişmez.
+Create a link in ~/.local/bin to this copy of DNZ Notepad. Your shell settings and existing commands will stay unchanged.	~/.local/bin içinde bu DNZ Notepad kopyasına bir bağlantı oluşturulur. Kabuk ayarlarınız ve var olan komutlar değişmez.
 Install	Kur
 Install the nrr command?	nrr komutu kurulsun mu?
 nrr installed	nrr kuruldu
@@ -1482,3 +1477,74 @@ Run and Save Macros	Makroları Çalıştır ve Kaydet
 Language exported.	Dil dışa aktarıldı.
 Strike	Üstü çizili
 Panel {}:	Panel {}:
+Format JSON	JSON’u Biçimlendir
+Minify JSON	JSON’u Küçült
+Validate JSON	JSON’u Doğrula
+Escape JSON String	JSON Dizesine Kaçış Ekle
+Unescape JSON String	JSON Dizesinden Kaçışı Kaldır
+Format XML	XML’i Biçimlendir
+Validate XML	XML’i Doğrula
+Encode and Decode	Kodla ve Kod Çöz
+Base64 Encode	Base64 Kodla
+Base64 Decode	Base64 Kodunu Çöz
+URL Encode	URL Kodla
+URL Decode	URL Kodunu Çöz
+Valid JSON	JSON geçerli
+Valid XML	XML geçerli
+Nothing to change	Değiştirilecek bir şey yok
+This build has no update source	Bu sürümün güncelleme kaynağı yok
+There is no text to process	İşlenecek metin yok
+Text is larger than 64 MiB	Metin 64 MiB’den büyük
+Invalid JSON string escape	Geçersiz JSON dize kaçışı
+Invalid Base64 text	Geçersiz Base64 metni
+Invalid percent encoding	Geçersiz yüzde kodlaması
+The decoded data is binary, not UTF-8 text	Çözülen veri UTF-8 metni değil, ikili veri
+Check GitHub for updates once a day? Nothing is installed without your click.	Günde bir kez GitHub’da güncelleme aransın mı? Siz tıklamadan hiçbir şey kurulmaz.
+Downloading DNZ Notepad {}…	DNZ Notepad {} indiriliyor…
+DNZ Notepad {} is downloaded and verified.	DNZ Notepad {} indirildi ve doğrulandı.
+Quit DNZ Notepad, then drag the new version into Applications.	DNZ Notepad’den çıkın, ardından yeni sürümü Uygulamalar klasörüne sürükleyin.
+The update could not be verified and was discarded.	Güncelleme doğrulanamadı ve silindi.
+Allow	İzin Ver
+Don’t Check	Denetleme
+Download	İndir
+Release Notes	Sürüm Notları
+Skip This Version	Bu Sürümü Atla
+Later	Sonra
+Install…	Yükle…
+Updates	Güncellemeler
+Check for updates once a day	Günde bir kez güncelleme ara
+Download updates automatically	Güncellemeleri otomatik indir
+Include beta versions	Beta sürümlerini dahil et
+Updates are never installed without your click.	Siz tıklamadan hiçbir güncelleme kurulmaz.
+Show in Menu Bar	Menü Çubuğunda Göster
+New from Clipboard	Panodan Yeni Belge
+Format JSON in Clipboard	Panodaki JSON’u Biçimlendir
+Show DNZ Notepad	DNZ Notepad’i Göster
+The clipboard has no text	Panoda metin yok
+Formatted the JSON in the clipboard	Panodaki JSON biçimlendirildi
+Markdown Preview	Markdown Önizleme
+Close Markdown Preview	Markdown önizlemeyi kapat
+Reading View	Okuma Görünümü
+Open a Markdown file to see its preview.	Önizlemeyi görmek için bir Markdown dosyası açın.
+The preview is limited to 1 MiB.	Önizleme 1 MiB ile sınırlıdır.
+This link was not opened	Bu bağlantı açılmadı
+Preview  ⇧⌘V	Önizleme  ⇧⌘V
+HTML Preview	HTML Önizleme
+Run JavaScript	JavaScript Çalıştır
+Phone	Telefon
+Tablet	Tablet
+Full Width	Tam Genişlik
+JavaScript and the internet are off	JavaScript ve internet kapalı
+The internet is off	İnternet kapalı
+The HTML preview could not start	HTML önizleme başlatılamadı
+Folder sidebar  ⌘B	Klasör kenar çubuğu  ⌘B
+Tab Group	Sekme Grubu
+New Group…	Yeni Grup…
+Remove from Group	Gruptan Çıkar
+Group {}	Grup {}
+Rename Group…	Grubu Yeniden Adlandır…
+Group Color	Grup Rengi
+Ungroup Tabs	Grubu Dağıt
+Close Group	Grubu Kapat
+Group name	Grup adı
+Choose another group name	Başka bir grup adı seçin

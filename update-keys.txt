@@ -1,0 +1,6 @@
+# Public Ed25519 keys that may sign updates of this application, base64, one per line.
+# Without a key the application has no update source and never uses the network for updates.
+# Create the key with DNZ-Core/core/tools/dnz-release, see SPEC-0002. Never put a private key here.
+0Ui9N44+2bfW2r5ENOrnVZDS+MIgQA1CWpmg2e7XdQg= # Release key 1
+KNhn8tlMqWjqguQG1b8O12vb3+GxuVYHaDPkiDHtOFI= # Release key 2
+IvYzQx7cZcaTgwVTSPz3XlvYdPNuqP+8RI5DRPSNpEw= # Emergency key, offline

@@ -24,7 +24,7 @@ let name =
   ?? ProcessInfo.processInfo.processName
 let profile = URL(
   fileURLWithPath: env["RSPAD_PROFILE"] ?? NSHomeDirectory() + "/Library/Application Support/"
-    + (Bundle.main.bundleIdentifier ?? "me.ymg.notepadrr.appkit"))
+    + (Bundle.main.bundleIdentifier ?? "com.dnz.notepad.appkit"))
 let worker: OperationQueue = {
   let q = OperationQueue()
   q.maxConcurrentOperationCount = 2

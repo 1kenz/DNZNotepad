@@ -16,7 +16,7 @@ use std::{
 const LIMIT: usize = 8 * 1024 * 1024;
 const PREFIX: &str = "request-";
 const TIMEOUT: Duration = Duration::from_secs(20);
-pub const HELP: &str = "Usage: nrr                        Open or activate NotepadRR
+pub const HELP: &str = "Usage: nrr                        Open or activate DNZ Notepad
        nrr .                      Open the current folder as a workspace
        nrr [--new-window] [--] FILE... | DIRECTORY...
        nrr [-n] --goto LINE[:COLUMN] FILE
@@ -270,7 +270,7 @@ pub fn install() -> io::Result<PathBuf> {
         || exe.starts_with("/Volumes")
     {
         return Err(io::Error::other(
-            "Move NotepadRR.app to Applications before installing nrr.",
+            "Move DNZ Notepad.app to Applications before installing nrr.",
         ));
     }
     link(&exe, &home()?.join(".local/bin"))
@@ -287,7 +287,7 @@ pub fn install_on_first_launch() -> io::Result<()> {
 }
 
 fn setup_link(exe: &Path, home: &Path, path: impl Iterator<Item = PathBuf>) -> io::Result<()> {
-    let bundle = "Applications/NotepadRR.app/Contents/MacOS/NotepadRR";
+    let bundle = "Applications/DNZ Notepad.app/Contents/MacOS/DNZ Notepad";
     if exe != Path::new("/").join(bundle) && exe != home.join(bundle) {
         return Ok(());
     }
@@ -327,7 +327,7 @@ fn setup_link(exe: &Path, home: &Path, path: impl Iterator<Item = PathBuf>) -> i
 
 pub fn run(args: Vec<String>, version: &str) -> Result<(), String> {
     if args == ["--version"] || args == ["-V"] {
-        println!("NotepadRR {version}");
+        println!("DNZ Notepad {version}");
         return Ok(());
     }
     if args == ["--help"] || args == ["-h"] {
@@ -380,11 +380,11 @@ fn dispatch(launch: Launch) -> io::Result<()> {
         // It leaves without an error when another start was faster.
         if app.try_wait()?.is_some_and(|status| !status.success()) {
             return Err(io::Error::other(
-                "NotepadRR could not start. Run notepadrr in this terminal to see why.",
+                "DNZ Notepad could not start. Run notepadrr in this terminal to see why.",
             ));
         }
         if start.elapsed() > TIMEOUT {
-            return Err(io::Error::other("NotepadRR did not start in time"));
+            return Err(io::Error::other("DNZ Notepad did not start in time"));
         }
         std::thread::sleep(Duration::from_millis(20));
     }
@@ -398,7 +398,7 @@ fn dispatch(launch: Launch) -> io::Result<()> {
         .ancestors()
         .nth(3)
         .filter(|p| p.extension().is_some_and(|x| x == "app"))
-        .ok_or_else(|| io::Error::other("Use the nrr command from NotepadRR.app"))?;
+        .ok_or_else(|| io::Error::other("Use the nrr command from DNZ Notepad.app"))?;
     let mut command = Command::new("/usr/bin/open");
     command.arg("-a").arg(app);
     let pending = if launch.items.is_empty() && !launch.new_window {
@@ -412,14 +412,14 @@ fn dispatch(launch: Launch) -> io::Result<()> {
         Some(request)
     };
     if !command.status()?.success() {
-        return Err(io::Error::other("Could not launch NotepadRR"));
+        return Err(io::Error::other("Could not launch DNZ Notepad"));
     }
     if let Some(request) = pending {
         let start = Instant::now();
         while request.path().try_exists()? {
             if start.elapsed() > TIMEOUT {
                 return Err(io::Error::other(
-                    "NotepadRR did not receive the request. Check the running version.",
+                    "DNZ Notepad did not receive the request. Check the running version.",
                 ));
             }
             std::thread::sleep(Duration::from_millis(20));
@@ -444,13 +444,13 @@ mod tests {
     fn first_launch_only_installs_from_applications_and_respects_removal() {
         let d = tempfile::tempdir().unwrap();
         let home = d.path();
-        let exe = home.join("Applications/NotepadRR.app/Contents/MacOS/NotepadRR");
+        let exe = home.join("Applications/DNZ Notepad.app/Contents/MacOS/DNZ Notepad");
         let cmd = home.join(".local/bin/nrr");
         let setup = |p: &Path| setup_link(p, home, std::iter::empty()).unwrap();
         setup(Path::new(
-            "/Volumes/NotepadRR/NotepadRR.app/Contents/MacOS/NotepadRR",
+            "/Volumes/DNZ Notepad/DNZ Notepad.app/Contents/MacOS/DNZ Notepad",
         ));
-        setup(&home.join("Downloads/NotepadRR.app/Contents/MacOS/NotepadRR"));
+        setup(&home.join("Downloads/DNZ Notepad.app/Contents/MacOS/DNZ Notepad"));
         assert!(!cmd.is_symlink());
         setup(&exe);
         assert_eq!(fs::read_link(&cmd).unwrap(), exe);
@@ -463,7 +463,7 @@ mod tests {
     fn first_launch_never_shadows_an_existing_command() {
         let d = tempfile::tempdir().unwrap();
         let home = d.path();
-        let exe = Path::new("/Applications/NotepadRR.app/Contents/MacOS/NotepadRR");
+        let exe = Path::new("/Applications/DNZ Notepad.app/Contents/MacOS/DNZ Notepad");
         fs::write(home.join("nrr"), "existing").unwrap();
         setup_link(exe, home, [home.to_owned()].into_iter()).unwrap();
         assert!(!home.join(".local/bin/nrr").is_symlink());
@@ -530,7 +530,7 @@ mod tests {
     #[test]
     fn install_is_idempotent_and_never_clobbers() {
         let dir = tempfile::tempdir().unwrap();
-        let exe = dir.path().join("NotepadRR");
+        let exe = dir.path().join("DNZ Notepad");
         let path = link(&exe, dir.path()).unwrap();
         assert_eq!(link(&exe, dir.path()).unwrap(), path);
         fs::remove_file(&path).unwrap();

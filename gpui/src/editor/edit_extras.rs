@@ -38,7 +38,7 @@ pub(super) fn special_menu() -> Menu {
 }
 
 pub(super) fn lock_menu(locked: bool) -> Menu {
-    Menu::new("Read-Only in NotepadRR").items([
+    Menu::new("Read-Only in DNZ Notepad").items([
         MenuItem::action("Read-Only on Current Document", ToggleReadOnly).checked(locked),
         MenuItem::action("Read-Only for All Documents", LockAllTabs),
         MenuItem::action("Clear Read-Only for All Documents", UnlockAllTabs),

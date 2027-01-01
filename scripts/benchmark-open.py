@@ -182,7 +182,7 @@ def ranges_digest(path, text=None):
 
 
 def touch(path, count):
-    subprocess.run(['xattr', '-w', 'me.ymg.notepadrr.probe', str(count), path], check=True)
+    subprocess.run(['xattr', '-w', 'com.dnz.notepad.probe', str(count), path], check=True)
 
 
 def overwrite(path):
@@ -236,7 +236,7 @@ def run(bundle, fixture, checksum, control=False, still=False, markers=()):
         (folder / 'open-path').write_text(str(document))
         for name in markers:
             (folder / name).touch()
-        command = [app / 'Contents/MacOS/NotepadRRCheck', '--probe-quit', '--probe-input',
+        command = [app / 'Contents/MacOS/DNZNotepadCheck', '--probe-quit', '--probe-input',
                    '--probe-open']
         writes, killed = [], False
         with (folder / 'stderr.txt').open('w+') as log:

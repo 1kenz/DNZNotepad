@@ -136,7 +136,7 @@ static BOOL isCurrentApp(NSURL *url) {
         ? [NSString stringWithFormat:@"%lu of %lu extensions", (unsigned long)self.visibleExtensions.count,
            (unsigned long)self.languages.count] : @"No matching extensions";
     if (!self.canSetDefaults && self.visibleExtensions.count)
-        self.status.stringValue = @"Open NotepadRR from Applications to change defaults.";
+        self.status.stringValue = @"Open DNZ Notepad from Applications to change defaults.";
     [self.table reloadData];
     if (self.visibleExtensions.count) [self.table scrollRowToVisible:0];
 }
@@ -169,7 +169,7 @@ static BOOL isCurrentApp(NSURL *url) {
                                   : @"macOS did not find a matching document type.";
             return button;
         }
-        value = current ? @"NotepadRR" : url.lastPathComponent.stringByDeletingPathExtension ?: @"—";
+        value = current ? @"DNZ Notepad" : url.lastPathComponent.stringByDeletingPathExtension ?: @"—";
     }
     NSTextField *label = [NSTextField labelWithString:value];
     label.lineBreakMode = NSLineBreakByTruncatingTail;
@@ -190,7 +190,7 @@ static BOOL isCurrentApp(NSURL *url) {
         return;
     }
     NSAlert *prompt = [NSAlert new];
-    prompt.messageText = [NSString stringWithFormat:@"Open .%@ files with NotepadRR by default?", ext];
+    prompt.messageText = [NSString stringWithFormat:@"Open .%@ files with DNZ Notepad by default?", ext];
     prompt.informativeText = [NSString stringWithFormat:
         @"macOS changes the default for all files of this type (%@).\n\nAffected extensions include %@.",
         type.localizedDescription ?: type.identifier, affectedExtensions(ext, type.tags[UTTagClassFilenameExtension])];
@@ -209,7 +209,7 @@ static BOOL isCurrentApp(NSURL *url) {
                     self.done.enabled = self.search.enabled = YES;
                     [self.table reloadData];
                     if (isCurrentApp([self.workspace URLForApplicationToOpenContentType:type])) {
-                        self.status.stringValue = [NSString stringWithFormat:@"NotepadRR is the default for .%@ files.", ext];
+                        self.status.stringValue = [NSString stringWithFormat:@"DNZ Notepad is the default for .%@ files.", ext];
                     } else {
                         self.status.stringValue = @"The default app did not change.";
                         if (error && error.code != NSUserCancelledError && self.sheetParent) {

@@ -14,20 +14,20 @@ spec = importlib.util.spec_from_file_location("installation", Path(__file__).wit
 installation = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(installation)
 
-APP = Path("/Applications/NotepadRR.app")
-INSTALLER = Path("/Volumes/NotepadRR 0.9.52 (73)/NotepadRR.app")
+APP = Path("/Applications/DNZ Notepad.app")
+INSTALLER = Path("/Volumes/DNZ Notepad 0.9.52 (73)/DNZ Notepad.app")
 
 
 def registration(identifier, app=APP, version="0.9.52", state="+"):
-    name = "NotepadRR" if identifier.endswith(".finder") else "NotepadRRPreview"
+    name = "DNZNotepad" if identifier.endswith(".finder") else "DNZNotepadPreview"
     return f"{state} {identifier}({version})\n    Path = {app}/Contents/PlugIns/{name}.appex\n"
 
 
 class InstallationTests(unittest.TestCase):
     def check(self, **options):
-        identifier = "me.ymg.notepadrr.finder"
+        identifier = "com.dnz.notepad.finder"
         preferred = registration(identifier, **options)
-        expected = APP / "Contents/PlugIns/NotepadRR.appex"
+        expected = APP / "Contents/PlugIns/DNZNotepad.appex"
         output = io.StringIO()
         with patch.object(installation, "matches", side_effect=[preferred, preferred + registration(identifier, INSTALLER)]), \
                 contextlib.redirect_stdout(output):
@@ -56,7 +56,7 @@ class InstallationTests(unittest.TestCase):
 
     def test_exact_release_and_build_including_candidate(self):
         with tempfile.TemporaryDirectory() as root:
-            app = Path(root) / "NotepadRR.app"
+            app = Path(root) / "DNZNotepad.app"
             (app / "Contents").mkdir(parents=True)
             (app / "Contents/Info.plist").write_bytes(plistlib.dumps({
                 "NRRReleaseVersion": "1.0.0-rc.2", "CFBundleVersion": "74",

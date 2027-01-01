@@ -70,6 +70,7 @@ impl Pad {
                 self.exit_review(w, cx);
             }
             self.outline = None;
+            self.preview = None;
             self.map = Some(Map::default());
         }
         cx.notify();

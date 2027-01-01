@@ -51,7 +51,7 @@ fn window_options(cx: &App) -> WindowOptions {
         window_min_size: Some(size(px(440.), px(320.))),
         // The desktop finds the name and the icon through this file name.
         #[cfg(target_os = "linux")]
-        app_id: Some("me.ymg.notepadrr".into()),
+        app_id: Some("com.dnz.notepad".into()),
         #[cfg(target_os = "linux")]
         window_decorations: Some(WindowDecorations::Client),
         ..Default::default()

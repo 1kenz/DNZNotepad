@@ -52,10 +52,10 @@ class Runner(unittest.TestCase):
             return subprocess.CompletedProcess(command, 0, stderr='')
 
         with patch('subprocess.run', side_effect=fake_process):
-            data = p1['startup']['run'](Path('NotepadRRCheck.app'), 440, None, workload=True)
+            data = p1['startup']['run'](Path('DNZNotepadCheck.app'), 440, None, workload=True)
         self.assertTrue(data['complete'])
         self.assertEqual(len(homes), 1)
-        self.assertEqual(copies, [homes[0] / 'NotepadRRCheck.app'])
+        self.assertEqual(copies, [homes[0] / 'DNZNotepadCheck.app'])
         self.assertFalse(homes[0].exists())
 
 

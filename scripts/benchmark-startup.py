@@ -40,9 +40,9 @@ def app_folder():
 
 def check_bundle(path):
     info = plistlib.loads((path / 'Contents/Info.plist').read_bytes())
-    if (path.name != 'NotepadRRCheck.app' or
-            not info['CFBundleIdentifier'].startswith('me.ymg.notepadrr.check.') or
-            info['CFBundleExecutable'] != 'NotepadRRCheck'):
+    if (path.name != 'DNZNotepadCheck.app' or
+            not info['CFBundleIdentifier'].startswith('com.dnz.notepad.check.') or
+            info['CFBundleExecutable'] != 'DNZNotepadCheck'):
         raise ValueError(f'Expected a diagnostic bundle at {path}')
     subprocess.run(['codesign', '--verify', '--deep', '--strict', path], check=True)
     return info['CFBundleIdentifier']
@@ -108,7 +108,7 @@ def run(bundle, width, report, *, prefetch=False, workload=False, layout=False):
         if width == 440:
             (folder / 'narrow-window').touch()
         env = dict(os.environ, HOME=d, NRR_TRACE_STARTUP='1')
-        exe = copy / 'Contents/MacOS/NotepadRRCheck'
+        exe = copy / 'Contents/MacOS/DNZNotepadCheck'
         command = [exe, '--probe-quit', '--probe-input']
         if layout:
             if workload:

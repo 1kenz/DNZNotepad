@@ -255,7 +255,7 @@ impl Pad {
                     Ok(0) => "Opened in another application",
                     Ok(1) if viewer == Viewer::Default => "No default viewer for this file",
                     Ok(1) => "Browser not installed",
-                    Ok(2) => "NotepadRR is the default viewer for this file",
+                    Ok(2) => "DNZ Notepad is the default viewer for this file",
                     _ => "Could not open this file in another application",
                 }
                 .into();

@@ -10,7 +10,7 @@ team=$2
 cd "$(dirname "$0")/.."
 name=$(cat PRODUCT_NAME)
 file=$(basename "$image")
-if [[ ! $file =~ ^NotepadRR-([0-9]+\.[0-9]+\.[0-9]+(-rc\.[1-9][0-9]*)?)-([1-9][0-9]*)-(arm64|x86_64)-notarized\.dmg$ ]]; then
+if [[ ! $file =~ ^DNZNotepad-([0-9]+\.[0-9]+\.[0-9]+(-rc\.[1-9][0-9]*)?)-([1-9][0-9]*)-(arm64)-notarized\.dmg$ ]]; then
     echo "Unexpected release filename $file" >&2
     exit 1
 fi

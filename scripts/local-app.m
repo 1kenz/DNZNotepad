@@ -6,7 +6,7 @@
 
 static NSRunningApplication *running(NSString *path) {
     for (NSRunningApplication *app in
-         [NSRunningApplication runningApplicationsWithBundleIdentifier:@"me.ymg.notepadrr"]) {
+         [NSRunningApplication runningApplicationsWithBundleIdentifier:@"com.dnz.notepad"]) {
         if ([app.bundleURL.path isEqualToString:path] && !app.terminated) return app;
     }
     return nil;
@@ -18,7 +18,7 @@ int main(int argc, const char **argv) {
         NSString *path = @(argv[2]);
         if (argc == 4 && !strcmp(argv[1], "swap")) {
             if (running(path)) {
-                fprintf(stderr, "NotepadRR is running. Finish saving and quit before retrying.\n");
+                fprintf(stderr, "DNZ Notepad is running. Finish saving and quit before retrying.\n");
                 return 1;
             }
             if (renamex_np(argv[2], argv[3], RENAME_SWAP)) {
@@ -36,7 +36,7 @@ int main(int argc, const char **argv) {
                 [NSRunLoop.currentRunLoop runUntilDate:[NSDate dateWithTimeIntervalSinceNow:0.2]];
             }
             if (!running(path)) return 0;
-            fprintf(stderr, "NotepadRR is still running. Installation cancelled.\n");
+            fprintf(stderr, "DNZ Notepad is still running. Installation cancelled.\n");
             return 1;
         }
         if (!strcmp(argv[1], "check")) {

@@ -13,7 +13,7 @@ export HOME="$stage"
 "$exe" --cli --install
 cmd="$HOME/.local/bin/nrr"
 test -L "$cmd"
-test "$("$cmd" --version)" = "NotepadRR $version"
+test "$("$cmd" --version)" = "DNZ Notepad $version"
 "$cmd" --help | grep -q 'LINE\[:COLUMN\]'
 "$cmd" --install
 expect_error() {

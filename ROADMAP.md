@@ -1,4 +1,4 @@
-# NotepadRR release plan
+# Roadmap of NotepadRR, before DNZ Notepad
 
 **Release** [1.0.3](https://github.com/0xymg/notepadrr/releases/tag/v1.0.3) · macOS 14+ on Apple Silicon and Intel · Linux · [Releases](https://github.com/0xymg/notepadrr/releases) · [Community testing](https://github.com/0xymg/notepadrr/issues)
 

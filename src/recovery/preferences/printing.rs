@@ -143,9 +143,9 @@ mod tests {
     }
 
     #[test]
-    fn old_profiles_keep_versioned_backups_and_page_number() {
+    fn missing_fields_use_the_simple_backup_and_page_number() {
         let old: Preferences = serde_json::from_str(r#"{"backup_on_save":true}"#).unwrap();
-        assert!(old.backup_on_save && !old.simple_backup);
+        assert!(old.backup_on_save && old.simple_backup);
         assert_eq!(
             old.printing.render_options(0, 0xffffff),
             [
@@ -153,7 +153,7 @@ mod tests {
             ]
         );
         let mut prefs = old;
-        prefs.simple_backup = true;
+        prefs.simple_backup = false;
         prefs.printing = PrintSettings {
             letter: true,
             landscape: true,

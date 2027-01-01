@@ -36,7 +36,7 @@ Char	文字
 Character Panel	文字パネル
 Check for Updates…	アップデートを確認…
 Choose language  ⌥⌘L	言語を選択  ⌥⌘L
-Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	NotepadRRで開くファイルの拡張子を選択します。拡張子や言語で検索し、現在のデフォルトアプリを確認できます。
+Choose which file extensions open in DNZ Notepad. Search by extension or language and check the current default app.	DNZ Notepadで開くファイルの拡張子を選択します。拡張子や言語で検索し、現在のデフォルトアプリを確認できます。
 Clear	消去
 Clear 1st Style	スタイル1を解除
 Clear 2nd Style	スタイル2を解除
@@ -547,17 +547,13 @@ Unknown command variable.	不明なコマンド変数です。
 Save the document first.	先にドキュメントを保存してください。
 Invalid file path.	ファイルパスが無効です。
 Command changed in another window. Reopen it.	コマンドが別のウインドウで変更されました。開き直してください。
-Releases	リリース
-View Release	リリースを表示
-No compatible release was found for this version.	このバージョンに対応するリリースが見つかりませんでした。
-A newer release is missing its Mac installer or checksum. Try again later.	新しいリリースにMac用インストーラまたはチェックサムがありません。後でもう一度お試しください。
 Retry	再試行
 Dismiss	閉じる
 Couldn’t check for updates. Try again later.	アップデートを確認できませんでした。後でもう一度お試しください。
 Checking for updates…	アップデートを確認中…
 Copy to Clipboard	クリップボードにコピー
 Paste Special	特殊ペースト
-Read-Only in NotepadRR	NotepadRRで読み出し専用にする
+Read-Only in DNZ Notepad	DNZ Notepadで読み出し専用にする
 Date Time (short)	日付と時刻（短い形式）
 Date Time (long)	日付と時刻（長い形式）
 Date Time (customized)	日付と時刻（カスタム）
@@ -592,7 +588,7 @@ Text Direction RTL	右から左へのテキスト
 Print Now	今すぐプリント
 Convert to CR (Classic Mac)	CRに変換（旧Mac形式）
 Help	ヘルプ
-About NotepadRR	NotepadRRについて
+About DNZ Notepad	DNZ Notepadについて
 Debug Info…	デバッグ情報…
 Highlighting	ハイライト
 Highlight Matching Tags	対応するタグをハイライト
@@ -616,7 +612,7 @@ Searching…	検索中…
  · previous results limited	 · 以前の結果は一部のみ
 Results changed. Run the original search again.	結果が変更されました。元の検索をもう一度実行してください。
 File changed. Run the original search again.	ファイルが変更されました。元の検索をもう一度実行してください。
-Quit NotepadRR	NotepadRRを終了
+Quit DNZ Notepad	DNZ Notepadを終了
 Settings store unavailable	設定の保存領域を利用できません
 Shortcut conflict. Clear the other assignment first.	ショートカットが競合しています。先にもう一方の割り当てを消去してください。
 Shortcut already used by a macro	ショートカットはすでにマクロで使用されています
@@ -1252,7 +1248,7 @@ Invalid file name	ファイル名が無効です
 Opened in another application	別のアプリケーションで開きました
 Browser not installed	ブラウザがインストールされていません
 No default viewer for this file	このファイルのデフォルトのビューアがありません
-NotepadRR is the default viewer for this file	このファイルのデフォルトのビューアはNotepadRRです
+DNZ Notepad is the default viewer for this file	このファイルのデフォルトのビューアはDNZ Notepadです
 Could not open this file in another application	このファイルを別のアプリケーションで開けませんでした
 Select a word or up to 4096 bytes of text	単語または4096バイト以内のテキストを選択してください
 Could not save preferences	環境設定を保存できませんでした
@@ -1288,14 +1284,13 @@ New filename	新しいファイル名
 Insert Date and Time	日付と時刻を挿入
 Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	yyyy-MM-dd HH:mm:ssのような日付パターンを使用してください。そのまま表示する語は一重引用符で囲みます。
 Date and time format	日付と時刻の形式
-Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	ファイルの種類ごとにどのアプリケーションで開くかは、デスクトップ環境が決定します。その設定でNotepadRRを選択するか、ファイルマネージャでファイルを右クリックして「別のアプリケーションで開く」を選択してください。
+Your desktop decides which application opens a type of file. Choose DNZ Notepad in its settings, or right-click a file in the file manager and choose Open With.	ファイルの種類ごとにどのアプリケーションで開くかは、デスクトップ環境が決定します。その設定でDNZ Notepadを選択するか、ファイルマネージャでファイルを右クリックして「別のアプリケーションで開く」を選択してください。
 File changed. Nothing moved.	ファイルが変更されました。何も移動していません。
 Could not move this file to the Trash	このファイルをゴミ箱に入れられませんでした
 Open dialog unavailable	「開く」ダイアログを利用できません
 Quit {}	{}を終了
-NotepadRR {0} is available. You have {1}.	NotepadRR {0}を利用できます。現在のバージョンは{1}です。
-NotepadRR {} is up to date.	NotepadRR {}は最新です。
-No public release found on GitHub. You have {}.	GitHubに公開リリースが見つかりませんでした。現在のバージョンは{}です。
+DNZ Notepad {0} is available. You have {1}.	DNZ Notepad {0}を利用できます。現在のバージョンは{1}です。
+DNZ Notepad {} is up to date.	DNZ Notepad {}は最新です。
 1 position	1か所
 {} positions	{}か所
 Enabled. Right-click a folder background for New File or a text file for Open with {}.	有効です。新規ファイルを作成するにはフォルダの背景を、{}で開くにはテキストファイルを右クリックしてください。
@@ -1370,7 +1365,7 @@ Changes on disk cannot be undone in the editor.	ディスク上の変更はエ�
 Document changed. Try again.	ドキュメントが変更されました。もう一度お試しください。
 Over 50,000 highlights. Clear this style or narrow your search.	ハイライトが50,000件を超えています。このスタイルを解除するか、検索を絞り込んでください。
 Could not install nrr	nrrをインストールできませんでした
-Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	~/.local/binにこのNotepadRRへのリンクを作成します。シェルの設定と既存のコマンドは変更されません。
+Create a link in ~/.local/bin to this copy of DNZ Notepad. Your shell settings and existing commands will stay unchanged.	~/.local/binにこのDNZ Notepadへのリンクを作成します。シェルの設定と既存のコマンドは変更されません。
 Install	インストール
 Install the nrr command?	nrrコマンドをインストールしますか？
 nrr installed	nrrをインストールしました
@@ -1482,3 +1477,74 @@ Run and Save Macros	マクロの実行と保存
 Language exported.	言語を書き出しました。
 Strike	取り消し線
 Panel {}:	パネル {}:
+Format JSON	JSON を整形
+Minify JSON	JSON を圧縮
+Validate JSON	JSON を検証
+Escape JSON String	JSON 文字列をエスケープ
+Unescape JSON String	JSON 文字列のエスケープを解除
+Format XML	XML を整形
+Validate XML	XML を検証
+Encode and Decode	エンコードとデコード
+Base64 Encode	Base64 エンコード
+Base64 Decode	Base64 デコード
+URL Encode	URL エンコード
+URL Decode	URL デコード
+Valid JSON	有効な JSON です
+Valid XML	有効な XML です
+Nothing to change	変更する内容はありません
+This build has no update source	このビルドには更新元がありません
+There is no text to process	処理するテキストがありません
+Text is larger than 64 MiB	テキストが 64 MiB を超えています
+Invalid JSON string escape	JSON 文字列のエスケープが無効です
+Invalid Base64 text	Base64 テキストが無効です
+Invalid percent encoding	パーセントエンコーディングが無効です
+The decoded data is binary, not UTF-8 text	デコードしたデータはバイナリで、UTF-8 テキストではありません
+Check GitHub for updates once a day? Nothing is installed without your click.	1 日 1 回 GitHub で更新を確認しますか？クリックするまで何もインストールされません。
+Downloading DNZ Notepad {}…	DNZ Notepad {} をダウンロード中…
+DNZ Notepad {} is downloaded and verified.	DNZ Notepad {} をダウンロードし、検証しました。
+Quit DNZ Notepad, then drag the new version into Applications.	DNZ Notepad を終了してから、新しいバージョンを「アプリケーション」にドラッグしてください。
+The update could not be verified and was discarded.	更新を検証できなかったため、破棄しました。
+Allow	許可
+Don’t Check	確認しない
+Download	ダウンロード
+Release Notes	リリースノート
+Skip This Version	このバージョンをスキップ
+Later	あとで
+Install…	インストール…
+Updates	アップデート
+Check for updates once a day	1 日 1 回更新を確認
+Download updates automatically	更新を自動的にダウンロード
+Include beta versions	ベータ版を含める
+Updates are never installed without your click.	クリックするまで更新はインストールされません。
+Show in Menu Bar	メニューバーに表示
+New from Clipboard	クリップボードから新規作成
+Format JSON in Clipboard	クリップボードの JSON を整形
+Show DNZ Notepad	DNZ Notepad を表示
+The clipboard has no text	クリップボードにテキストがありません
+Formatted the JSON in the clipboard	クリップボードの JSON を整形しました
+Markdown Preview	Markdown プレビュー
+Close Markdown Preview	Markdown プレビューを閉じる
+Reading View	閲覧表示
+Open a Markdown file to see its preview.	プレビューを表示するには Markdown ファイルを開いてください。
+The preview is limited to 1 MiB.	プレビューは 1 MiB までです。
+This link was not opened	このリンクは開かれませんでした
+Preview  ⇧⌘V	プレビュー  ⇧⌘V
+HTML Preview	HTML プレビュー
+Run JavaScript	JavaScript を実行
+Phone	スマートフォン
+Tablet	タブレット
+Full Width	全幅
+JavaScript and the internet are off	JavaScript とインターネットはオフです
+The internet is off	インターネットはオフです
+The HTML preview could not start	HTML プレビューを開始できませんでした
+Folder sidebar  ⌘B	フォルダサイドバー  ⌘B
+Tab Group	タブグループ
+New Group…	新規グループ…
+Remove from Group	グループから削除
+Group {}	グループ {}
+Rename Group…	グループ名を変更…
+Group Color	グループの色
+Ungroup Tabs	グループを解除
+Close Group	グループを閉じる
+Group name	グループ名
+Choose another group name	別のグループ名を選択してください

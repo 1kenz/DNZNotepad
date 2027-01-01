@@ -89,14 +89,14 @@
     self.installed = installed;
     self.titlebarAppearsTransparent = YES;
     self.titleVisibility = NSWindowTitleHidden;
-    self.title = @"Set up NotepadRR";
+    self.title = @"Set up DNZ Notepad";
     self.hidesOnDeactivate = NO;
     self.releasedWhenClosed = NO;
     self.contentView = [[NRRWelcomeSurface alloc] initWithFrame:NSMakeRect(0, 0, width, 403)];
 
-    NSURL *artwork = [NSBundle.mainBundle URLForResource:@"NotepadRR-crab" withExtension:@"svg"];
-    NSImage *crab = artwork ? [[NSImage alloc] initWithContentsOfURL:artwork] : nil;
-    NSImageView *logo = [NSImageView imageViewWithImage:crab ?: NSApp.applicationIconImage];
+    NSURL *artwork = [NSBundle.mainBundle URLForResource:@"logo" withExtension:@"png"];
+    NSImage *picture = artwork ? [[NSImage alloc] initWithContentsOfURL:artwork] : nil;
+    NSImageView *logo = [NSImageView imageViewWithImage:picture ?: NSApp.applicationIconImage];
     logo.frame = NSMakeRect(width / 2 - 40, 10, 80, 80);
     logo.imageScaling = NSImageScaleProportionallyUpOrDown;
     [self.contentView addSubview:logo];
@@ -153,19 +153,19 @@
 - (void)refresh {
     BOOL enabled = self.installed && nrr_finder_enabled();
     BOOL isDefault = nrr_is_default_text();
-    self.heading.stringValue = self.firstLaunch ? @"Welcome to NotepadRR" :
+    self.heading.stringValue = self.firstLaunch ? @"Welcome to DNZ Notepad" :
         (!self.installed ? @"Finder extension missing" : (enabled ? @"Finder is ready" : @"Finder shortcuts are off"));
     self.intro.stringValue = self.firstLaunch ? @"Choose how you’d like to work with files on your Mac." :
         (enabled ? @"Right-click in Finder to create a new file." : @"Set up quick access to your files from Finder.");
-    self.finderDetail.stringValue = !self.installed ? @"Reinstall NotepadRR from the full disk image." :
-        (self.openedSettings && !enabled ? @"Turn on NotepadRR in the File Providers panel." :
-         @"Right-click to create files or open them in NotepadRR.");
+    self.finderDetail.stringValue = !self.installed ? @"Reinstall DNZ Notepad from the full disk image." :
+        (self.openedSettings && !enabled ? @"Turn on DNZ Notepad in the File Providers panel." :
+         @"Right-click to create files or open them in DNZ Notepad.");
     self.finderAction.hidden = enabled || !self.installed;
     self.finderStatus.hidden = !self.finderAction.hidden;
     self.finderStatus.stringValue = self.installed ? @"✓  Enabled" : @"Missing";
     self.finderStatus.textColor = self.installed ? NSColor.systemGreenColor : NSColor.systemOrangeColor;
     self.editorDetail.toolTip = nil;
-    self.editorDetail.stringValue = @"Double-click .txt files to open them in NotepadRR.";
+    self.editorDetail.stringValue = @"Double-click .txt files to open them in DNZ Notepad.";
     self.editorAction.hidden = isDefault;
     self.editorAction.enabled = !self.pending;
     self.editorAction.title = self.pending ? @"Setting…" : @"Set as Default";

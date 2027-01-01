@@ -448,15 +448,9 @@ impl Pad {
                     .on_click(cx.listener(move |p, _, _, cx| p.show_project(i, cx)))
             }));
         Some(
-            div()
-                .flex()
-                .flex_col()
-                .flex_shrink_0()
-                .w(px(242.).min(chrome::viewport(w).width * 0.42))
+            self.side_panel(colors, w, cx)
                 .bg(rgb(bg))
                 .text_color(rgb(ink))
-                .border_r_1()
-                .border_color(rgb(line))
                 .child(header)
                 .child(bar)
                 .children(rename)

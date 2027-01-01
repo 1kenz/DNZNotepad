@@ -276,6 +276,7 @@ impl Pad {
         self.frame.dirty = true;
         if self.outline.take().is_none() {
             self.map = None;
+            self.preview = None;
             if self.panes.comparing() {
                 self.exit_review(w, cx);
             }

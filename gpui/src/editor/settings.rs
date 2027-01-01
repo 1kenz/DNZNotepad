@@ -997,7 +997,7 @@ impl Pad {
                         .child(tr(title)),
                 )
         };
-        let check = |label: &'static str, active: bool, change: Change| {
+        let check_box = |label: &'static str, active: bool| {
             div()
                 .id(label)
                 .role(Role::Button)
@@ -1021,6 +1021,9 @@ impl Pad {
                         .when(active, |s| s.bg(rgb(ink)).text_color(rgb(bg)).child("✓")),
                 )
                 .child(div().min_w_0().whitespace_normal().child(tr(label)))
+        };
+        let check = |label: &'static str, active: bool, change: Change| {
+            check_box(label, active)
                 .on_click(cx.listener(move |p, _, w, cx| p.change_settings(change, w, cx)))
         };
         let style_group = |label| {
@@ -1107,13 +1110,17 @@ impl Pad {
                 .gap_3()
         };
         let panel = div().flex().flex_col().gap_3();
+        let shown = self.settings.extra.menu_bar;
+        let menu_bar = check_box("Show in Menu Bar", shown)
+            .on_click(cx.listener(|p, _, _, cx| p.change_desktop(cx, |o| o.menu_bar ^= true)));
         let panel = match page {
             Page::General => centered()
                 .child(group("Interface language").child(row()
                     .child(self.language_button(cx))
                     .child(button("Import language TSV…").on_click(cx.listener(|p,_,w,cx|p.import_ui_pack(w,cx))))))
                 .when(cfg!(target_os = "macos"), |s| s.child(group("Menu").child(
-                    check("Show Menus in Window",prefs.window_menus,Change::WindowMenus(!prefs.window_menus)))))
+                    check("Show Menus in Window",prefs.window_menus,Change::WindowMenus(!prefs.window_menus)))
+                    .child(menu_bar)))
                 .child(group("Status Bar").child(check("Show status bar",prefs.status_bar,Change::Status(!prefs.status_bar))))
                 .child(group("Document List")
                     .child(check("Show extension column",prefs.list_ext,Change::ListExt(!prefs.list_ext)))
@@ -1214,11 +1221,11 @@ impl Pad {
             #[cfg(not(target_os = "macos"))]
             Page::FileAssociation => centered()
                 .child(group("Default editor")
-                    .child(tr("Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With."))),
+                    .child(tr("Your desktop decides which application opens a type of file. Choose DNZ Notepad in its settings, or right-click a file in the file manager and choose Open With."))),
             #[cfg(target_os = "macos")]
             Page::FileAssociation => centered()
                 .child(group("Default editor")
-                    .child(tr("Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app."))
+                    .child(tr("Choose which file extensions open in DNZ Notepad. Search by extension or language and check the current default app."))
                     .child(row().child(button("Manage file associations…")
                         .on_click(cx.listener(|p,_,_,_| finder::manage_associations(&p.definitions)))))
                     .child(tr("To switch back, use Finder → Get Info → Open with → Change All.")))

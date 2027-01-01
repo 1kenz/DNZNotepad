@@ -7,7 +7,6 @@ pub(super) mod clipboard;
 mod date;
 mod dialogs;
 #[cfg(not(feature = "diagnostics"))]
-mod download;
 pub(super) mod print;
 mod programs;
 mod start;
@@ -18,7 +17,6 @@ pub(super) use about::{about, debug_info};
 pub(super) use date::stamp;
 pub(super) use dialogs::rename;
 #[cfg(not(feature = "diagnostics"))]
-pub(super) use download::download;
 pub(super) use programs::{choose, launch};
 pub(crate) use start::{Start, start};
 pub(super) use start::{listen, receive};

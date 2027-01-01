@@ -1,4 +1,4 @@
-"""Verify the assembled or mounted NotepadRR bundle without launching it."""
+"""Verify the assembled or mounted DNZNotepad bundle without launching it."""
 import argparse
 from pathlib import Path
 import plistlib
@@ -63,14 +63,14 @@ def main():
     args = parser.parse_args()
     args.arch = args.arch or architecture(args.app)
     require(args.arch in ("arm64", "x86_64"), f"Unexpected architecture {args.arch} in {args.app}")
-    base = "me.ymg.notepadrr"
+    base = "com.dnz.notepad"
     plugins = args.app / "Contents" / "PlugIns"
-    require({p.name for p in plugins.iterdir()} == {"NotepadRR.appex", "NotepadRRPreview.appex"},
+    require({p.name for p in plugins.iterdir()} == {"DNZNotepad.appex", "DNZNotepadPreview.appex"},
             "Expected exactly the Finder and Quick Look extensions")
     subprocess.run(["codesign", "--verify", "--deep", "--strict", args.app], check=True)
     verify(args.app, base, None, args)
-    verify(plugins / "NotepadRR.appex", base + ".finder", ("Finder", "com.apple.FinderSync"), args)
-    verify(plugins / "NotepadRRPreview.appex", base + ".quicklook",
+    verify(plugins / "DNZNotepad.appex", base + ".finder", ("Finder", "com.apple.FinderSync"), args)
+    verify(plugins / "DNZNotepadPreview.appex", base + ".quicklook",
            ("QuickLook", "com.apple.quicklook.preview"), args)
 
 

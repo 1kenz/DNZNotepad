@@ -34,6 +34,17 @@ impl Frame {
     }
 }
 
+impl Frame {
+    /// Draws the toolbar again when a menu opens or closes.
+    pub(super) fn watch_menus(&self, cx: &mut Context<Pad>) {
+        cx.observe(&self.menus, |_, _, cx| cx.notify()).detach();
+    }
+
+    pub(super) fn menu_open(&self, cx: &App) -> bool {
+        self.menus.read(cx).has_activated_menu()
+    }
+}
+
 // Fit whole buttons only. Keep the native macOS menus independent of this
 // window's width and reserve space for dragging even at minimum width.
 fn fit_menus(widths: &[Pixels], available: Pixels, overflow: Pixels) -> (usize, Pixels) {
@@ -71,6 +82,7 @@ impl Pad {
             outline: self.outline.is_some(),
             folders: self.folders.visible,
             map: self.map.is_some(),
+            preview: self.preview.is_some(),
             documents: self.documents.visible,
             clipboard: self.panels.clipboard_visible(),
             characters: self.panels.characters_visible(),
@@ -144,6 +156,12 @@ impl Pad {
                     (text.width().ceil() + rem * 0.75).max(rem * 1.5) + rem * 0.25
                 })
                 .collect();
+            // The library draws a line between these groups (scripts/gpui-views.py).
+            if bar.len() > 8 {
+                for last in [3, 7, 10] {
+                    self.frame.menu_widths[last] += px(13.);
+                }
+            }
         }
         let (visible, used) = layout(&self.frame.menu_widths);
         self.frame.visible_menus = visible;
@@ -193,6 +211,7 @@ impl Pad {
                 pad.frame.native_pending = false;
                 if w.is_window_active() {
                     native_menus(pad.build_menus(), cx);
+                    pad.refresh_menu_bar();
                 }
             });
         })

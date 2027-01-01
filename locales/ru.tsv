@@ -36,7 +36,7 @@ Char	Симв
 Character Panel	Панель символов
 Check for Updates…	Проверить обновления…
 Choose language  ⌥⌘L	Выбрать язык  ⌥⌘L
-Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	Выберите расширения файлов, которые открывает NotepadRR. Ищите по расширению или языку и смотрите текущее приложение по умолчанию.
+Choose which file extensions open in DNZ Notepad. Search by extension or language and check the current default app.	Выберите расширения файлов, которые открывает DNZ Notepad. Ищите по расширению или языку и смотрите текущее приложение по умолчанию.
 Clear	Очистить
 Clear 1st Style	Убрать 1-й стиль
 Clear 2nd Style	Убрать 2-й стиль
@@ -547,17 +547,13 @@ Unknown command variable.	Неизвестная переменная коман
 Save the document first.	Сначала сохраните документ.
 Invalid file path.	Недопустимый путь к файлу.
 Command changed in another window. Reopen it.	Команда изменена в другом окне. Откройте её заново.
-Releases	Выпуски
-View Release	Открыть выпуск
-No compatible release was found for this version.	Для этой версии не найдено совместимого выпуска.
-A newer release is missing its Mac installer or checksum. Try again later.	В новом выпуске нет установщика для Mac или контрольной суммы. Повторите попытку позже.
 Retry	Повторить
 Dismiss	Закрыть
 Couldn’t check for updates. Try again later.	Не удалось проверить обновления. Повторите попытку позже.
 Checking for updates…	Проверка обновлений…
 Copy to Clipboard	Скопировать в буфер обмена
 Paste Special	Специальная вставка
-Read-Only in NotepadRR	Только чтение в NotepadRR
+Read-Only in DNZ Notepad	Только чтение в DNZ Notepad
 Date Time (short)	Дата и время (кратко)
 Date Time (long)	Дата и время (полностью)
 Date Time (customized)	Дата и время (свой формат)
@@ -592,7 +588,7 @@ Text Direction RTL	Текст справа налево
 Print Now	Напечатать сразу
 Convert to CR (Classic Mac)	Преобразовать в CR (Classic Mac)
 Help	Справка
-About NotepadRR	О приложении NotepadRR
+About DNZ Notepad	О приложении DNZ Notepad
 Debug Info…	Отладочная информация…
 Highlighting	Подсветка
 Highlight Matching Tags	Подсветка парных тегов
@@ -616,7 +612,7 @@ Searching…	Поиск…
  · previous results limited	 · прежние результаты ограничены
 Results changed. Run the original search again.	Результаты изменились. Выполните исходный поиск ещё раз.
 File changed. Run the original search again.	Файл изменён. Выполните исходный поиск ещё раз.
-Quit NotepadRR	Завершить NotepadRR
+Quit DNZ Notepad	Завершить DNZ Notepad
 Settings store unavailable	Хранилище настроек недоступно
 Shortcut conflict. Clear the other assignment first.	Конфликт сочетаний клавиш. Сначала уберите другое назначение.
 Shortcut already used by a macro	Это сочетание уже использует макрос
@@ -1252,7 +1248,7 @@ Invalid file name	Недопустимое имя файла
 Opened in another application	Открыто в другом приложении
 Browser not installed	Браузер не установлен
 No default viewer for this file	Для этого файла нет программы просмотра по умолчанию
-NotepadRR is the default viewer for this file	NotepadRR — программа просмотра этого файла по умолчанию
+DNZ Notepad is the default viewer for this file	DNZ Notepad — программа просмотра этого файла по умолчанию
 Could not open this file in another application	Не удалось открыть этот файл в другом приложении
 Select a word or up to 4096 bytes of text	Выделите слово или до 4096 байт текста
 Could not save preferences	Не удалось сохранить настройки
@@ -1288,14 +1284,13 @@ New filename	Новое имя файла
 Insert Date and Time	Вставить дату и время
 Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	Используйте шаблон даты, например yyyy-MM-dd HH:mm:ss. Обычные слова заключайте в одинарные кавычки.
 Date and time format	Формат даты и времени
-Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	Приложение для каждого типа файлов определяет среда рабочего стола. Выберите NotepadRR в её настройках или щёлкните файл правой кнопкой мыши в файловом менеджере и выберите «Открыть с помощью».
+Your desktop decides which application opens a type of file. Choose DNZ Notepad in its settings, or right-click a file in the file manager and choose Open With.	Приложение для каждого типа файлов определяет среда рабочего стола. Выберите DNZ Notepad в её настройках или щёлкните файл правой кнопкой мыши в файловом менеджере и выберите «Открыть с помощью».
 File changed. Nothing moved.	Файл изменён. Ничего не перемещено.
 Could not move this file to the Trash	Не удалось переместить этот файл в Корзину
 Open dialog unavailable	Окно открытия файлов недоступно
 Quit {}	Завершить {}
-NotepadRR {0} is available. You have {1}.	Доступна версия NotepadRR {0}. У вас установлена {1}.
-NotepadRR {} is up to date.	NotepadRR {}: установлена последняя версия.
-No public release found on GitHub. You have {}.	На GitHub не найдено общедоступных выпусков. У вас установлена версия {}.
+DNZ Notepad {0} is available. You have {1}.	Доступна версия DNZ Notepad {0}. У вас установлена {1}.
+DNZ Notepad {} is up to date.	DNZ Notepad {}: установлена последняя версия.
 1 position	1 позиция
 {} positions	Позиций: {}
 Enabled. Right-click a folder background for New File or a text file for Open with {}.	Включено. Щёлкните правой кнопкой фон папки, чтобы создать новый файл, или текстовый файл, чтобы открыть его в {}.
@@ -1370,7 +1365,7 @@ Changes on disk cannot be undone in the editor.	Изменения на диск
 Document changed. Try again.	Документ изменился. Повторите попытку.
 Over 50,000 highlights. Clear this style or narrow your search.	Подсветок больше 50 000. Уберите этот стиль или уточните поиск.
 Could not install nrr	Не удалось установить nrr
-Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	В ~/.local/bin будет создана ссылка на эту копию NotepadRR. Настройки оболочки и существующие команды не изменятся.
+Create a link in ~/.local/bin to this copy of DNZ Notepad. Your shell settings and existing commands will stay unchanged.	В ~/.local/bin будет создана ссылка на эту копию DNZ Notepad. Настройки оболочки и существующие команды не изменятся.
 Install	Установить
 Install the nrr command?	Установить команду nrr?
 nrr installed	Команда nrr установлена
@@ -1482,3 +1477,74 @@ Run and Save Macros	Запуск и сохранение макросов
 Language exported.	Язык экспортирован.
 Strike	Зачёркнутый
 Panel {}:	Панель {}:
+Format JSON	Форматировать JSON
+Minify JSON	Сжать JSON
+Validate JSON	Проверить JSON
+Escape JSON String	Экранировать строку JSON
+Unescape JSON String	Убрать экранирование JSON
+Format XML	Форматировать XML
+Validate XML	Проверить XML
+Encode and Decode	Кодирование и декодирование
+Base64 Encode	Кодировать в Base64
+Base64 Decode	Декодировать Base64
+URL Encode	Кодировать URL
+URL Decode	Декодировать URL
+Valid JSON	JSON корректен
+Valid XML	XML корректен
+Nothing to change	Нечего изменять
+This build has no update source	У этой сборки нет источника обновлений
+There is no text to process	Нет текста для обработки
+Text is larger than 64 MiB	Текст больше 64 МиБ
+Invalid JSON string escape	Недопустимое экранирование строки JSON
+Invalid Base64 text	Недопустимый текст Base64
+Invalid percent encoding	Недопустимое процентное кодирование
+The decoded data is binary, not UTF-8 text	Декодированные данные двоичные, а не текст UTF-8
+Check GitHub for updates once a day? Nothing is installed without your click.	Проверять обновления на GitHub раз в день? Без вашего щелчка ничего не устанавливается.
+Downloading DNZ Notepad {}…	Загрузка DNZ Notepad {}…
+DNZ Notepad {} is downloaded and verified.	DNZ Notepad {} загружен и проверен.
+Quit DNZ Notepad, then drag the new version into Applications.	Завершите DNZ Notepad и перетащите новую версию в папку «Программы».
+The update could not be verified and was discarded.	Обновление не прошло проверку и было удалено.
+Allow	Разрешить
+Don’t Check	Не проверять
+Download	Загрузить
+Release Notes	Примечания к выпуску
+Skip This Version	Пропустить эту версию
+Later	Позже
+Install…	Установить…
+Updates	Обновления
+Check for updates once a day	Проверять обновления раз в день
+Download updates automatically	Загружать обновления автоматически
+Include beta versions	Включать бета-версии
+Updates are never installed without your click.	Обновления никогда не устанавливаются без вашего щелчка.
+Show in Menu Bar	Показывать в строке меню
+New from Clipboard	Новый из буфера обмена
+Format JSON in Clipboard	Форматировать JSON в буфере обмена
+Show DNZ Notepad	Показать DNZ Notepad
+The clipboard has no text	В буфере обмена нет текста
+Formatted the JSON in the clipboard	JSON в буфере обмена отформатирован
+Markdown Preview	Просмотр Markdown
+Close Markdown Preview	Закрыть просмотр Markdown
+Reading View	Режим чтения
+Open a Markdown file to see its preview.	Откройте файл Markdown, чтобы увидеть просмотр.
+The preview is limited to 1 MiB.	Просмотр ограничен 1 МиБ.
+This link was not opened	Эта ссылка не была открыта
+Preview  ⇧⌘V	Просмотр  ⇧⌘V
+HTML Preview	Просмотр HTML
+Run JavaScript	Выполнять JavaScript
+Phone	Телефон
+Tablet	Планшет
+Full Width	Вся ширина
+JavaScript and the internet are off	JavaScript и интернет отключены
+The internet is off	Интернет отключён
+The HTML preview could not start	Не удалось запустить просмотр HTML
+Folder sidebar  ⌘B	Боковая панель папок  ⌘B
+Tab Group	Группа вкладок
+New Group…	Новая группа…
+Remove from Group	Убрать из группы
+Group {}	Группа {}
+Rename Group…	Переименовать группу…
+Group Color	Цвет группы
+Ungroup Tabs	Разгруппировать вкладки
+Close Group	Закрыть группу
+Group name	Имя группы
+Choose another group name	Выберите другое имя группы

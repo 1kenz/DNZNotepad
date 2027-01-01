@@ -161,7 +161,7 @@ pub fn offer(dir: &Path, message: &Message) -> io::Result<bool> {
         Ok(()) => Ok(true),
         Err(e) if gone(&e) => Ok(false),
         Err(e) if e.kind() == io::ErrorKind::WouldBlock => Err(io::Error::other(
-            "NotepadRR did not receive the request. Check the running version.",
+            "DNZ Notepad did not receive the request. Check the running version.",
         )),
         Err(e) => Err(e),
     }
@@ -185,7 +185,7 @@ pub fn start(dir: &Path, message: &Message) -> io::Result<Option<Instance>> {
         }
         // It is about to listen or to leave.
         if begin.elapsed() > TIMEOUT {
-            return Err(io::Error::other("The running NotepadRR does not answer"));
+            return Err(io::Error::other("The running DNZ Notepad does not answer"));
         }
         std::thread::sleep(Duration::from_millis(20));
     }
