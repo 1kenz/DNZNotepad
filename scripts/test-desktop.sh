@@ -10,14 +10,14 @@ if [[ $# != 1 || ${app##*/} != "$name.app" || ! -d "$app" ]]; then
     exit 2
 fi
 id=$(plutil -extract CFBundleIdentifier raw "$app/Contents/Info.plist")
-[[ "$id" == me.ymg.notepadrr.check.* ]] || { echo "Expected the diagnostics build" >&2; exit 2; }
+[[ "$id" == com.dnz.notepad.check.* ]] || { echo "Expected the diagnostics build" >&2; exit 2; }
 codesign --verify --deep --strict "$app"
 version=$(plutil -extract NRRReleaseVersion raw "$app/Contents/Info.plist")
 [[ "$version" == "$(awk -F '"' '/^version = "/ {print $2; exit}' gpui/Cargo.toml)" ]] || exit 2
 stage=$(mktemp -d "$PWD/target/test-gpui-XXXXXX")
 trap 'rm -rf "$stage"' EXIT
 report=$(mktemp -d "$PWD/target/desktop-results-XXXXXX")
-echo "NotepadRR $version desktop checks in $report"
+echo "DNZ Notepad $version desktop checks in $report"
 xcrun clang -Wall -Wextra -Werror -fobjc-arc -fblocks -mmacosx-version-min=14.0 \
     -framework Foundation -framework AppKit mac/Finder/SelectionTests.m -o "$stage/SelectionTests"
 status=0

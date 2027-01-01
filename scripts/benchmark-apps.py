@@ -6,7 +6,7 @@ document. The macOS settings service ignores the home folder and goes by the
 identifier of the application. Each application is therefore copied, gets an
 identifier of its own and is signed again without entitlements, so a copy
 cannot reach the settings, iCloud data or keychain of an installed one.
-NotepadRR has to be a diagnostics build, which keeps its profile beside it.
+DNZ Notepad has to be a diagnostics build, which keeps its profile beside it.
 
 The times come from watch-app.c. A window counts once the window server lists it
 on the screen, and the document once the middle of the window looks as it does
@@ -14,7 +14,7 @@ at the end. Taking a picture needs the screen recording permission and about 20
 milliseconds, which limits the precision. The last picture of every window is
 saved. Look at them: a dialog over the document makes the numbers meaningless.
 The results folder gets every sample as JSON and a summary in Markdown.
-NotepadRR opens large files as read-only pages. With --full-edit it switches files
+DNZ Notepad opens large files as read-only pages. With --full-edit it switches files
 from 10 MiB on to full editing by itself, so that every editor holds the whole text.
 Applications started this way may take the keyboard. With --idle the script
 waits until nobody has used the keyboard or pointer for that many seconds.
@@ -134,7 +134,7 @@ def main():
     parser.add_argument('--calm', type=float, default=0, metavar='LOAD',
                         help='wait while the load average of the last minute is above this')
     parser.add_argument('--full-edit', action='store_true',
-                        help='NotepadRR loads the whole file, as the others always do')
+                        help='DNZ Notepad loads the whole file, as the others always do')
     parser.add_argument('--seed', type=Path, metavar='FOLDER',
                         help='a folder whose contents go into the home folder of the other '
                              'applications before every launch, for example their settings')
@@ -182,7 +182,7 @@ def main():
                 for name in names[shift:] + names[:shift]:
                     while idle_seconds() < args.idle or busy(args.calm):
                         time.sleep(5)
-                    home = base if apps[name][0].parents[2].name == 'NotepadRRCheck.app' \
+                    home = base if apps[name][0].parents[2].name == 'DNZNotepadCheck.app' \
                         else base / 'home'
                     if home == base:
                         shutil.rmtree(home / 'Library', ignore_errors=True)

@@ -28,11 +28,11 @@ def check_extension(expected, identifier, marketing_version):
     selected = paths(preferred)
     if selected != {expected}:
         print(f"Expected {expected}, found {', '.join(map(str, sorted(selected))) or 'no registration'}")
-        if any(str(path).startswith("/Volumes/NotepadRR ") for path in selected):
-            print("A NotepadRR installer is preferred. Eject the installer in Finder when safe, "
+        if any(str(path).startswith("/Volumes/DNZ Notepad ") for path in selected):
+            print("A DNZ Notepad installer is preferred. Eject the installer in Finder when safe, "
                   "open the installed app and run this check again.")
             if identifier.endswith(".finder"):
-                print("If the menus are still missing, switch NotepadRR's File Provider "
+                print("If the menus are still missing, switch DNZ Notepad's File Provider "
                       "off and back on in Login Items & Extensions.")
         return False
     if re.search(r"^\s*-\s*" + re.escape(identifier) + r"(?=\s|\()", preferred, re.M):
@@ -51,7 +51,7 @@ def check_extension(expected, identifier, marketing_version):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("app", nargs="?", type=Path, default=Path("/Applications/NotepadRR.app"))
+    parser.add_argument("app", nargs="?", type=Path, default=Path("/Applications/DNZ Notepad.app"))
     parser.add_argument("--expect", nargs=2, metavar=("VERSION", "BUILD"),
                         help="Require a specific release and numeric bundle build")
     args = parser.parse_args()
@@ -60,24 +60,24 @@ def main():
         info = plistlib.loads((app / "Contents/Info.plist").read_bytes())
         version, build = info["NRRReleaseVersion"], info["CFBundleVersion"]
     except (OSError, KeyError, plistlib.InvalidFileException) as error:
-        parser.error(f"Cannot read the installed NotepadRR version at {app} ({error})")
+        parser.error(f"Cannot read the installed DNZ Notepad version at {app} ({error})")
     if args.expect and args.expect != [version, build]:
-        print(f"Expected NotepadRR {args.expect[0]} ({args.expect[1]}) at {app}, "
+        print(f"Expected DNZ Notepad {args.expect[0]} ({args.expect[1]}) at {app}, "
               f"found {version} ({build}). Check the installed copy.", file=sys.stderr)
         raise SystemExit(1)
-    if re.match(r"^/Volumes/NotepadRR [0-9]+[.][0-9]+[.][0-9]+[^/]*/", str(app)) or (
+    if re.match(r"^/Volumes/DNZ Notepad [0-9]+[.][0-9]+[.][0-9]+[^/]*/", str(app)) or (
             "AppTranslocation" in app.parts):
-        print("This is a temporary copy. Check NotepadRR in Applications instead.", file=sys.stderr)
+        print("This is a temporary copy. Check DNZ Notepad in Applications instead.", file=sys.stderr)
         raise SystemExit(1)
     verified = subprocess.run([sys.executable, Path(__file__).with_name("verify-bundle.py"),
                                app, version, build])
     if verified.returncode:
         raise SystemExit(verified.returncode)
     ok = True
-    for name, suffix in (("NotepadRR", "finder"), ("NotepadRRPreview", "quicklook")):
+    for name, suffix in (("DNZNotepad", "finder"), ("DNZNotepadPreview", "quicklook")):
         expected = (app / "Contents/PlugIns" / (name + ".appex")).resolve()
         try:
-            ok &= check_extension(expected, "me.ymg.notepadrr." + suffix, version.split("-")[0])
+            ok &= check_extension(expected, "com.dnz.notepad." + suffix, version.split("-")[0])
         except (OSError, subprocess.SubprocessError) as error:
             detail = str(getattr(error, "stderr", None) or error).strip()
             print(f"Cannot query {suffix} in this session — {detail}")

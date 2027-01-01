@@ -2,7 +2,7 @@
 set -euo pipefail
 app=$1
 info="$app/Contents/Info.plist"
-plugin="$app/Contents/PlugIns/NotepadRR.appex"
+plugin="$app/Contents/PlugIns/DNZNotepad.appex"
 id=$(plutil -extract CFBundleIdentifier raw "$info")
 name=$(plutil -extract CFBundleDisplayName raw "$info")
 build=$(plutil -extract CFBundleVersion raw "$info")
@@ -14,14 +14,14 @@ sips -z 32 32 assets/AppIcon.png --out "$plugin/Contents/Resources/MenuIcon.png"
 xcrun clang -arch "$(lipo -archs "$app/Contents/MacOS/$name")" -Os -Wall -Werror -fobjc-arc -fblocks -fapplication-extension \
     -mmacosx-version-min=14.0 -framework AppKit -framework Foundation \
     -framework UniformTypeIdentifiers -framework FinderSync -Wl,-e,_NSExtensionMain \
-    mac/Finder/FinderSync.m mac/Finder/Selection.m -o "$plugin/Contents/MacOS/NotepadRR"
+    mac/Finder/FinderSync.m mac/Finder/Selection.m -o "$plugin/Contents/MacOS/DNZNotepad"
 cat > "$plugin/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
 <key>CFBundleName</key><string>nrr</string>
 <key>CFBundleDisplayName</key><string>$name</string>
-<key>CFBundleExecutable</key><string>NotepadRR</string>
+<key>CFBundleExecutable</key><string>DNZNotepad</string>
 <key>CFBundleIdentifier</key><string>$id.finder</string>
 <key>CFBundlePackageType</key><string>XPC!</string>
 <key>CFBundleVersion</key><string>$build</string>
@@ -32,7 +32,7 @@ cat > "$plugin/Contents/Info.plist" <<PLIST
 <key>NSExtension</key><dict>
     <key>NSExtensionAttributes</key><dict/>
     <key>NSExtensionPointIdentifier</key><string>com.apple.FinderSync</string>
-    <key>NSExtensionPrincipalClass</key><string>NotepadRRFinder</string>
+    <key>NSExtensionPrincipalClass</key><string>DNZNotepadFinder</string>
 </dict>
 </dict></plist>
 PLIST

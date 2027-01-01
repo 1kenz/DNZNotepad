@@ -1,4 +1,4 @@
-"""Test and install a local Developer ID build over an existing NotepadRR installation."""
+"""Test and install a local Developer ID build over an existing DNZ Notepad installation."""
 import argparse
 import os
 from pathlib import Path
@@ -9,8 +9,8 @@ import tempfile
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
-APP = Path("/Applications/NotepadRR.app")
-PLUGINS = (("Finder", "NotepadRR"), ("QuickLook", "NotepadRRPreview"))
+APP = Path("/Applications/DNZ Notepad.app")
+PLUGINS = (("Finder", "DNZNotepad"), ("QuickLook", "DNZNotepadPreview"))
 
 
 def run(*args, **kwargs):
@@ -57,7 +57,7 @@ def sign(app, identity):
 def backup(old, team, work):
     directory = ROOT / "dist/local-backups"
     directory.mkdir(parents=True, exist_ok=True)
-    with tempfile.NamedTemporaryFile(dir=directory, prefix=f"NotepadRR-{old[0]}-{old[1]}-",
+    with tempfile.NamedTemporaryFile(dir=directory, prefix=f"DNZNotepad-{old[0]}-{old[1]}-",
                                      suffix=".zip", delete=False) as file:
         archive = Path(file.name)
     run("ditto", "-c", "-k", "--sequesterRsrc", "--keepParent", APP, archive)
@@ -73,11 +73,11 @@ def check_installed(helper, new):
     run(lsregister, "-f", APP)
     for _, name in PLUGINS:
         run("/usr/bin/pluginkit", "-a", APP / f"Contents/PlugIns/{name}.appex")
-    exe = APP / "Contents/MacOS/NotepadRR"
+    exe = APP / "Contents/MacOS/DNZ Notepad"
     link = Path.home() / ".local/bin/nrr"
     if not link.is_symlink() and not link.exists():
         run(exe, "--cli", "--install")
-    if link.resolve() != exe or output(link, "--version") != f"NotepadRR {new[0]}":
+    if link.resolve() != exe or output(link, "--version") != f"DNZ Notepad {new[0]}":
         raise SystemExit("Check ~/.local/bin/nrr. No unrelated command was overwritten.")
     run(link, stdin=subprocess.DEVNULL)
     run(helper, "check", APP)
@@ -129,7 +129,7 @@ def main():
             sign(candidate, identity)
             verify(candidate, new, team)
             backup(old, team, work)
-            print("Requesting a normal quit. Finish any save dialogs in NotepadRR.", flush=True)
+            print("Requesting a normal quit. Finish any save dialogs in DNZ Notepad.", flush=True)
             run(helper, "quit", APP)
             run("diff", "-qr", APP, work / "restore" / APP.name)
             run(helper, "swap", APP, candidate)

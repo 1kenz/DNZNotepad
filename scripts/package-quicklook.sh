@@ -1,13 +1,13 @@
 #!/bin/bash
 set -euo pipefail
 app=$1
-plugin="$app/Contents/PlugIns/NotepadRRPreview.appex"
+plugin="$app/Contents/PlugIns/DNZNotepadPreview.appex"
 name=$(plutil -extract CFBundleExecutable raw "$app/Contents/Info.plist")
 mkdir -p "$plugin/Contents/MacOS"
 xcrun clang -arch "$(lipo -archs "$app/Contents/MacOS/$name")" -Os -Wall -Wextra -Werror -fobjc-arc -fblocks -fapplication-extension \
     -mmacosx-version-min=14.0 -framework Foundation -framework UniformTypeIdentifiers \
     -framework QuickLookUI -Wl,-e,_NSExtensionMain mac/QuickLook/{PreviewProvider,TextPreview}.m \
-    -o "$plugin/Contents/MacOS/NotepadRRPreview"
+    -o "$plugin/Contents/MacOS/DNZNotepadPreview"
 python3 - "$app/Contents/Info.plist" "$plugin/Contents/Info.plist" <<'PY'
 import plistlib, sys
 from pathlib import Path
@@ -18,9 +18,9 @@ types = [uti for uti in types if uti not in ("public.svg-image", "com.apple.prop
 types.append("public.utf16-external-plain-text")
 info = {key: app[key] for key in ("CFBundleVersion", "CFBundleShortVersionString", "NRRReleaseVersion", "LSMinimumSystemVersion")}
 info.update({
-    "CFBundleName": "NotepadRRPreview",
+    "CFBundleName": "DNZNotepadPreview",
     "CFBundleDisplayName": app["CFBundleDisplayName"] + " Quick Look",
-    "CFBundleExecutable": "NotepadRRPreview",
+    "CFBundleExecutable": "DNZNotepadPreview",
     "CFBundleIdentifier": app["CFBundleIdentifier"] + ".quicklook",
     "CFBundlePackageType": "XPC!",
     "NSExtension": {

@@ -28,7 +28,7 @@ build=$(sed -n 's|^<key>CFBundleVersion</key><string>\([0-9]*\)</string>$|\1|p' 
 arch=$(lipo -archs "$app/Contents/MacOS/$name")
 python3 scripts/verify-bundle.py "$app" "$version" "$build"
 mkdir -p target dist
-image="dist/$name-$version-$build-$arch$suffix.dmg"
+image="dist/${name// /}-$version-$build-$arch$suffix.dmg"
 stage=$(mktemp -d "$PWD/target/image-XXXXXX")
 mounted=0
 cleanup() {
@@ -40,8 +40,8 @@ cleanup() {
 trap cleanup EXIT
 mkdir "$stage/volume" "$stage/check"
 copy="$stage/volume/$name.app"
-plugin="$copy/Contents/PlugIns/NotepadRR.appex"
-preview="$copy/Contents/PlugIns/NotepadRRPreview.appex"
+plugin="$copy/Contents/PlugIns/DNZNotepad.appex"
+preview="$copy/Contents/PlugIns/DNZNotepadPreview.appex"
 ditto --noextattr --noqtn "$app" "$copy"
 ln -s /Applications "$stage/volume/Applications"
 if [[ -n "$identity" ]]; then
@@ -65,7 +65,7 @@ dmg="$stage/package.dmg"
 hdiutil create -fs HFS+ -volname "$name $version ($build)" -format UDZO \
     -imagekey zlib-level=9 -srcfolder "$stage/volume" "$dmg"
 if [[ -n "$identity" ]]; then
-    codesign --force --timestamp --sign "$identity" --identifier me.ymg.notepadrr.dmg "$dmg"
+    codesign --force --timestamp --sign "$identity" --identifier com.dnz.notepad.dmg "$dmg"
     codesign --verify --strict "$dmg"
 fi
 hdiutil verify "$dmg"

@@ -161,7 +161,7 @@ def record(bundle, binary, order):
             info = plistlib.loads((bundle / 'Contents/Info.plist').read_bytes())
             identifier = info['CFBundleIdentifier']
             # Never the settings of an installed application.
-            if identifier.startswith('me.ymg.notepadrr.check.'):
+            if identifier.startswith('com.dnz.notepad.check.'):
                 subprocess.run(['defaults', 'delete', identifier], capture_output=True)
                 settings = Path.home() / 'Library/Preferences' / f'{identifier}.plist'
                 settings.unlink(missing_ok=True)
