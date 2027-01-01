@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2027-01-02
+
 First DNZ Notepad version, based on NotepadRR 1.0.3.
 
 ### Added

@@ -23,7 +23,7 @@ actual=$(cd "$(dirname "$image")" && shasum -a 256 "$file")
 codesign --verify --strict "$image"
 details=$(codesign -dv --verbose=4 "$image" 2>&1)
 grep -qx "TeamIdentifier=$team" <<<"$details"
-grep -qx 'Identifier=me\.ymg\.notepadrr\.dmg' <<<"$details"
+grep -qx 'Identifier=com\.dnz\.notepad\.dmg' <<<"$details"
 grep -q '^Authority=Developer ID Application:' <<<"$details"
 grep -q '^Timestamp=.' <<<"$details"
 xcrun stapler validate "$image"
