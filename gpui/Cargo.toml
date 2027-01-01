@@ -1,0 +1,95 @@
+[package]
+name = "rspad-gpui"
+version = "1.0.3"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/0xymg/notepadrr"
+publish = false
+
+# Separate from the AppKit build until the new shell passes parity tests.
+[features]
+diagnostics = []
+default = ["syntax"]
+editor = ["dep:rspad", "dep:base64", "dep:libc", "dep:raw-window-handle", "dep:md-5", "dep:sha1", "dep:sha2", "dep:shlex", "dep:semver", "dep:serde", "dep:serde_json", "dep:async-channel", "dep:url", "dep:anyhow", "dep:lsp-types", "dep:roxmltree", "dep:regex", "dep:jiff", "dep:similar", "dep:unicode-segmentation", "dep:sys-locale", "gpui-kit/component", "gpui-kit/assets"]
+# Keep cc 1.2.67 in Cargo.lock. tree-sitter-sequel requires ~1.2.1
+# and tree-sitter 0.27.3 requires ^1.2.63.
+syntax = [
+    "editor",
+    "dep:tree-sitter",
+    "gpui-kit/tree-sitter",
+    "gpui-kit/tree-sitter-languages",
+    "gpui-kit/syntect",
+]
+
+[build-dependencies]
+cc = "~1.2.63"
+
+[dependencies]
+base64 = { version = "0.22.1", optional = true }
+raw-window-handle = { version = "0.6.2", optional = true }
+libc = { version = "0.2", optional = true }
+md-5 = { version = "0.10", optional = true }
+sha1 = { version = "0.10", optional = true }
+sha2 = { version = "0.10", optional = true }
+shlex = { version = "2", optional = true }
+semver = { version = "1", optional = true }
+serde = { version = "1", optional = true }
+serde_json = { version = "1", optional = true }
+async-channel = { version = "2", optional = true }
+url = { version = "2", optional = true }
+anyhow = { version = "1", optional = true }
+lsp-types = { version = "0.97", optional = true }
+roxmltree = { version = "0.21", optional = true }
+regex = { version = "1", optional = true }
+jiff = { version = "=1.1.1", optional = true }
+similar = { version = "=2.7.0", optional = true }
+unicode-segmentation = { version = "1", optional = true }
+# Reads the preferred languages of the system. GPUI Component uses it too.
+sys-locale = { version = "0.3", optional = true }
+# The rope the editor widget stores its text in. Keep the versions equal.
+ropey = { version = "=2.0.0-beta.1", default-features = false }
+gpui-kit = { version = "=1.0.0", default-features = false, features = ["gpui-pre"] }
+rspad = { path = "..", optional = true }
+
+tree-sitter = { version = "0.27", optional = true }
+
+# The Kit has no feature for Wayland. The next two are here for what GPUI leaves out
+# and the last three for printing. GPUI and the Kit use all of them too.
+[target.'cfg(target_os = "linux")'.dependencies]
+gpui_platform = { version = "=0.3.0", default-features = false, features = ["wayland", "x11"] }
+gpui_platform_linux = { version = "=0.3.0", default-features = false }
+x11rb = "0.13"
+ashpd = { version = "0.13", default-features = false, features = ["async-io", "print"] }
+cosmic-text = "0.19"
+flate2 = "1"
+
+# The scripts patch exactly these versions. The lockfile has the patched copies, so a first
+# fetch would choose newer ones without this table. Nothing is built from it.
+[target.'cfg(any())'.dependencies]
+gpui = { version = "=0.3.0", default-features = false }
+gpui-base = { version = "=1.0.0", default-features = false }
+gpui-component = { version = "=1.0.0", default-features = false }
+gpui_platform_apple = { version = "=0.3.0", default-features = false }
+gpui_platform_linux = { version = "=0.3.0", default-features = false }
+gpui_platform_macos = { version = "=0.3.0", default-features = false }
+syntect = { version = "=5.3.0", default-features = false }
+
+[dev-dependencies]
+fancy-regex = "0.16.2"
+syntect = { version = "5.3", default-features = false, features = ["parsing", "regex-fancy"] }
+tree-sitter = "0.27"
+tree-sitter-json = "0.24.8"
+tree-sitter-rust = "0.24.2"
+
+[[bin]]
+name = "rspad-gpui"
+path = "src/main.rs"
+
+# inventory's registration macro checks this target on all platforms.
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("qnx"))'] }
+
+# rustc strips proc macros with an objcopy that can misalign their string table,
+# and dyld on macOS 27 refuses to load the result. This only affects build tools.
+[profile.release.build-override]
+strip = "none"

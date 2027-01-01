@@ -1,0 +1,16 @@
+# What a Mac calls differently: the English label and its Linux wording. The languages translate the latter.
+Reveal in Finder	Show in File Manager
+Open Folder in Finder	Open Folder in File Manager
+Show Backups in Finder	Show Backups in File Manager
+Applies to Save and Save All. Copies stay on this Mac until you delete them.	Applies to Save and Save All. Copies stay on this computer until you delete them.
+Save and Save All use a private folder on this Mac.	Save and Save All use a private folder on this computer.
+An existing settings file will be loaded. Documents and local paths stay on this Mac.	An existing settings file will be loaded. Documents and local paths stay on this computer.
+A newer release is missing its Mac installer or checksum. Try again later.	A newer release is missing its Linux package or checksum. Try again later.
+Choose Edit → Modify File Path to link this file on Mac	Choose Edit → Modify File Path to link this file on this computer
+Delimiter selection (⌥ double-click)	Delimiter selection (Ctrl+double-click)
+⌘ click to open HTTP and HTTPS links	Ctrl+click to open HTTP and HTTPS links
+Control-Space shows suggestions on demand.	Ctrl+Space shows suggestions on demand.
+Show switcher on Control-Tab	Show switcher on Ctrl+Tab
+Release Control to switch · Esc to cancel	Release Ctrl to switch · Esc to cancel
+Window level unavailable	Not available here. Right-click the title bar for the window menu.
+Use Command, Control or F1–F24. Escape cancels.	Use Ctrl, Super or F1–F24. Escape cancels.

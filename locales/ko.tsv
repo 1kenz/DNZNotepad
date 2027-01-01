@@ -1,0 +1,1484 @@
+. matches newline	. 이 줄바꿈과 일치
+1st Style	스타일 1
+2nd Style	스타일 2
+3rd Style	스타일 3
+4th Style	스타일 4
+5th Style	스타일 5
+Add Block Comment	블록 주석 추가
+Add Column Cursors	열 커서 추가
+Add Line Comment	줄 주석 추가
+Add files or folders on the left. Check the panels to include on the right.	왼쪽에서 파일이나 폴더를 추가하고, 오른쪽에서 포함할 패널을 선택하십시오.
+Add files or folders…	파일 또는 폴더 추가…
+Advanced Find…	고급 찾기…
+Advanced find  ⇧⌘F	고급 찾기  ⇧⌘F
+All Styles	모든 스타일
+Always	항상
+Appearance	모양
+Applies to Save and Save All. Copies stay on this Mac until you delete them.	저장 및 모두 저장에 적용됩니다. 사본은 삭제할 때까지 이 Mac에 보관됩니다.
+Apply	적용
+Ascending Ignoring Case	오름차순 (대소문자 무시)
+Auto-Completion	자동 완성
+Auto-indent	자동 들여쓰기
+Backup	백업
+Backup on save	저장할 때 백업
+Backward direction	역방향으로
+Behavior	동작
+Blank Operations	공백 작업
+Blue	파란색
+Bookmark	책갈피
+Bookmark line	줄에 책갈피 설정
+Browse for directory	폴더 찾아보기
+By Length Ascending	길이 오름차순
+By Length Descending	길이 내림차순
+Cancel	취소
+Change History	변경 이력
+Char	문자
+Character Panel	문자 패널
+Check for Updates…	업데이트 확인…
+Choose language  ⌥⌘L	언어 선택  ⌥⌘L
+Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	NotepadRR에서 열 파일 확장자를 선택하십시오. 확장자나 언어로 검색하고 현재 기본 앱을 확인할 수 있습니다.
+Clear	지우기
+Clear 1st Style	스타일 1 지우기
+Clear 2nd Style	스타일 2 지우기
+Clear 3rd Style	스타일 3 지우기
+Clear 4th Style	스타일 4 지우기
+Clear 5th Style	스타일 5 지우기
+Clear All Marks	표시 모두 지우기
+Clear All Styles	모든 스타일 지우기
+Clear Bookmarks	책갈피 지우기
+Clear Recording	매크로 기록 지우기
+Clear Style	스타일 지우기
+Clear clipboard history	클립보드 기록 지우기
+Clear history	기록 지우기
+Clipboard History	클립보드 기록
+Clone to Other View	다른 보기로 복제
+Close	닫기
+Close All	모두 닫기
+Close All Unchanged	변경 없는 문서 모두 닫기
+Close All but Active Document	활성 문서만 남기고 모두 닫기
+Close All but Pinned Documents	고정된 문서만 남기고 모두 닫기
+Close All to the Left	왼쪽 모두 닫기
+Close All to the Right	오른쪽 모두 닫기
+Close Multiple Documents	여러 문서 닫기
+Close Tab	탭 닫기
+Close preferences	환경설정 닫기
+Close search	검색 닫기
+Close tab  ⌘W	탭 닫기  ⌘W
+Close window	윈도우 닫기
+Column Editor	열 편집기
+Column Editor…	열 편집기…
+Comments	주석
+Compare Editors	편집기 비교
+Compare editors  ⌥⌘D	편집기 비교  ⌥⌘D
+Complete Word	단어 완성
+Content Length Ascending	내용 길이 오름차순
+Content Length Descending	내용 길이 내림차순
+Control-Space shows suggestions on demand.	Control-스페이스를 누르면 언제든지 제안이 표시됩니다.
+Convert Spaces to Tabs (All)	공백을 탭으로 변환 (모두)
+Convert Spaces to Tabs (Leading Only)	공백을 탭으로 변환 (줄 시작만)
+Convert Tabs to Spaces	탭을 공백으로 변환
+Convert to CRLF	CRLF로 변환
+Convert to Character Set	문자 집합으로 변환
+Convert to LF	LF로 변환
+Convert to UTF-16 BE	UTF-16 BE로 변환
+Convert to UTF-16 LE	UTF-16 LE로 변환
+Convert to UTF-8	UTF-8로 변환
+Convert to UTF-8 BOM	UTF-8 BOM으로 변환
+Convert to Windows-1252	Windows-1252로 변환
+Convert to Windows-1254	Windows-1254로 변환
+Copy	복사
+Copy  ⌘C	복사  ⌘C
+Copy Bookmarked Lines	책갈피한 줄 복사
+Copy Marked Text	표시된 텍스트 복사
+Copy Styled Text	스타일 적용된 텍스트 복사
+Copy or cut text in the editor to add it here.	편집기에서 텍스트를 복사하거나 잘라내면 여기에 추가됩니다.
+Count	개수 세기
+Current Line Indicator	현재 줄 표시
+Current document	현재 문서
+Current page only	현재 페이지만
+Custom decimal range	사용자 지정 10진수 범위
+Cut	잘라내기
+Cut  ⌘X	잘라내기  ⌘X
+Cut Bookmarked Lines	책갈피한 줄 잘라내기
+Paste to (Replace) Bookmarked Lines	책갈피한 줄에 붙여넣기 (바꾸기)
+Dark	어둡게
+Dark Mode	다크 모드
+Decimals (Comma) Ascending	소수(쉼표) 오름차순
+Decimals (Comma) Descending	소수(쉼표) 내림차순
+Decrease Font Size	글꼴 크기 줄이기
+Default Style	기본 스타일
+Default editor	기본 편집기
+Define your language…	사용자 언어 정의…
+Delete Lines	줄 삭제
+Descending Ignoring Case	내림차순 (대소문자 무시)
+Directory	폴더
+Directory:	폴더:
+Disable wrap for current tab	현재 탭에서 줄바꿈 끄기
+Display	표시
+Display line numbers	줄 번호 표시
+Distraction Free Mode	집중 모드
+Document List	문서 목록
+Document Map	문서 맵
+Done	완료
+Double click to close document	두 번 클릭하여 문서 닫기
+Down	아래로
+Draw a colored bar on active tab	활성 탭에 색상 막대 표시
+Duplicate Lines	줄 복제
+Edit	편집
+Edit Large File	대용량 파일 편집
+Editing 1	편집 1
+Editing 2	편집 2
+Enable auto-completion on each input	입력할 때마다 자동 완성 사용
+Enable wrap for current tab	현재 탭에서 줄바꿈 켜기
+Encoding	인코딩
+Exit Distraction Free Mode  ·  Esc	집중 모드 끝내기  ·  Esc
+Exit comparison  ⌥⌘D	비교 끝내기  ⌥⌘D
+Exit full screen	전체 화면 끝내기
+Export Notepad++ Session…	Notepad++ 세션 내보내기…
+Export as PDF…	PDF로 내보내기…
+Extended (\n, \r, \t)	확장 (\n, \r, \t)
+File	파일
+File Association	파일 연결
+Fill Find field with selected text	선택한 텍스트로 찾기 필드 채우기
+Fill Find in Files directory from the active document	활성 문서의 폴더로 파일에서 찾기 폴더 채우기
+Filters	필터
+Filters:	필터:
+Find	찾기
+Find  ⌘F	찾기  ⌘F
+Find All	모두 찾기
+Find All in All Opened Documents	열린 모든 문서에서 모두 찾기
+Find All in All Pages	모든 페이지에서 모두 찾기
+Find All in Current Document	현재 문서에서 모두 찾기
+Find All in Selection	선택 영역에서 모두 찾기
+Find All on Page	페이지에서 모두 찾기
+Find Characters in Range	범위 내 문자 찾기
+Find Characters in Range…	범위 내 문자 찾기…
+Find Mark	표시 찾기
+Find Mark Style	찾기 표시 스타일
+Find Next	다음 찾기
+Find Previous	이전 찾기
+Find in Files	파일에서 찾기
+Find in Files…	파일에서 찾기…
+Find in Projects	프로젝트에서 찾기
+Find in Projects…	프로젝트에서 찾기…
+Find next	다음 찾기
+Find previous	이전 찾기
+Find text in the active document or all open tabs.	활성 문서나 열린 모든 탭에서 텍스트를 찾습니다.
+Find what	찾을 내용
+Find what:	찾을 내용:
+Finder context menu	Finder 컨텍스트 메뉴
+First Page	첫 페이지
+First Tab	첫 탭
+First code point	첫 코드 포인트
+Focus Other Editor	다른 편집기로 초점 이동
+Fold All	모두 접기
+Fold Level	단계별 접기
+Fold all  ⌥⌘[	모두 접기  ⌥⌘[
+Folder as Workspace	작업 영역 폴더
+Font	글꼴
+Font size	글꼴 크기
+Format	형식
+From character	시작 문자
+Full File Name Path	전체 파일 경로
+Full screen · Option-click to zoom	전체 화면 · Option-클릭하여 확대/축소
+Function List	함수 목록
+Function Parameters	함수 매개변수
+General	일반
+Global Styles	전역 스타일
+Go	이동
+Go To	이동
+Go to Line…	줄로 이동…
+Go to Matching Brace	짝 괄호로 이동
+Go to line	줄로 이동
+Green	초록색
+Hex case	16진수 대소문자
+Hide	가리기
+Hide when only one tab is open	탭이 하나일 때 가리기
+Highlight all	모두 강조
+Highlight matching text in the active document.	활성 문서에서 일치하는 텍스트를 강조합니다.
+Horizontal Scrolling	가로 스크롤
+Icon size	아이콘 크기
+Ignore Case and Whole Word	대소문자 무시, 단어 단위
+In all sub-folders	모든 하위 폴더 포함
+In hidden folders	숨김 폴더 포함
+In selection	선택 영역에서
+Increase Font Size	글꼴 크기 키우기
+Increase by	증가값
+Incremental Search	증분 검색
+Indent Guide	들여쓰기 안내선
+Indent Settings	들여쓰기 설정
+Indentation	들여쓰기
+Initial number	시작 숫자
+Insert	삽입
+Insert Column Numbers	열 번호 삽입
+Install nrr Command…	nrr 명령어 설치…
+Integers Ascending	정수 오름차순
+Integers Descending	정수 내림차순
+Interface language	인터페이스 언어
+Invert Bookmarks	책갈피 반전
+Invert Case	대소문자 반전
+Join Lines	줄 합치기
+Join editors  ⌥⌘2	편집기 합치기  ⌥⌘2
+Jump Down	아래로 건너뛰기
+Jump Up	위로 건너뛰기
+Jump to Line	줄로 이동
+Keep Find dialog open after Find All	모두 찾기 후 찾기 대화상자 유지
+Keep a copy of the previous version	이전 버전의 사본 보관
+Keywords and words	키워드 및 단어
+Language	언어
+Language Menu	언어 메뉴
+Language keywords	언어 키워드
+Large icons	큰 아이콘
+Last Page	마지막 페이지
+Last Tab	마지막 탭
+Last code point	마지막 코드 포인트
+Leading	앞 채움
+Light	밝게
+Line	줄
+Line Number	줄 번호
+Line Wrap	자동 줄바꿈
+Line numbers	줄 번호
+Lines	줄
+Load Session…	세션 불러오기…
+Locale Order Ascending	로캘 순서 오름차순
+Locale Order Descending	로캘 순서 내림차순
+Lock (no drag and drop)	잠금 (드래그 앤 드롭 안 함)
+Look & feel	모양 및 느낌
+Lower Case a–f	소문자 a–f
+Lowercase	소문자로
+Macro	매크로
+Macros	매크로
+Main Menu	메인 메뉴
+Main menu	메인 메뉴
+Manage Finder Extensions…	Finder 확장 프로그램 관리…
+Manage file associations…	파일 연결 관리…
+Margins/Border/Edge	여백/테두리/안내선
+Mark	표시
+Mark All	모두 표시
+Mark…	표시…
+Match Case	대소문자 구분
+Match Case and Whole Word	대소문자 구분, 단어 단위
+Match Whole Word	단어 단위로 일치
+Match case	대소문자 구분
+Match whole word only	단어 단위로 일치
+Matching Braces	짝 괄호
+Max. number of entries	최대 항목 수
+Maximum Find All results	모두 찾기 최대 결과 수
+Minimize	최소화
+Modified Time Ascending	수정 시간 오름차순
+Modified Time Descending	수정 시간 내림차순
+Monitoring (tail -f)	모니터링 (tail -f)
+Monitoring (tail -f)  ⇧⌘Y	모니터링 (tail -f)  ⇧⌘Y
+More Sort Options	추가 정렬 옵션
+Move Lines Down	줄을 아래로 이동
+Move Lines Up	줄을 위로 이동
+Move Tab Backward	탭을 뒤로 이동
+Move Tab Forward	탭을 앞으로 이동
+Move Tab to New Window	탭을 새 윈도우로 이동
+Move Tab to Other Window…	탭을 다른 윈도우로 이동…
+Move to Trash…	휴지통으로 이동…
+Name	이름
+Name A to Z	이름 오름차순
+Name Z to A	이름 내림차순
+New  ⌘N	새로 만들기  ⌘N
+New Document	새 문서
+New File	새 파일
+New Tab	새 탭
+New Window	새 윈도우
+Next	다음
+Next Bookmark	다음 책갈피
+Next Page	다음 페이지
+Next Saved Change	다음 저장된 변경
+Next Search Result	다음 검색 결과
+Next Tab	다음 탭
+Next Unsaved Change	다음 저장 안 된 변경
+No Color	색상 없음
+Non-ASCII (128 and higher)	비ASCII (128 이상)
+Non-Printing Characters	출력 불가능 문자
+None	없음
+Number to Insert	삽입할 숫자
+OK	확인
+Occurrences	일치 항목
+Offset	오프셋
+On losing focus	초점을 잃을 때
+Only File Name	파일 이름만
+Only when the editor has focus	편집기에 초점이 있을 때만
+Open  ⌘O	열기  ⌘O
+Open File…	파일 열기…
+Open Folder as Workspace…	폴더를 작업 영역으로 열기…
+Open Folder…	폴더 열기…
+Open Log…	로그 열기…
+Open a document to choose its language.	언어를 선택하려면 문서를 여십시오.
+Open as Windows-1252…	Windows-1252로 열기…
+Open as Windows-1254…	Windows-1254로 열기…
+Open with Encoding	인코딩 지정하여 열기
+Open…	열기…
+Orange	주황색
+Page	페이지
+Paged files are read-only.	페이지로 나눈 파일은 읽기 전용입니다.
+Paste	붙여넣기
+Paste  ⌘V	붙여넣기  ⌘V
+Path A to Z	경로 오름차순
+Path Z to A	경로 내림차순
+Pin Tab	탭 고정
+Play Last Macro	마지막 매크로 실행
+Play macro  ⌥⌘P	매크로 실행  ⌥⌘P
+Preferences	환경설정
+Preferences…	환경설정…
+Preview	미리보기
+Previous	이전
+Previous Bookmark	이전 책갈피
+Previous Page	이전 페이지
+Previous Saved Change	이전 저장된 변경
+Previous Search Result	이전 검색 결과
+Previous Tab	이전 탭
+Previous Unsaved Change	이전 저장 안 된 변경
+Print  ⌘P	인쇄  ⌘P
+Print…	인쇄…
+Project	프로젝트
+Project Panel 1	프로젝트 패널 1
+Project Panel 2	프로젝트 패널 2
+Project Panel 3	프로젝트 패널 3
+Proper Case	단어 첫 글자 대문자로
+Proper Case (blend)	단어 첫 글자 대문자로 (나머지 유지)
+Purge for each search	검색할 때마다 지우기
+Purple	보라색
+Randomize Line Order	줄 순서 섞기
+Read Only	읽기 전용
+Read only	읽기 전용
+Recent Files	최근 파일
+Recent Files History	최근 파일 기록
+Recent Files…	최근 파일…
+Recent files…	최근 파일…
+Record macro  ⌥⌘R	매크로 기록  ⌥⌘R
+Recovery stores unsaved text locally. Turning it off removes the saved session.	복구 기능은 저장하지 않은 텍스트를 로컬에 보관합니다. 끄면 저장된 세션이 제거됩니다.
+Red	빨간색
+Redo	다시 실행
+Redo  ⇧⌘Z	다시 실행  ⇧⌘Z
+Reduce	작게
+Refresh	새로 고침
+Regular expression	정규 표현식
+Reload from Disk	디스크에서 다시 불러오기
+Remove Blank Lines	공백뿐인 줄 제거
+Remove Block Comment	블록 주석 제거
+Remove Bookmarked Lines	책갈피한 줄 제거
+Remove Consecutive Duplicate Lines	연속된 중복 줄 제거
+Remove Duplicate Lines	중복 줄 제거
+Remove Empty Lines	빈 줄 제거
+Remove Line Comment	줄 주석 제거
+Remove Unmarked Lines	책갈피 없는 줄 제거
+Rename…	이름 변경…
+Reopen Closed Tab	닫은 탭 다시 열기
+Reopen with Encoding	인코딩 지정하여 다시 열기
+Repeat	반복
+Replace	바꾸기
+Replace  ⌥⌘F	바꾸기  ⌥⌘F
+Replace All	모두 바꾸기
+Replace All in All Opened Documents	열린 모든 문서에서 모두 바꾸기
+Replace a selected match or find the next one.	선택한 일치 항목을 바꾸거나 다음 항목을 찾습니다.
+Replace in Files	파일에서 바꾸기
+Replace in Projects	프로젝트에서 바꾸기
+Replace with	바꿀 내용
+Replace with:	바꿀 내용:
+Reset Font Size	글꼴 크기 재설정
+Reset preferences	환경설정 재설정
+Reset size	크기 재설정
+Reverse Line Order	줄 순서 뒤집기
+Run a Macro Multiple Times…	매크로 여러 번 실행…
+Save	저장
+Save  ⌘S	저장  ⌘S
+Save All	모두 저장
+Save As…	다른 이름으로 저장…
+Save Session…	세션 저장…
+Save a Copy As…	다른 이름으로 사본 저장…
+Save all  ⌥⌘S	모두 저장  ⌥⌘S
+Save as  ⇧⌘S	다른 이름으로 저장  ⇧⌘S
+Save or open a file to use its directory	파일을 저장하거나 열면 해당 폴더를 사용할 수 있습니다
+Saved Macros…	저장된 매크로…
+Saved macros  ⇧⌘M	저장된 매크로  ⇧⌘M
+Saving files…	파일 저장 중…
+Search	검색
+Search Languages…	언어 검색…
+Search Mode	검색 모드
+Search Results Window	검색 결과 창
+Searching	검색
+Select All	모두 선택
+Select All Occurrences	일치 항목 모두 선택
+Select Inside Matching Braces	짝 괄호 안쪽 선택
+Select Next Occurrence	다음 일치 항목 선택
+Sentence case	문장 첫 글자 대문자로
+Sentence case (blend)	문장 첫 글자 대문자로 (나머지 유지)
+Separate filters with semicolons. Disk replacement skips open files.	필터는 세미콜론으로 구분하십시오. 디스크에서 바꾸기는 열린 파일을 건너뜁니다.
+Session snapshot and periodic backup	세션 스냅샷 및 주기적 백업
+Settings	설정
+Settings  ⌘,	설정  ⌘,
+Settings…	설정…
+Shortcut	단축키
+Activate Tab {}	탭 {} 활성화
+Shortcut Mapper	단축키 관리자
+Shortcut Mapper…	단축키 관리자…
+Show All  ⇧⌘O	모두 보기  ⇧⌘O
+Show Backups in Finder	Finder에서 백업 보기
+Show close button	닫기 버튼 표시
+Show extension column	확장자 열 표시
+Show indent guides	들여쓰기 안내선 표시
+Show Menus in Window	윈도우에 메뉴 표시
+Show path column	경로 열 표시
+Show spaces and tabs	공백 및 탭 표시
+Show status bar	상태 막대 표시
+Side by side	나란히
+Size	크기
+Skip to Next Occurrence	다음 일치 항목으로 건너뛰기
+Small icons	작은 아이콘
+Smart	스마트
+Sort A to Z	오름차순 정렬
+Sort By	정렬 기준
+Sort Numbers Ascending	숫자 오름차순 정렬
+Sort Numbers Descending	숫자 내림차순 정렬
+Sort Z to A	내림차순 정렬
+Spaces	공백
+Split Lines	줄 나누기
+Split editor  ⌥⌘2	편집기 분할  ⌥⌘2
+Split or Join Editors	편집기 분할 또는 합치기
+Start or Stop Recording	기록 시작 또는 중지
+Status Bar	상태 막대
+Stop	중지
+Stop recording  ⌥⌘R	기록 중지  ⌥⌘R
+Style	스타일
+Style All Occurrences of Token	같은 단어 모두에 스타일 적용
+Style Configurator	스타일 설정
+Style Configurator…	스타일 설정…
+Style One Token	한 단어에 스타일 적용
+Synchronize Views	보기 동기화
+System	시스템
+Tab Bar	탭 막대
+Tab Color	탭 색상
+Tab size	탭 크기
+Tabs	탭
+Tabs and Spaces	탭 및 공백
+Text to Insert	삽입할 텍스트
+To switch back, use Finder → Get Info → Open with → Change All.	되돌리려면 Finder → 정보 가져오기 → 다음으로 열기 → 모두 변경을 사용하십시오.
+Toggle Block Comment	블록 주석 전환
+Toggle Bookmark	책갈피 설정/해제
+Toggle Line Comment	줄 주석 전환
+Toggle Line Numbers	줄 번호 표시/가리기
+Toggle Local Recovery…	로컬 복구 켜기/끄기…
+Toggle Toolbar	도구 막대 표시/가리기
+Toggle Whitespace	공백 표시/가리기
+Toggle Word Wrap	자동 줄바꿈 켜기/끄기
+Toggle bookmark  ⌘F2	책갈피 설정/해제  ⌘F2
+Toggle local recovery…	로컬 복구 켜기/끄기…
+Toolbar	도구 막대
+Transparency	투명도
+Trim Leading Space	줄 시작 공백 제거
+Trim Leading and Trailing Space	줄 시작 및 끝 공백 제거
+Trim Trailing Space	줄 끝 공백 제거
+Type A to Z	유형 오름차순
+Type Z to A	유형 내림차순
+Undo	실행 취소
+Undo  ⌘Z	실행 취소  ⌘Z
+Undo Last Occurrence Selection	마지막 일치 항목 선택 취소
+Unfold All	모두 펼치기
+Unfold Level	단계별 펼치기
+Unfold all  ⌥⌘]	모두 펼치기  ⌥⌘]
+Unicode code point	유니코드 코드 포인트
+Unified	통합
+Unpin Tab	탭 고정 해제
+Up	위로
+Upper Case A–F	대문자 A–F
+Uppercase	대문자로
+Use current document directory	현재 문서 폴더 사용
+Use monospaced font in Find dialog	찾기 대화상자에서 고정폭 글꼴 사용
+Use word under caret when nothing is selected	선택 영역이 없으면 커서 위치의 단어 사용
+User Defined	사용자 정의
+Using 1st Style	스타일 1 적용
+Using 2nd Style	스타일 2 적용
+Using 3rd Style	스타일 3 적용
+Using 4th Style	스타일 4 적용
+Using 5th Style	스타일 5 적용
+Vertical Scrolling	세로 스크롤
+View	보기
+When Find Dialog is Invoked	찾기 대화상자를 열 때
+Whitespace	공백
+Window	윈도우
+Windows…	윈도우…
+Word completion	단어 완성
+Word wrap	자동 줄바꿈
+Word wrap  ⌥⌘W	자동 줄바꿈  ⌥⌘W
+Wrap around	순환 검색
+Wrap new documents	새 문서에 줄바꿈 적용
+Zeros	0
+Zoom	확대/축소
+Zoom in  ⌘+	확대  ⌘+
+Zoom out  ⌘−	축소  ⌘−
+Tools	도구
+Generate…	생성…
+Generate from files…	파일에서 생성…
+Generate from selection into clipboard	선택 영역에서 생성하여 클립보드에 복사
+Run	실행
+Run…	실행…
+Select some text first.	먼저 텍스트를 선택하십시오.
+Copied to clipboard	클립보드에 복사됨
+Choose at most 512 files.	파일은 최대 512개까지 선택하십시오.
+Reading files…	파일 읽는 중…
+Select at most 10,000 lines.	최대 10,000줄까지 선택하십시오.
+Paste up to 4 MiB or use a file.	최대 4 MiB까지 붙여넣거나 파일을 사용하십시오.
+Error	오류
+Remove	제거
+The program to run	실행할 프로그램
+Browse…	찾아보기…
+Use an absolute program path. Quote paths with spaces.	프로그램의 절대 경로를 사용하십시오. 공백이 있는 경로는 따옴표로 묶으십시오.
+Text (UTF-8)	텍스트 (UTF-8)
+Each line separately	각 줄을 따로 처리
+Result	결과
+Copy to clipboard	클립보드에 복사
+Choose a unique name of 1–60 characters.	1–60자의 고유한 이름을 선택하십시오.
+Save up to 32 commands.	명령은 최대 32개까지 저장할 수 있습니다.
+Settings unavailable.	설정을 사용할 수 없습니다.
+Could not save commands. Check your settings file.	명령을 저장할 수 없습니다. 설정 파일을 확인하십시오.
+Could not start the program.	프로그램을 시작할 수 없습니다.
+Running command…	명령 실행 중…
+Command completed.	명령이 완료되었습니다.
+Command failed.	명령이 실패했습니다.
+Use a single command of at most 4,096 bytes.	최대 4,096바이트의 단일 명령을 사용하십시오.
+Check the quotation marks.	따옴표를 확인하십시오.
+Enter the full path of a program.	프로그램의 전체 경로를 입력하십시오.
+Unknown command variable.	알 수 없는 명령 변수입니다.
+Save the document first.	먼저 문서를 저장하십시오.
+Invalid file path.	파일 경로가 유효하지 않습니다.
+Command changed in another window. Reopen it.	다른 윈도우에서 명령이 변경되었습니다. 다시 여십시오.
+Releases	릴리스
+View Release	릴리스 보기
+No compatible release was found for this version.	이 버전과 호환되는 릴리스를 찾을 수 없습니다.
+A newer release is missing its Mac installer or checksum. Try again later.	새 릴리스에 Mac 설치 프로그램 또는 체크섬이 없습니다. 나중에 다시 시도하십시오.
+Retry	다시 시도
+Dismiss	닫기
+Couldn’t check for updates. Try again later.	업데이트를 확인할 수 없습니다. 나중에 다시 시도하십시오.
+Checking for updates…	업데이트 확인 중…
+Copy to Clipboard	클립보드에 복사
+Paste Special	특수 붙여넣기
+Read-Only in NotepadRR	NotepadRR 읽기 전용
+Date Time (short)	날짜 및 시간 (짧게)
+Date Time (long)	날짜 및 시간 (길게)
+Date Time (customized)	날짜 및 시간 (사용자 지정)
+Copy Current Full File Path	현재 파일 전체 경로 복사
+Copy Current Filename	현재 파일 이름 복사
+Copy Current Dir. Path	현재 폴더 경로 복사
+Copy All Filenames	모든 파일 이름 복사
+Copy All File Paths	모든 파일 경로 복사
+Paste HTML Content	HTML 내용 붙여넣기
+Paste RTF Content	RTF 내용 붙여넣기
+Copy Binary Content	바이너리 내용 복사
+Cut Binary Content	바이너리 내용 잘라내기
+Paste Binary Content	바이너리 내용 붙여넣기
+Copy Hex as Binary	16진수를 바이너리로 복사
+Read-Only on Current Document	현재 문서 읽기 전용
+Read-Only for All Documents	모든 문서 읽기 전용
+Clear Read-Only for All Documents	모든 문서 읽기 전용 해제
+Find (Volatile) Next	다음 찾기 (일시적)
+Find (Volatile) Previous	이전 찾기 (일시적)
+Begin/End Select	선택 시작/끝
+Begin/End Select in Column Mode	열 모드에서 선택 시작/끝
+Redact Selection █ (Shift: ●)	선택 영역 가리기 █ (Shift: ●)
+Summary…	요약…
+Hide Lines	줄 가리기
+Show All Lines	모든 줄 표시
+Always on Top	항상 위에
+Post-It Mode	포스트잇 모드
+Exit Post-It Mode  ·  Esc	포스트잇 모드 끝내기  ·  Esc
+Automatic Text Direction	텍스트 방향 자동
+Text Direction LTR	텍스트 방향 왼쪽→오른쪽
+Text Direction RTL	텍스트 방향 오른쪽→왼쪽
+Print Now	바로 인쇄
+Convert to CR (Classic Mac)	CR로 변환 (클래식 Mac)
+Help	도움말
+About NotepadRR	NotepadRR에 관하여
+Debug Info…	디버그 정보…
+Highlighting	강조
+Highlight Matching Tags	짝 태그 강조
+Smart Highlighting	스마트 강조
+Use Find dialog settings	찾기 대화상자 설정 사용
+Find in Search Results…	검색 결과에서 찾기…
+Find in Search Results	검색 결과에서 찾기
+Search results	검색 결과
+Find in these search results…	이 검색 결과에서 찾기…
+Find in results…	결과에서 찾기…
+Search only in found lines	찾은 줄에서만 검색
+Search the full lines in these results.	이 결과의 줄 전체를 검색합니다.
+Search all text in the listed documents.	목록에 있는 문서의 모든 텍스트를 검색합니다.
+No search results	검색 결과 없음
+Close results	결과 닫기
+Previous results	이전 결과
+Edit search	검색 편집
+Enter a search term	검색어를 입력하십시오
+No match found	일치 항목 없음
+Searching…	검색 중…
+ · previous results limited	 · 이전 결과 제한됨
+Results changed. Run the original search again.	결과가 변경되었습니다. 원래 검색을 다시 실행하십시오.
+File changed. Run the original search again.	파일이 변경되었습니다. 원래 검색을 다시 실행하십시오.
+Quit NotepadRR	NotepadRR 종료
+Settings store unavailable	설정 저장소를 사용할 수 없음
+Shortcut conflict. Clear the other assignment first.	단축키가 충돌합니다. 먼저 다른 할당을 지우십시오.
+Shortcut already used by a macro	매크로에서 이미 사용 중인 단축키
+Could not save shortcut	단축키를 저장할 수 없음
+Press a shortcut or Escape to cancel	단축키를 누르거나 Esc를 눌러 취소하십시오
+Use Command, Control or F1–F24. Escape cancels.	Command, Control 또는 F1–F24를 사용하십시오. Esc를 누르면 취소됩니다.
+Click a name to set or replace its shortcuts. Add keeps the defaults.	이름을 클릭하면 단축키를 설정하거나 바꿉니다. 추가를 누르면 기본 단축키가 유지됩니다.
+Add	추가
+Reset	재설정
+Filter commands or shortcuts	명령 또는 단축키 필터링
+Enable smart highlighting	스마트 강조 사용
+Highlight another view	다른 보기에서도 강조
+Highlight matching tags	짝 태그 강조
+Highlight tag attributes	태그 속성 강조
+Keyword	키워드
+Comment	주석
+String	문자열
+Number	숫자
+Constant	상수
+Function	함수
+Type	유형
+Variable	변수
+Operator	연산자
+Property	프로퍼티
+Attribute	속성
+Tag	태그
+Punctuation	구두점
+Label	레이블
+Preprocessor	전처리기
+Heading	제목
+Foreground	전경색
+Background	배경색
+Bold	굵게
+Italic	기울임꼴
+Underline	밑줄
+Reset style	스타일 재설정
+Reset all styles	모든 스타일 재설정
+Import theme XML…	테마 XML 가져오기…
+Apply styles	스타일 적용
+Styles changed in another window. Reopen this dialog.	다른 윈도우에서 스타일이 변경되었습니다. 이 대화상자를 다시 여십시오.
+Could not save styles.	스타일을 저장할 수 없습니다.
+Styles saved.	스타일이 저장되었습니다.
+Theme imported. Apply to replace saved styles.	테마를 가져왔습니다. 적용하면 저장된 스타일을 바꿉니다.
+Apply to restore built-in colors.	적용하면 내장 색상으로 복원됩니다.
+Enter six hex digits or leave blank.	16진수 여섯 자리를 입력하거나 비워 두십시오.
+Blank colors inherit the theme.	비워 둔 색상은 테마를 따릅니다.
+Invalid or unsupported style theme.	스타일 테마가 유효하지 않거나 지원되지 않습니다.
+Choose a theme XML file up to 2 MiB.	최대 2 MiB의 테마 XML 파일을 선택하십시오.
+Show Symbol	기호 표시
+Show Space and Tab	공백 및 탭 표시
+Show End of Line	줄 끝 표시
+Show Non-Printing Characters	출력 불가능 문자 표시
+Show Control Characters & Unicode EOL	제어 문자 및 유니코드 줄 끝 표시
+Show All Characters	모든 문자 표시
+Show Indent Guide	들여쓰기 안내선 표시
+Show Wrap Symbol	줄바꿈 기호 표시
+Function Parameters Previous Hint	이전 함수 매개변수 힌트
+Function Parameters Next Hint	다음 함수 매개변수 힌트
+Auto-Insert	자동 삽입
+HTML/XML close tag	HTML/XML 닫는 태그
+Built-in pairs follow the document language.	내장 쌍은 문서 언어를 따릅니다.
+Matched pair	짝 문자
+Apply pairs	쌍 적용
+Pairs applied.	쌍이 적용되었습니다.
+Pairs changed in another window. Reopen this page.	다른 윈도우에서 쌍이 변경되었습니다. 이 페이지를 다시 여십시오.
+Enter two visible characters per pair. Use a unique opener.	쌍마다 보이는 문자 두 개를 입력하십시오. 여는 문자는 서로 달라야 합니다.
+Opener	여는 문자
+Closer	닫는 문자
+File changed on disk	디스크의 파일이 변경됨
+File missing or inaccessible	파일이 없거나 접근할 수 없음
+Your edits are still here	편집한 내용은 그대로 남아 있습니다
+Reload	다시 불러오기
+Move to Other View	다른 보기로 이동
+Rotate Views	분할 방향 회전
+File Status	파일 상태
+File Status Auto-Detection	파일 상태 자동 감지
+Update unmodified files silently	수정하지 않은 파일은 알림 없이 업데이트
+Scroll to the last line after update	업데이트 후 마지막 줄로 스크롤
+Modified tabs keep your edits and show a warning.	수정된 탭은 편집 내용을 유지하고 경고를 표시합니다.
+Open two tabs to move a document	문서를 이동하려면 탭 두 개를 여십시오
+Clone View requires an editable document	보기를 복제하려면 편집 가능한 문서가 필요합니다
+Find history	찾기 기록
+Replace history	바꾸기 기록
+Filter history	필터 기록
+Directory history	폴더 기록
+No history	기록 없음
+Swap Find with Replace	찾을 내용과 바꿀 내용 맞바꾸기
+Copy Find to Replace	찾을 내용을 바꿀 내용에 복사
+Copy Replace to Find	바꿀 내용을 찾을 내용에 복사
+Transfer search text	검색 텍스트 옮기기
+Two find buttons	찾기 버튼 두 개
+Replace and stop	바꾸고 멈추기
+Opacity	불투명도
+Document Switcher	문서 전환기
+Release Control to switch · Esc to cancel	Control을 놓으면 전환 · Esc를 누르면 취소
+Align wrapped lines with indentation	줄바꿈된 줄을 들여쓰기에 맞춤
+Automatic	자동
+Blink interval	깜박임 간격
+Caret Settings	커서 설정
+Column	열
+Default language	기본 언어
+Default settings	기본 설정
+Enable scrolling beyond last line	마지막 줄 이후로 스크롤 허용
+Format (Line ending)	형식 (줄 끝)
+Macintosh (CR)	Macintosh (CR)
+Most recently used first	최근 사용한 항목 먼저
+Multi-line	여러 줄
+No edge	안내선 없음
+Plain Text	일반 텍스트
+Preview documents on hover	마우스를 올리면 문서 미리보기
+Show switcher on Control-Tab	Control-Tab으로 전환기 표시
+Single line	한 줄
+Steady	깜박이지 않음
+Tab layout	탭 레이아웃
+Unix (LF)	Unix (LF)
+Use default value	기본값 사용
+Vertical	세로
+Vertical Edge Settings	세로 안내선 설정
+Width	너비
+Windows (CR LF)	Windows (CR LF)
+Relink Session…	세션 다시 연결…
+Relink Session	세션 다시 연결
+Load Session	세션 불러오기
+Choose a new location for this folder	이 폴더의 새 위치를 선택하십시오
+Choose Folder…	폴더 선택…
+Rename	이름 변경
+Duplicate	복제
+Set shortcut	단축키 설정
+Change shortcut	단축키 변경
+Clear shortcut	단축키 지우기
+Confirm delete	삭제 확인
+Delete	삭제
+Save recording	기록 저장
+Run last recording	마지막 기록 실행
+Until end of file	파일 끝까지
+Prefix 1	접두사 1
+Prefix 2	접두사 2
+Extras 1	추가 문자 1
+Extras 2	추가 문자 2
+Suffix 1	접미사 1
+Suffix 2	접미사 2
+Range	범위
+Decimal separator	소수 구분 기호
+Dot	점
+Comma	쉼표
+Both	둘 다
+Numbers	숫자
+Separate number tokens with spaces.	숫자 토큰은 공백으로 구분하십시오.
+Print	인쇄
+Print Settings…	인쇄 설정…
+Export Selection as PDF…	선택 영역을 PDF로 내보내기…
+Print Selection…	선택 영역 인쇄…
+Page layout	페이지 레이아웃
+Letter	레터
+Portrait	세로 방향
+Landscape	가로 방향
+Print line numbers	줄 번호 인쇄
+Margins (mm)	여백 (mm)
+Top	위
+Bottom	아래
+Left	왼쪽
+Right	오른쪽
+Center	가운데
+Header	머리말
+Footer	꼬리말
+File name	파일 이름
+Full path	전체 경로
+Date	날짜
+Time	시간
+Page number	페이지 번호
+Page / total	페이지 / 전체
+Total pages	전체 페이지 수
+Reset print settings	인쇄 설정 재설정
+These settings also apply to PDF export.	이 설정은 PDF 내보내기에도 적용됩니다.
+Simple backup	단순 백업
+Verbose backup	상세 백업
+Simple keeps the previous version. Verbose keeps a dated copy on every save.	단순 백업은 이전 버전을 보관합니다. 상세 백업은 저장할 때마다 날짜가 붙은 사본을 보관합니다.
+Save and Save All use a private folder on this Mac.	저장 및 모두 저장은 이 Mac의 비공개 폴더를 사용합니다.
+Open Containing Folder	상위 폴더 열기
+Reveal in Finder	Finder에서 보기
+Open Folder in Finder	Finder에서 폴더 열기
+Show Backups for This File	이 파일의 백업 보기
+Open as Workspace	작업 영역으로 열기
+Reading file…	파일 읽는 중…
+Saving…	저장 중…
+Byte	바이트
+Length	길이
+Ln	줄
+Col	열
+Page Ln	페이지 줄
+Page Col	페이지 열
+Sel	선택
+Summary	요약
+Go to line  ⌘G	줄로 이동  ⌘G
+Allow editing this document	이 문서 편집 허용
+Wrap on	줄바꿈 켬
+Wrap off	줄바꿈 끔
+Classic Mac output or first line ending in the loaded text	클래식 Mac 출력 또는 불러온 텍스트의 첫 줄 끝
+Select and Find Next	선택하고 다음 찾기
+Select and Find Previous	선택하고 이전 찾기
+Show one entry per matching line	일치하는 줄마다 항목 하나만 표시
+Fallback encoding	대체 인코딩
+Select text or place the caret on a word	텍스트를 선택하거나 단어에 커서를 놓으십시오
+Select one text range of 1–8192 bytes to find	찾으려면 1–8192바이트의 텍스트 범위 하나를 선택하십시오
+Next Change	다음 변경
+Previous Change	이전 변경
+Clear Change History	변경 이력 지우기
+Import shortcuts.xml…	shortcuts.xml 가져오기…
+Export shortcuts.xml…	shortcuts.xml 내보내기…
+Validate shortcuts.xml…	shortcuts.xml 검증…
+Default Directory	기본 폴더
+Multi-Instance & Date	다중 인스턴스 및 날짜
+Delimiter	구분 기호
+Performance	성능
+Cloud & Link	클라우드 및 링크
+Search Engine	검색 엔진
+MISC.	기타
+Context Menus	컨텍스트 메뉴
+Edit Context Menus…	컨텍스트 메뉴 편집…
+Search on Internet	인터넷에서 검색
+Change Search Engine…	검색 엔진 변경…
+Open in Default Viewer	기본 뷰어로 열기
+Launch in Browser	브라우저에서 열기
+Random Case	대소문자 무작위
+Default Open/Save file Directory	파일 열기/저장 기본 폴더
+Follow current document	현재 문서를 따름
+Remember last used directory	마지막으로 사용한 폴더 기억
+Always use this folder	항상 이 폴더 사용
+Multi-instance settings	다중 인스턴스 설정
+Use the active window	활성 윈도우 사용
+Open external files in a new window	외부 파일을 새 윈도우에서 열기
+Customize insert Date Time	날짜 및 시간 삽입 사용자 지정
+Time before date (short and long)	날짜 앞에 시간 표시 (짧게 및 길게)
+Set the custom format in Edit → Insert → Date Time (customized).	편집 → 삽입 → 날짜 및 시간 (사용자 지정)에 사용할 형식을 설정하십시오.
+Word character list	단어 문자 목록
+Additional word characters	추가 단어 문자
+Delimiter selection (⌥ double-click)	구분 기호로 선택 (⌥ 두 번 클릭)
+Allow on several lines	여러 줄에 걸쳐 허용
+Large File Restriction	대용량 파일 제한
+Disable syntax, completion and smart highlighting	구문 강조, 자동 완성 및 스마트 강조 끄기
+Large file size (1–2046 MiB)	대용량 파일 크기 (1–2046 MiB)
+Paged files always use plain text.	페이지로 나눈 파일은 항상 일반 텍스트로 표시됩니다.
+Settings on cloud	클라우드 설정
+No Cloud	클라우드 사용 안 함
+Choose a synced folder	동기화된 폴더 선택
+An existing settings file will be loaded. Documents and local paths stay on this Mac.	기존 설정 파일이 있으면 불러옵니다. 문서와 로컬 경로는 이 Mac에 남습니다.
+Clickable Link Settings	클릭 가능한 링크 설정
+⌘ click to open HTTP and HTTPS links	⌘ 클릭으로 HTTP 및 HTTPS 링크 열기
+Custom HTTPS search URL	사용자 지정 HTTPS 검색 URL
+Custom engine active	사용자 지정 엔진 사용 중
+Private local backup folder	비공개 로컬 백업 폴더
+Use default folder	기본 폴더 사용
+Enable Save All confirmation	모두 저장 전에 확인
+Updater proxy	업데이트 프록시
+HTTP proxy (host:port)	HTTP 프록시 (호스트:포트)
+Use system settings	시스템 설정 사용
+Using system settings	시스템 설정 사용 중
+Custom proxy active	사용자 지정 프록시 사용 중
+Tab menu	탭 메뉴
+Editor menu	편집기 메뉴
+Reset tab menu	탭 메뉴 재설정
+Reset editor menu	편집기 메뉴 재설정
+Save all modified documents?	수정된 문서를 모두 저장하시겠습니까?
+documents	개 문서
+Applied	적용됨
+Enter one character on each side.	양쪽에 문자를 하나씩 입력하십시오.
+Enter 1 to 2046 MiB.	1–2046 MiB 범위로 입력하십시오.
+Use an HTTPS search URL with one $(CURRENT_WORD) in the query	쿼리에 $(CURRENT_WORD)가 하나 포함된 HTTPS 검색 URL을 사용하십시오
+Update failed. Check Preferences → MISC. → Updater proxy.	업데이트에 실패했습니다. 환경설정 → 기타 → 업데이트 프록시를 확인하십시오.
+Skip this folder	이 폴더 건너뛰기
+Next results	다음 결과
+Copy all results	모든 결과 복사
+Delete from results	결과에서 삭제
+Collapse all	모두 접기
+Expand all	모두 펼치기
+Paste Binary as Hex	바이너리를 16진수로 붙여넣기
+Color Options	색상 옵션
+WYSIWYG	WYSIWYG
+Invert	반전
+Black on white	흰색 바탕에 검은색
+No background color	배경색 없음
+Print formfeed as page break	폼 피드를 페이지 나누기로 인쇄
+Enable virtual space	가상 공간 사용
+Apply custom text	사용자 지정 텍스트 적용
+Custom text	사용자 지정 텍스트
+Custom	사용자 지정
+Import language TSV…	언어 TSV 가져오기…
+Language file imported	언어 파일을 가져옴
+Invalid language row	유효하지 않은 언어 행
+Language file exceeds 256 KiB	언어 파일이 256 KiB를 초과함
+No translations found	번역을 찾을 수 없음
+Choose a regular file	일반 파일을 선택하십시오
+Restart before importing more languages	언어를 더 가져오려면 먼저 다시 시작하십시오
+Select the entire data URL to copy or cut the original bytes	원본 바이트를 복사하거나 잘라내려면 데이터 URL 전체를 선택하십시오
+Select a complete binary data URL	완전한 바이너리 데이터 URL을 선택하십시오
+Pasted binary as hex · select it and use Copy Hex as Binary to restore bytes	바이너리를 16진수로 붙여넣음 · 바이트를 복원하려면 선택한 후 16진수를 바이너리로 복사를 사용하십시오
+Clipboard write failed. Text left unchanged.	클립보드에 쓰지 못했습니다. 텍스트는 변경되지 않았습니다.
+Select up to 16 MiB	최대 16 MiB까지 선택하십시오
+Select one range up to 16 MiB. Cutting requires an editable document.	최대 16 MiB의 범위 하나를 선택하십시오. 잘라내려면 편집 가능한 문서가 필요합니다.
+Clipboard format unavailable or larger than 16 MiB	클립보드 형식을 사용할 수 없거나 16 MiB를 초과함
+Pasted clipboard source	클립보드 소스를 붙여넣음
+Select only hexadecimal pairs and whitespace	16진수 쌍과 공백만 선택하십시오
+Select complete hexadecimal byte pairs	완전한 16진수 바이트 쌍을 선택하십시오
+Import completion API XML…	자동 완성 API XML 가져오기…
+Import Function List XML…	함수 목록 XML 가져오기…
+Reset language imports…	언어 가져오기 재설정…
+Language definitions updated	언어 정의가 업데이트됨
+Language definitions unchanged	언어 정의가 변경되지 않음
+Language definitions unavailable	언어 정의를 사용할 수 없음
+User Defined Language	사용자 정의 언어
+Language name	언어 이름
+Extensions	확장자
+Keywords	키워드
+Line comment	줄 주석
+Block start	블록 시작
+Block end	블록 끝
+Function keyword	함수 키워드
+Create new…	새로 만들기…
+Save language	언어 저장
+Import XML…	XML 가져오기…
+Export XML…	XML 내보내기…
+Enable advanced rules	고급 규칙 사용
+Keywords Lists	키워드 목록
+Comment & Number	주석 및 숫자
+Folding	접기
+Delimiters	구분 기호
+Styles & Nesting	스타일 및 중첩
+Separate words with spaces. Custom extensions override built-in detection.	단어는 공백으로 구분하십시오. 사용자 지정 확장자는 내장 감지보다 우선합니다.
+Use double quotes for multiline phrases and single quotes for one line.	여러 줄 구문에는 큰따옴표를, 한 줄에는 작은따옴표를 사용하십시오.
+Separate alternatives with spaces. Pair matches open and close lists by position. Use EOL for end of line.	대안은 공백으로 구분하십시오. 쌍은 여는 목록과 닫는 목록을 위치별로 짝짓습니다. 줄 끝에는 EOL을 사용하십시오.
+Allow inside this region	이 영역 안에서 허용
+Prefix	접두사
+Operators 1	연산자 1
+Operators 2	연산자 2
+Line start	줄 시작
+Continuation	줄 이어짐
+Line end	줄 끝
+Fold comments	주석 접기
+Compact folds	빈 줄까지 접기
+Middle	중간
+Pair	쌍
+Escape	이스케이프
+Inherit font	글꼴 상속
+DEFAULT	기본값
+COMMENTS	주석
+LINE COMMENTS	줄 주석
+NUMBERS	숫자
+OPERATORS	연산자
+FOLDER IN CODE1	코드 접기 1
+FOLDER IN CODE2	코드 접기 2
+FOLDER IN COMMENT	주석 접기
+KEYWORDS1	키워드 1
+DELIMITERS1	구분 기호 1
+KEYWORDS2	키워드 2
+DELIMITERS2	구분 기호 2
+KEYWORDS3	키워드 3
+DELIMITERS3	구분 기호 3
+KEYWORDS4	키워드 4
+DELIMITERS4	구분 기호 4
+KEYWORDS5	키워드 5
+DELIMITERS5	구분 기호 5
+KEYWORDS6	키워드 6
+DELIMITERS6	구분 기호 6
+KEYWORDS7	키워드 7
+DELIMITERS7	구분 기호 7
+KEYWORDS8	키워드 8
+DELIMITERS8	구분 기호 8
+Choose a folder	폴더 선택
+Copy Selected Line(s)	선택한 줄 복사
+Copy Selected Pathname(s)	선택한 경로 복사
+Open Selected Pathname(s)	선택한 경로 열기
+Clear all results	모든 결과 지우기
+Purge for every search	검색할 때마다 지우기
+Word wrap long lines in results	결과의 긴 줄 자동 줄바꿈
+Prefer disk over open documents in this window	이 윈도우에서 열린 문서보다 디스크 내용 우선
+Results exceed 16 MiB. Select fewer lines.	결과가 16 MiB를 초과합니다. 줄을 더 적게 선택하십시오.
+Copying results…	결과 복사 중…
+Results copied	결과가 복사됨
+No file paths in this selection	선택 영역에 파일 경로 없음
+Cannot represent this path as text	이 경로를 텍스트로 나타낼 수 없음
+File paths copied	파일 경로가 복사됨
+Open selected files?	선택한 파일을 여시겠습니까?
+Macros require an editable tab and one cursor	매크로에는 편집 가능한 탭과 커서 하나가 필요합니다
+Macro clipboard limit is 1 MiB	매크로 클립보드 한도는 1 MiB입니다
+Select clipboard text up to 1 MiB	클립보드 텍스트는 최대 1 MiB까지 선택하십시오
+Macro cancelled. No changes made.	매크로가 취소되었습니다. 변경된 내용이 없습니다.
+Check the tab or view. Switching requires a fixed repeat count and separate documents.	탭 또는 보기를 확인하십시오. 전환하려면 고정된 반복 횟수와 서로 다른 문서가 필요합니다.
+No match, missing bookmark, incompatible selection or playback limit reached. No changes made.	일치 항목이나 책갈피가 없거나, 선택 영역이 호환되지 않거나, 실행 한도에 도달했습니다. 변경된 내용이 없습니다.
+Running macro…	매크로 실행 중…
+Macro cancelled because the document or selection changed	문서 또는 선택 영역이 변경되어 매크로가 취소됨
+Macro must consume text and fit to the end within limits. No changes made.	매크로는 반복할 때마다 텍스트를 처리해 나가며 한도 내에서 파일 끝에 도달해야 합니다. 변경된 내용이 없습니다.
+No bookmarks in this tab	이 탭에 책갈피 없음
+Recording editor actions	편집기 동작 기록 중
+Change pages to edit other ranges. Save writes them together.	다른 범위를 편집하려면 페이지를 바꾸십시오. 저장하면 모두 함께 기록됩니다.
+Save pending edits before copying a line across ranges	여러 범위에 걸친 줄을 복사하기 전에 대기 중인 편집 내용을 저장하십시오
+Save before jumping to a disk position	디스크 위치로 이동하기 전에 저장하십시오
+Save edited ranges before searching all pages	모든 페이지를 검색하기 전에 편집한 범위를 저장하십시오
+The edited window exceeds 4 MiB	편집한 구간이 4 MiB를 초과함
+Pending edit limit reached. Save before changing ranges.	대기 중인 편집 한도에 도달했습니다. 범위를 바꾸기 전에 저장하십시오.
+File changed on disk. Your edits have been kept.	디스크의 파일이 변경되었습니다. 편집한 내용은 유지되었습니다.
+Maximum interval during continuous editing	연속 편집 중 최대 간격
+Use the first line as the tab title for untitled documents	제목 없는 문서의 첫 줄을 탭 제목으로 사용
+Apply restrictions at this size	이 크기부터 제한 적용
+Disable syntax highlighting	구문 강조 끄기
+Disable completion and automatic pairs	자동 완성 및 자동 쌍 끄기
+Disable smart highlighting and tag matching	스마트 강조 및 짝 태그 강조 끄기
+Activate	활성화
+Add a folder…	폴더 추가…
+Backup folder unavailable	백업 폴더를 사용할 수 없음
+Bookmarks cleared	책갈피를 지움
+Bookmarks require an editable document	책갈피를 사용하려면 편집 가능한 문서가 필요합니다
+Change history cleared	변경 이력을 지움
+Choose Edit → Modify File Path to link this file on Mac	이 파일을 Mac에서 연결하려면 편집 → 파일 경로 변경을 선택하십시오
+Choose a name of 1–512 bytes	1–512바이트의 이름을 선택하십시오
+Choose an editable document	편집 가능한 문서를 선택하십시오
+Cleared marked text	텍스트 표시를 지움
+Close Document List	문서 목록 닫기
+Close Document Map	문서 맵 닫기
+Close dialog	대화상자 닫기
+Close folder panel	폴더 패널 닫기
+Close function list	함수 목록 닫기
+Close project panel	프로젝트 패널 닫기
+Close tab	탭 닫기
+Close the workspace XML tab before saving or choose Save As	저장하기 전에 작업 영역 XML 탭을 닫거나 다른 이름으로 저장을 선택하십시오
+Column Editor requires an editable document	열 편집기를 사용하려면 편집 가능한 문서가 필요합니다
+Comparison requires two editable tabs	비교하려면 편집 가능한 탭 두 개가 필요합니다
+Confirm name	이름 확인
+Could not open another window · tabs restored here	다른 윈도우를 열 수 없음 · 탭을 여기에 복원함
+Could not read custom shortcuts	사용자 지정 단축키를 읽을 수 없음
+Could not read settings · using defaults	설정을 읽을 수 없음 · 기본값 사용 중
+Could not read syntax styles	구문 스타일을 읽을 수 없음
+Current file is outside the workspace	현재 파일이 작업 영역 밖에 있음
+Date and time inserted	날짜 및 시간이 삽입됨
+Document or bookmarks changed. Try again.	문서 또는 책갈피가 변경되었습니다. 다시 시도하십시오.
+Document or selection changed. Insert the date again.	문서 또는 선택 영역이 변경되었습니다. 날짜를 다시 삽입하십시오.
+Document or selection changed. Try again.	문서 또는 선택 영역이 변경되었습니다. 다시 시도하십시오.
+Edit large file	대용량 파일 편집
+Enter a Unicode code point, such as U+1F980 or 129408	U+1F980 또는 129408과 같은 유니코드 코드 포인트를 입력하십시오
+Enter a count from 1 to 10,000	1–10,000 범위의 횟수를 입력하십시오
+Enter a positive line number	양수로 된 줄 번호를 입력하십시오
+Enter a valid UTF-8 byte offset outside a CRLF pair	CRLF 쌍 사이가 아닌 유효한 UTF-8 바이트 오프셋을 입력하십시오
+File changed. Search the open tab again.	파일이 변경되었습니다. 열린 탭을 다시 검색하십시오.
+File is hidden or unavailable in this folder	파일이 숨겨져 있거나 이 폴더에서 사용할 수 없음
+Filter symbols	기호 필터링
+Finding occurrences…	일치 항목 찾는 중…
+Finish file operations and close Compare before moving a tab	탭을 이동하기 전에 파일 작업을 끝내고 비교를 닫으십시오
+Finish file operations and close Compare before replacing	바꾸기 전에 파일 작업을 끝내고 비교를 닫으십시오
+Finish file operations and close Compare first	먼저 파일 작업을 끝내고 비교를 닫으십시오
+Go to page	페이지로 이동
+I'm going nowhere	그냥 여기 있을래요
+Invalid date and time format	날짜 및 시간 형식이 유효하지 않음
+Language, extension or file name	언어, 확장자 또는 파일 이름
+Line outside the file	파일 범위를 벗어난 줄
+Loading session…	세션 불러오는 중…
+Local profile unavailable. Reopen this panel after startup.	로컬 프로필을 사용할 수 없습니다. 시동이 끝난 후 이 패널을 다시 여십시오.
+Macro cleared	매크로를 지움
+Macro list changed in another window	다른 윈도우에서 매크로 목록이 변경됨
+Macro name	매크로 이름
+Macro stopped. Edit or recording too large.	매크로가 중지되었습니다. 편집 또는 기록이 너무 큽니다.
+Macro stopped. Recording too large.	매크로가 중지되었습니다. 기록이 너무 큽니다.
+Macros are being updated in another window	다른 윈도우에서 매크로를 업데이트하는 중
+Move cancelled because the document changed	문서가 변경되어 이동이 취소됨
+Moved to Trash	휴지통으로 이동함
+Moved to Trash · new edits kept in this tab	휴지통으로 이동함 · 새 편집 내용은 이 탭에 유지됨
+No changes to save	저장할 변경 사항 없음
+No closed files to reopen	다시 열 닫은 파일 없음
+No matching language	일치하는 언어 없음
+No matching tabs to close	닫을 탭 없음
+No other match for this selection	이 선택 영역과 일치하는 다른 항목 없음
+No styled text to copy	복사할 스타일 적용 텍스트 없음
+No text with this style	이 스타일이 적용된 텍스트 없음
+Number of repetitions	반복 횟수
+Open	열기
+Open Folder as Workspace	폴더를 작업 영역으로 열기
+Open two tabs to compare	비교하려면 탭 두 개를 여십시오
+Opening editable buffer…	편집 가능한 버퍼 여는 중…
+PDF exported	PDF로 내보냄
+Paged files are read-only	페이지로 나눈 파일은 읽기 전용입니다
+Preparing document…	문서 준비 중…
+Press an unused Command or Control combination, or Escape	사용하지 않는 Command 또는 Control 조합을 누르거나 Esc를 누르십시오
+Printing and PDF export require an editable document	인쇄 및 PDF 내보내기에는 편집 가능한 문서가 필요합니다
+Project or folder name	프로젝트 또는 폴더 이름
+Record a macro first	먼저 매크로를 기록하십시오
+Record and stop a macro first	먼저 매크로를 기록하고 중지하십시오
+Recovered an earlier checkpoint	이전 복구 지점에서 복구함
+Reload cancelled because the tab changed	탭이 변경되어 다시 불러오기가 취소됨
+Remove this definition from every tab?	모든 탭에서 이 정의를 제거하시겠습니까?
+Result changed. Run the search again.	결과가 변경되었습니다. 검색을 다시 실행하십시오.
+Result moved or outside the current page	결과가 이동했거나 현재 페이지 밖에 있음
+Review the imported language and save it to enable its rules.	가져온 언어를 검토하고 저장하면 규칙이 적용됩니다.
+Save a copy or discard your edits before reloading	다시 불러오기 전에 사본을 저장하거나 편집 내용을 버리십시오
+Save a document before copying its path	경로를 복사하기 전에 문서를 저장하십시오
+Save cancelled	저장이 취소됨
+Save changes and finish file operations before monitoring	모니터링하기 전에 변경 사항을 저장하고 파일 작업을 끝내십시오
+Save edits, unlock the tab and finish file operations first	먼저 편집 내용을 저장하고 탭의 잠금을 해제한 다음 파일 작업을 끝내십시오
+Save this document first	먼저 이 문서를 저장하십시오
+Save this tab before monitoring	모니터링하기 전에 이 탭을 저장하십시오
+Save this tab first	먼저 이 탭을 저장하십시오
+Select an editable document to insert text	텍스트를 삽입하려면 편집 가능한 문서를 선택하십시오
+Select text first	먼저 텍스트를 선택하십시오
+Select text or place the caret in a word	텍스트를 선택하거나 단어 안에 커서를 놓으십시오
+Select text to print or export	인쇄하거나 내보낼 텍스트를 선택하십시오
+Selection changed. Try again.	선택 영역이 변경되었습니다. 다시 시도하십시오.
+Session cancelled during replacement	바꾸는 동안 세션이 취소됨
+Settings apply to this window only	설정은 이 윈도우에만 적용됩니다
+Show all recent files	모든 최근 파일 보기
+Skipped invalid or conflicting shortcuts	유효하지 않거나 충돌하는 단축키를 건너뜀
+Sort Tabs	탭 정렬
+Stop monitoring and finish file operations before changing modes	모드를 바꾸기 전에 모니터링을 중지하고 파일 작업을 끝내십시오
+Stop monitoring before renaming	이름을 변경하기 전에 모니터링을 중지하십시오
+Stopped because the document changed during save	저장하는 동안 문서가 변경되어 중지됨
+Syntax highlighting requires an editable tab and the syntax build	구문 강조에는 편집 가능한 탭과 구문 지원 빌드가 필요합니다
+Tabs changed. Compare again.	탭이 변경되었습니다. 다시 비교하십시오.
+Text styles require a fully loaded document	텍스트 스타일을 사용하려면 문서를 모두 불러와야 합니다
+The active document is read-only	활성 문서가 읽기 전용입니다
+The document changed. Reopen Column Editor to update its selection.	문서가 변경되었습니다. 선택 영역을 업데이트하려면 열 편집기를 다시 여십시오.
+The tab changed while opening the editable buffer	편집 가능한 버퍼를 여는 동안 탭이 변경됨
+This document is read-only	이 문서는 읽기 전용입니다
+This tab has no file on disk	이 탭의 파일이 디스크에 없습니다
+Tree limit reached · collapse folders	트리 한도에 도달함 · 폴더를 접으십시오
+U+1F980 or 129408	U+1F980 또는 129408
+Unlock this tab before renaming	이름을 변경하기 전에 이 탭의 잠금을 해제하십시오
+Unlock this tab before saving, or use Save a Copy As	저장하기 전에 이 탭의 잠금을 해제하거나 다른 이름으로 사본 저장을 사용하십시오
+Use Find All or Replace All in a selection	선택 영역에서는 모두 찾기 또는 모두 바꾸기를 사용하십시오
+Use Find All to search all pages	모든 페이지를 검색하려면 모두 찾기를 사용하십시오
+Use Save to write the edited range to the original file	편집한 범위를 원본 파일에 기록하려면 저장을 사용하십시오
+Use an editable document after file operations finish	파일 작업이 끝난 후 편집 가능한 문서를 사용하십시오
+Use an editable document to redact text	텍스트를 가리려면 편집 가능한 문서를 사용하십시오
+Use an editable tab after file operations finish	파일 작업이 끝난 후 편집 가능한 탭을 사용하십시오
+Use one selection in an editable document	편집 가능한 문서에서 선택 영역 하나를 사용하십시오
+Wait for file operations to finish	파일 작업이 끝날 때까지 기다리십시오
+Wait for replacement to finish	바꾸기가 끝날 때까지 기다리십시오
+Wait for saving to finish	저장이 끝날 때까지 기다리십시오
+Wait for session restore to finish	세션 복원이 끝날 때까지 기다리십시오
+Wait for settings to load	설정을 불러올 때까지 기다리십시오
+Wait for settings to load and stop macro recording first	먼저 설정을 불러올 때까지 기다리고 매크로 기록을 중지하십시오
+Wait for startup or replacement to finish	시동 또는 바꾸기가 끝날 때까지 기다리십시오
+Wait for the current page	현재 페이지를 불러올 때까지 기다리십시오
+Windows	윈도우
+Workspace limit reached	작업 영역 한도에 도달함
+Workspace ready	작업 영역 준비됨
+Name:	이름:
+times	회
+Path	경로
+Modified (UTC)	수정됨 (UTC)
+Close Tabs	탭 닫기
+Go To…	이동…
+You are here:	현재 위치:
+You want to go to:	이동할 위치:
+You can’t go further than:	최대 이동 위치:
+Line number	줄 번호
+Byte offset	바이트 오프셋
+Paged file	페이지로 나눈 파일
+Scanned on demand	필요할 때 스캔
+No recent files	최근 파일 없음
+Recent files	최근 파일
+selected	개 선택됨
+open	개 열림
+projects	개 프로젝트
+Enter a page from 1 to {}	1–{} 범위의 페이지를 입력하십시오
+Enter a byte offset from 0 to {}	0–{} 범위의 바이트 오프셋을 입력하십시오
+Enter a line from 1 to {}	1–{} 범위의 줄을 입력하십시오
+Collapse	접기
+Expand	펼치기
+First	처음
+Last	마지막
+Tail	파일 끝
+Editing range	범위 편집 중
+Edit range	범위 편집
+other unsaved ranges	개의 저장 안 된 다른 범위
+pages	페이지
+Expand all folders	모든 폴더 펼치기
+Collapse all folders	모든 폴더 접기
+Looking for line {}…	{}번째 줄 찾는 중…
+Large-file editing is enabled	대용량 파일 편집이 켜져 있음
+Save All finished. New changes remain unsaved	모두 저장이 끝났습니다. 새 변경 사항은 저장되지 않았습니다
+All changes saved	모든 변경 사항이 저장됨
+The file changed on disk. Reload before editing.	디스크의 파일이 변경되었습니다. 편집하기 전에 다시 불러오십시오.
+Search cancelled	검색이 취소됨
+This pattern needs the whole file (limit 64 MiB) or a line exceeds the 8 MiB scan window. Use a bounded pattern or search the current page.	이 패턴은 파일 전체(한도 64 MiB)를 읽어야 하거나, 한 줄이 8 MiB 스캔 구간을 초과합니다. 범위가 한정된 패턴을 사용하거나 현재 페이지를 검색하십시오.
+Ext.	확장자
+Locate current file	현재 파일 위치 찾기
+Add to	추가 대상
+New search	새 검색
+Open files	열린 파일
+Saved	저장됨
+Restoring session…	세션 복원 중…
+Recovery off	복구 꺼짐
+Checkpoint pending…	복구 지점 대기 중…
+Local recovery on	로컬 복구 켜짐
+Recovery unavailable	복구를 사용할 수 없음
+Recovery failed	복구 실패
+Restored {} unsaved tab(s)	저장하지 않은 탭 {}개를 복원함
+Could not reopen {} file(s)	파일 {}개를 다시 열 수 없음
+Loaded {} session files	세션 파일 {}개를 불러옴
+Turn on local recovery?	로컬 복구를 켜시겠습니까?
+Turn off local recovery?	로컬 복구를 끄시겠습니까?
+Unsaved tabs will be stored as plain text in your private application support folder.	저장하지 않은 탭은 사용자의 비공개 응용 프로그램 지원 폴더에 일반 텍스트로 저장됩니다.
+This removes the current and previous checkpoints. Open documents stay in the editor.	현재 및 이전 복구 지점이 제거됩니다. 열린 문서는 편집기에 그대로 남습니다.
+Save references to files on disk?	디스크에 있는 파일의 참조를 저장하시겠습니까?
+This session excludes untitled tabs and unsaved edits. Your open documents stay unchanged.	이 세션에는 제목 없는 탭과 저장하지 않은 편집 내용이 포함되지 않습니다. 열린 문서는 변경되지 않습니다.
+Continue	계속
+Save Session	세션 저장
+Save changes before closing?	닫기 전에 변경 사항을 저장하시겠습니까?
+Discard	저장 안 함
+Discard unsaved changes and quit?	저장하지 않은 변경 사항을 버리고 종료하시겠습니까?
+Recovery is off or unavailable. Save your changes before quitting.	복구가 꺼져 있거나 사용할 수 없습니다. 종료하기 전에 변경 사항을 저장하십시오.
+Quit cancelled. Review changes in all windows and try again.	종료가 취소되었습니다. 모든 윈도우의 변경 사항을 검토하고 다시 시도하십시오.
+Discard and Quit	저장하지 않고 종료
+Discard changes in this window?	이 윈도우의 변경 사항을 버리시겠습니까?
+Unsaved documents and projects in this window will be removed from recovery.	이 윈도우의 저장하지 않은 문서와 프로젝트가 복구 데이터에서 제거됩니다.
+Discard and Close	저장하지 않고 닫기
+Welcome	시작
+Move tab to window	탭을 윈도우로 이동
+Session saved	세션이 저장됨
+Could not save session	세션을 저장할 수 없음
+Desktop preferences reset	데스크탑 환경설정이 재설정됨
+Local copy unavailable	로컬 사본을 사용할 수 없음
+Using local settings	로컬 설정 사용 중
+Language file unavailable	언어 파일을 사용할 수 없음
+Macro completed · {} run	매크로 완료 · {}회 실행
+Macro completed · {} runs	매크로 완료 · {}회 실행
+Macro saved	매크로가 저장됨
+Macro removed	매크로가 제거됨
+Macro renamed	매크로 이름이 변경됨
+Macro duplicated	매크로가 복제됨
+Shortcut saved	단축키가 저장됨
+Shortcut cleared	단축키를 지움
+Working…	작업 중…
+Save the document first	먼저 문서를 저장하십시오
+Save your changes before opening another application	다른 응용 프로그램을 열기 전에 변경 사항을 저장하십시오
+Invalid file name	유효하지 않은 파일 이름
+Opened in another application	다른 응용 프로그램에서 열림
+Browser not installed	브라우저가 설치되어 있지 않음
+No default viewer for this file	이 파일의 기본 뷰어가 없음
+NotepadRR is the default viewer for this file	NotepadRR이 이 파일의 기본 뷰어입니다
+Could not open this file in another application	다른 응용 프로그램에서 이 파일을 열 수 없음
+Select a word or up to 4096 bytes of text	단어 또는 최대 4096바이트의 텍스트를 선택하십시오
+Could not save preferences	환경설정을 저장할 수 없음
+Settings storage unavailable	설정 저장소를 사용할 수 없음
+Could not save settings	설정을 저장할 수 없음
+Cloud settings unavailable	클라우드 설정을 사용할 수 없음
+Folder unavailable	폴더를 사용할 수 없음
+Preferences reset	환경설정이 재설정됨
+Choose	선택
+Unmapped or merged	매핑되지 않음 또는 병합됨
+Menu	메뉴
+Show in File Manager	파일 관리자에서 보기
+Open Folder in File Manager	파일 관리자에서 폴더 열기
+Show Backups in File Manager	파일 관리자에서 백업 보기
+Applies to Save and Save All. Copies stay on this computer until you delete them.	저장 및 모두 저장에 적용됩니다. 사본은 삭제할 때까지 이 컴퓨터에 보관됩니다.
+Save and Save All use a private folder on this computer.	저장 및 모두 저장은 이 컴퓨터의 비공개 폴더를 사용합니다.
+An existing settings file will be loaded. Documents and local paths stay on this computer.	기존 설정 파일이 있으면 불러옵니다. 문서와 로컬 경로는 이 컴퓨터에 남습니다.
+A newer release is missing its Linux package or checksum. Try again later.	새 릴리스에 Linux 패키지 또는 체크섬이 없습니다. 나중에 다시 시도하십시오.
+Choose Edit → Modify File Path to link this file on this computer	이 파일을 이 컴퓨터에서 연결하려면 편집 → 파일 경로 변경을 선택하십시오
+Delimiter selection (Ctrl+double-click)	구분 기호로 선택 (Ctrl+두 번 클릭)
+Ctrl+click to open HTTP and HTTPS links	Ctrl+클릭으로 HTTP 및 HTTPS 링크 열기
+Ctrl+Space shows suggestions on demand.	Ctrl+스페이스를 누르면 언제든지 제안이 표시됩니다.
+Show switcher on Ctrl+Tab	Ctrl+Tab으로 전환기 표시
+Release Ctrl to switch · Esc to cancel	Ctrl을 놓으면 전환 · Esc를 누르면 취소
+Not available here. Right-click the title bar for the window menu.	여기서는 사용할 수 없습니다. 윈도우 메뉴를 보려면 제목 막대를 오른쪽 클릭하십시오.
+Maximize	최대화
+Restore	이전 크기로
+Full Screen	전체 화면
+Use Ctrl, Super or F1–F24. Escape cancels.	Ctrl, Super 또는 F1–F24를 사용하십시오. Esc를 누르면 취소됩니다.
+Rename File	파일 이름 변경
+The file stays in its current folder. Unsaved edits stay in this tab.	파일은 현재 폴더에 그대로 있습니다. 저장하지 않은 편집 내용은 이 탭에 유지됩니다.
+New filename	새 파일 이름
+Insert Date and Time	날짜 및 시간 삽입
+Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	yyyy-MM-dd HH:mm:ss와 같은 날짜 패턴을 사용하십시오. 그대로 표시할 단어는 작은따옴표로 묶으십시오.
+Date and time format	날짜 및 시간 형식
+Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	파일 유형을 여는 응용 프로그램은 데스크탑 환경에서 결정합니다. 데스크탑 설정에서 NotepadRR을 선택하거나, 파일 관리자에서 파일을 오른쪽 클릭하고 다음으로 열기를 선택하십시오.
+File changed. Nothing moved.	파일이 변경되었습니다. 아무것도 이동하지 않았습니다.
+Could not move this file to the Trash	이 파일을 휴지통으로 이동할 수 없음
+Open dialog unavailable	열기 대화상자를 사용할 수 없음
+Quit {}	{} 종료
+NotepadRR {0} is available. You have {1}.	NotepadRR {0} 버전을 사용할 수 있습니다. 현재 버전은 {1}입니다.
+NotepadRR {} is up to date.	NotepadRR {}은(는) 최신 버전입니다.
+No public release found on GitHub. You have {}.	GitHub에서 공개 릴리스를 찾을 수 없습니다. 현재 버전은 {}입니다.
+1 position	위치 1개
+{} positions	위치 {}개
+Enabled. Right-click a folder background for New File or a text file for Open with {}.	켜져 있습니다. 폴더 배경을 오른쪽 클릭하면 새 파일을 만들고, 텍스트 파일을 오른쪽 클릭하면 {}(으)로 열 수 있습니다.
+Off. In Login Items & Extensions, find {} (nrr) under By App. Click ⓘ and enable File Provider (Finder on earlier macOS versions).	꺼져 있습니다. 로그인 항목 및 확장 프로그램의 앱별 목록에서 {} (nrr)을 찾으십시오. ⓘ를 클릭하고 파일 제공자(이전 macOS 버전에서는 Finder)를 켜십시오.
+Loaded page only	불러온 페이지만
+Full file path	전체 파일 경로
+Created	생성일
+Modified	수정일
+Bytes on disk	디스크 바이트 수
+Document	문서
+Scope	범위
+Characters without line endings	줄 끝을 제외한 문자 수
+Words	단어 수
+Document length (UTF-8 bytes)	문서 길이 (UTF-8 바이트)
+Selected characters	선택한 문자 수
+Selected UTF-8 bytes	선택한 UTF-8 바이트 수
+Selection ranges	선택 범위 수
+Search “{}”	“{}” 검색
+{0} hits in {1} files	{1}개 파일에서 {0}개 일치
+limit reached	한도에 도달함
+An independent project bringing the Notepad++ experience to macOS in Rust.	Notepad++의 사용 경험을 Rust로 macOS에 구현하는 독립 프로젝트입니다.
+An independent project bringing the Notepad++ experience to Linux in Rust.	Notepad++의 사용 경험을 Rust로 Linux에 구현하는 독립 프로젝트입니다.
+Version	버전
+Debug Info	디버그 정보
+All lines are already bookmarked	모든 줄에 이미 책갈피가 있음
+Copy some text before replacing bookmarked lines	책갈피한 줄을 바꾸기 전에 텍스트를 복사하십시오
+Inverting would exceed 10,000 bookmarks	반전하면 책갈피가 10,000개를 초과함
+No bookmarked lines in this tab	이 탭에 책갈피한 줄 없음
+Over 10,000 bookmarks. Clear bookmarks or narrow your search.	책갈피가 10,000개를 초과합니다. 책갈피를 지우거나 검색 범위를 좁히십시오.
+Replacement exceeds 16 MiB. Copy less text or use fewer bookmarks.	바꿀 내용이 16 MiB를 초과합니다. 텍스트를 더 적게 복사하거나 책갈피를 줄이십시오.
+Column edited at 1 position	위치 1개에서 열을 편집함
+Enter the text to insert.	삽입할 텍스트를 입력하십시오.
+Choose an XML file up to 4 MiB	최대 4 MiB의 XML 파일을 선택하십시오
+Import Function List XML	함수 목록 XML 가져오기
+Import completion API XML	자동 완성 API XML 가져오기
+Remove imported API and Function List?	가져온 API와 함수 목록을 제거하시겠습니까?
+Copy Full File Path	전체 파일 경로 복사
+Selection changed	선택 영역이 변경됨
+Selection found	선택 텍스트를 찾음
+Selection found · wrapped	선택 텍스트를 찾음 · 순환함
+Classic Mac output disabled	클래식 Mac 출력 꺼짐
+Save to write classic Mac CR line endings	저장하면 클래식 Mac CR 줄 끝으로 기록됩니다
+Another tab already uses this path.	다른 탭에서 이미 이 경로를 사용하고 있습니다.
+Could not lay out the document	문서를 페이지에 배치할 수 없음
+Could not open the print panel.	인쇄 패널을 열 수 없습니다.
+Could not start printing. Check the default printer.	인쇄를 시작할 수 없습니다. 기본 프린터를 확인하십시오.
+Document output failed	문서 출력 실패
+Editing enabled	편집 켜짐
+File changed or protected. Nothing moved.	파일이 변경되었거나 보호되어 있습니다. 아무것도 이동하지 않았습니다.
+Move this file to the Trash?	이 파일을 휴지통으로 이동하시겠습니까?
+Move to Trash	휴지통으로 이동
+No backups for this file yet	아직 이 파일의 백업 없음
+Printing cancelled because the active document changed.	활성 문서가 변경되어 인쇄가 취소되었습니다.
+Rename failed	이름 변경 실패
+Save dialog unavailable	저장 대화상자를 사용할 수 없음
+Cancelled	취소됨
+Choose an absolute directory path	절대 폴더 경로를 선택하십시오
+Enter decimal code points in order, from 0 to 1114111.	0부터 1114111까지의 10진수 코드 포인트를 순서대로 입력하십시오.
+Match found	일치 항목을 찾음
+No character in range	범위 내 문자 없음
+Wrapped to the bottom	맨 아래부터 이어서 찾음
+Wrapped to the top	맨 위부터 이어서 찾음
+Cancelled · no documents changed	취소됨 · 변경된 문서 없음
+Cancelled · nothing written	취소됨 · 기록된 내용 없음
+Documents changed. Try again.	문서가 변경되었습니다. 다시 시도하십시오.
+Open files changed. Try again.	열린 파일이 변경되었습니다. 다시 시도하십시오.
+Over 64 MiB of output. Narrow your search.	출력이 64 MiB를 초과합니다. 검색 범위를 좁히십시오.
+Replace and save files on disk?	디스크의 파일에서 바꾸고 저장하시겠습니까?
+Replace in opened documents?	열린 문서에서 바꾸시겠습니까?
+Use Undo in each tab to revert. Files will stay unsaved.	되돌리려면 각 탭에서 실행 취소를 사용하십시오. 파일은 저장되지 않은 상태로 유지됩니다.
+Changes on disk cannot be undone in the editor.	디스크의 변경 사항은 편집기에서 실행 취소할 수 없습니다.
+Document changed. Try again.	문서가 변경되었습니다. 다시 시도하십시오.
+Over 50,000 highlights. Clear this style or narrow your search.	강조 표시가 50,000개를 초과합니다. 이 스타일을 지우거나 검색 범위를 좁히십시오.
+Could not install nrr	nrr을 설치할 수 없음
+Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	~/.local/bin에 이 NotepadRR의 링크를 만듭니다. 셸 설정과 기존 명령어는 변경되지 않습니다.
+Install	설치
+Install the nrr command?	nrr 명령어를 설치하시겠습니까?
+nrr installed	nrr이 설치됨
+Copy file name	파일 이름 복사
+Copy path	경로 복사
+Remove All	모두 제거
+unavailable	사용할 수 없음
+Redact up to 16 MiB at a time	한 번에 최대 16 MiB까지 가릴 수 있습니다
+Select text to redact	가릴 텍스트를 선택하십시오
+Select up to 10,000 separate ranges	최대 10,000개의 개별 범위를 선택하십시오
+Macros are stored locally in plain text, including inserted text and search terms.	매크로는 삽입한 텍스트와 검색어를 포함하여 로컬에 일반 텍스트로 저장됩니다.
+Use Record, edit or search, then Stop to save a new macro.	새 매크로를 저장하려면 기록을 시작하고 편집 또는 검색한 다음 중지하십시오.
+Select a smaller area for the column edit.	열 편집에 사용할 영역을 더 작게 선택하십시오.
+Select two or more lines first.	먼저 두 줄 이상 선택하십시오.
+Select up to 5,000 insertion points.	삽입 지점은 최대 5,000개까지 선택하십시오.
+Select up to 5,000 lines for the column edit.	열 편집에는 최대 5,000줄까지 선택하십시오.
+Select up to 5,000 lines.	최대 5,000줄까지 선택하십시오.
+The column edit exceeds 32 MiB. Select a smaller area.	열 편집이 32 MiB를 초과합니다. 더 작은 영역을 선택하십시오.
+Log rotated	로그 파일이 교체됨
+Log truncated	로그가 잘림
+Log updated	로그가 업데이트됨
+Monitoring	모니터링 중
+Pause	일시 정지
+Paused	일시 정지됨
+Resume	재개
+First 2,000 symbols	처음 2,000개 기호
+No matching symbols	일치하는 기호 없음
+No symbols found	기호를 찾을 수 없음
+Indexing…	색인 생성 중…
+Available for editable files up to 2 MiB.	최대 2 MiB의 편집 가능한 파일에서 사용할 수 있습니다.
+{} symbols	기호 {}개
+Dec	10진
+Hex	16진
+Comparing…	비교 중…
+Comparison is limited to 2 MiB and 50,000 lines per tab.	비교는 탭당 2 MiB 및 50,000줄로 제한됩니다.
+Comparison is limited to 2 MiB per tab.	비교는 탭당 2 MiB로 제한됩니다.
+Document text	문서 텍스트
+Other document	다른 문서
+No text differences	텍스트 차이 없음
+Cancel to save the workspace first. Files on disk stay in place.	먼저 작업 영역을 저장하려면 취소하십시오. 디스크의 파일은 그대로 유지됩니다.
+Choose File…	파일 선택…
+Discard changes to this workspace?	이 작업 영역의 변경 사항을 버리시겠습니까?
+Nested items will also leave the project. Files on disk stay in place.	하위 항목도 프로젝트에서 제거됩니다. 디스크의 파일은 그대로 유지됩니다.
+Remove this item from the workspace?	작업 영역에서 이 항목을 제거하시겠습니까?
+Workspace	작업 영역
+Workspace save dialog unavailable	작업 영역 저장 대화상자를 사용할 수 없음
+Add Files from Directory…	폴더에서 파일 추가…
+Add Files…	파일 추가…
+Add Folder	폴더 추가
+Add New Project	새 프로젝트 추가
+Import Folder Contents	폴더 내용 가져오기
+Modify File Path…	파일 경로 변경…
+Move Down	아래로 이동
+Move Up	위로 이동
+New Workspace	새 작업 영역
+Open Workspace…	작업 영역 열기…
+Reload Workspace	작업 영역 다시 불러오기
+Cannot use shortcuts.xml	shortcuts.xml을 사용할 수 없음
+Export shortcuts.xml	shortcuts.xml 내보내기
+Validate shortcuts.xml	shortcuts.xml 검증
+Review shortcuts.xml	shortcuts.xml 검토
+Import	가져오기
+Settings changed. Review again.	설정이 변경되었습니다. 다시 검토하십시오.
+No additional occurrence to undo	취소할 추가 일치 항목 없음
+No matching occurrences	일치하는 항목 없음
+Select up to 5,000 occurrences	일치 항목은 최대 5,000개까지 선택하십시오
+Choose a UDL file under 1 MiB.	1 MiB 미만의 UDL 파일을 선택하십시오.
+Definition removed	정의가 제거됨
+Enter both block comment markers.	블록 주석 기호 두 개를 모두 입력하십시오.
+Ignore case	대소문자 무시
+Use a language name of 1–48 characters.	1–48자의 언어 이름을 사용하십시오.
+Use a single token per marker, up to 40 bytes.	기호마다 최대 40바이트의 단일 토큰을 사용하십시오.
+Use at most 2,048 keywords and 32 KiB.	키워드는 최대 2,048개, 32 KiB까지 사용하십시오.
+Window level unavailable	윈도우 레벨을 사용할 수 없음
+✓ Ignore case	✓ 대소문자 무시
+Matches: {}	일치 항목: {}개
+Match on line {}	{}번째 줄에서 일치
+Matches marked: {}	표시한 일치 항목: {}개
+Matches marked: {0} · Bookmarked lines: {1}	표시한 일치 항목: {0}개 · 책갈피가 있는 줄: {1}개
+Matches styled: {}	스타일을 적용한 일치 항목: {}개
+Copied {} bytes	{}바이트 복사됨
+Bookmark on line {}	{}번째 줄의 책갈피
+Recorded {} steps	{}단계 기록됨
+Column edited at {} positions	위치 {}개에서 열을 편집함
+Bookmarks inverted · {}	책갈피를 반전함 · {}
+Relink the missing project file	누락된 프로젝트 파일을 다시 연결하십시오
+Copy saved to {}	사본을 저장함: {}
+Renamed to {}	이름을 변경함: {}
+Could not save {}	저장할 수 없음: {}
+Saved {}	저장함: {}
+Reloaded as {}	다음 인코딩으로 다시 불러옴: {}
+Save to write {}	저장하면 다음 인코딩으로 기록됨: {}
+Normal	일반
+Read only · editing locked	읽기 전용 · 편집 잠김
+Opening…	여는 중…
+Choose File	파일 선택
+Add to Project	프로젝트에 추가
+Open Workspace	작업 영역 열기
+Search Here	여기서 찾기
+Document, selection or marks changed. Try again.	문서, 선택 영역 또는 표시가 변경되었습니다. 다시 시도하십시오.
+Place the cursor in the document.	문서에 커서를 두십시오.
+No more matching occurrences	일치 항목이 더 없음
+Place the caret beside a matching brace	짝이 맞는 괄호 옆에 커서를 두십시오
+Import UDL XML	UDL XML 가져오기
+Choose shortcuts.xml	shortcuts.xml 선택
+Phrase not found	텍스트를 찾을 수 없음
+Search failed	찾기 실패
+Run and Save Macros	매크로 실행 및 저장
+Language exported.	언어를 내보냈습니다.
+Strike	취소선
+Panel {}:	패널 {}:

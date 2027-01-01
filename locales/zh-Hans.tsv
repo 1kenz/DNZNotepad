@@ -1,0 +1,1484 @@
+. matches newline	. 匹配换行符
+1st Style	样式 1
+2nd Style	样式 2
+3rd Style	样式 3
+4th Style	样式 4
+5th Style	样式 5
+Add Block Comment	添加块注释
+Add Column Cursors	添加列光标
+Add Line Comment	添加行注释
+Add files or folders on the left. Check the panels to include on the right.	在左侧添加文件或文件夹，在右侧勾选要包含的面板。
+Add files or folders…	添加文件或文件夹…
+Advanced Find…	高级查找…
+Advanced find  ⇧⌘F	高级查找  ⇧⌘F
+All Styles	所有样式
+Always	始终
+Appearance	外观
+Applies to Save and Save All. Copies stay on this Mac until you delete them.	适用于“保存”和“全部保存”。副本会保留在这台 Mac 上，直到手动删除。
+Apply	应用
+Ascending Ignoring Case	升序（忽略大小写）
+Auto-Completion	自动补全
+Auto-indent	自动缩进
+Backup	备份
+Backup on save	保存时备份
+Backward direction	反向查找
+Behavior	行为
+Blank Operations	空白字符操作
+Blue	蓝色
+Bookmark	书签
+Bookmark line	为所在行添加书签
+Browse for directory	选择文件夹
+By Length Ascending	按长度升序
+By Length Descending	按长度降序
+Cancel	取消
+Change History	修改历史
+Char	字符
+Character Panel	字符面板
+Check for Updates…	检查更新…
+Choose language  ⌥⌘L	选择语言  ⌥⌘L
+Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	选择用 NotepadRR 打开的文件扩展名。可按扩展名或语言搜索，并查看当前的默认应用。
+Clear	清除
+Clear 1st Style	清除样式 1
+Clear 2nd Style	清除样式 2
+Clear 3rd Style	清除样式 3
+Clear 4th Style	清除样式 4
+Clear 5th Style	清除样式 5
+Clear All Marks	清除所有标记
+Clear All Styles	清除所有样式
+Clear Bookmarks	清除书签
+Clear Recording	清除录制内容
+Clear Style	清除样式
+Clear clipboard history	清除剪贴板历史
+Clear history	清除历史记录
+Clipboard History	剪贴板历史
+Clone to Other View	克隆到另一视图
+Close	关闭
+Close All	全部关闭
+Close All Unchanged	关闭所有未修改的文档
+Close All but Active Document	关闭当前文档以外的所有文档
+Close All but Pinned Documents	关闭固定文档以外的所有文档
+Close All to the Left	关闭左侧所有标签页
+Close All to the Right	关闭右侧所有标签页
+Close Multiple Documents	关闭多个文档
+Close Tab	关闭标签页
+Close preferences	关闭偏好设置
+Close search	关闭查找
+Close tab  ⌘W	关闭标签页  ⌘W
+Close window	关闭窗口
+Column Editor	列编辑器
+Column Editor…	列编辑器…
+Comments	注释
+Compare Editors	比较文档
+Compare editors  ⌥⌘D	比较文档  ⌥⌘D
+Complete Word	补全单词
+Content Length Ascending	按内容长度升序
+Content Length Descending	按内容长度降序
+Control-Space shows suggestions on demand.	按 Control-空格键可随时显示建议。
+Convert Spaces to Tabs (All)	空格转制表符（全部）
+Convert Spaces to Tabs (Leading Only)	空格转制表符（仅行首）
+Convert Tabs to Spaces	制表符转空格
+Convert to CRLF	转换为 CRLF
+Convert to Character Set	转换为字符集
+Convert to LF	转换为 LF
+Convert to UTF-16 BE	转换为 UTF-16 BE
+Convert to UTF-16 LE	转换为 UTF-16 LE
+Convert to UTF-8	转换为 UTF-8
+Convert to UTF-8 BOM	转换为 UTF-8 BOM
+Convert to Windows-1252	转换为 Windows-1252
+Convert to Windows-1254	转换为 Windows-1254
+Copy	复制
+Copy  ⌘C	复制  ⌘C
+Copy Bookmarked Lines	复制书签行
+Copy Marked Text	复制标记的文本
+Copy Styled Text	复制带样式的文本
+Copy or cut text in the editor to add it here.	在编辑器中复制或剪切文本后，内容会显示在这里。
+Count	计数
+Current Line Indicator	当前行指示
+Current document	当前文档
+Current page only	仅当前页
+Custom decimal range	自定义十进制范围
+Cut	剪切
+Cut  ⌘X	剪切  ⌘X
+Cut Bookmarked Lines	剪切书签行
+Paste to (Replace) Bookmarked Lines	粘贴（替换）到书签行
+Dark	深色
+Dark Mode	深色模式
+Decimals (Comma) Ascending	小数（逗号）升序
+Decimals (Comma) Descending	小数（逗号）降序
+Decrease Font Size	缩小字号
+Default Style	默认样式
+Default editor	默认编辑器
+Define your language…	自定义语言…
+Delete Lines	删除行
+Descending Ignoring Case	降序（忽略大小写）
+Directory	文件夹
+Directory:	文件夹：
+Disable wrap for current tab	关闭当前标签页的自动换行
+Display	显示
+Display line numbers	显示行号
+Distraction Free Mode	专注模式
+Document List	文档列表
+Document Map	文档结构图
+Done	完成
+Double click to close document	双击关闭文档
+Down	向下
+Draw a colored bar on active tab	在活动标签页上显示彩色条
+Duplicate Lines	创建行副本
+Edit	编辑
+Edit Large File	编辑大文件
+Editing 1	编辑 1
+Editing 2	编辑 2
+Enable auto-completion on each input	输入时自动显示补全
+Enable wrap for current tab	开启当前标签页的自动换行
+Encoding	编码
+Exit Distraction Free Mode  ·  Esc	退出专注模式  ·  Esc
+Exit comparison  ⌥⌘D	退出比较  ⌥⌘D
+Exit full screen	退出全屏
+Export Notepad++ Session…	导出 Notepad++ 会话…
+Export as PDF…	导出为 PDF…
+Extended (\n, \r, \t)	扩展 (\n, \r, \t)
+File	文件
+File Association	文件关联
+Fill Find field with selected text	用选中文本填充查找内容
+Fill Find in Files directory from the active document	用活动文档填充“在文件中查找”的文件夹
+Filters	筛选条件
+Filters:	筛选条件：
+Find	查找
+Find  ⌘F	查找  ⌘F
+Find All	全部查找
+Find All in All Opened Documents	在所有打开的文档中全部查找
+Find All in All Pages	在所有页中全部查找
+Find All in Current Document	在当前文档中全部查找
+Find All in Selection	在选中范围内全部查找
+Find All on Page	在本页全部查找
+Find Characters in Range	查找范围内的字符
+Find Characters in Range…	查找范围内的字符…
+Find Mark	查找标记
+Find Mark Style	查找标记样式
+Find Next	查找下一个
+Find Previous	查找上一个
+Find in Files	在文件中查找
+Find in Files…	在文件中查找…
+Find in Projects	在项目中查找
+Find in Projects…	在项目中查找…
+Find next	查找下一个
+Find previous	查找上一个
+Find text in the active document or all open tabs.	在活动文档或所有打开的标签页中查找文本。
+Find what	查找内容
+Find what:	查找内容：
+Finder context menu	访达快捷菜单
+First Page	首页
+First Tab	第一个标签页
+First code point	起始码位
+Focus Other Editor	切换到另一视图
+Fold All	全部折叠
+Fold Level	折叠层级
+Fold all  ⌥⌘[	全部折叠  ⌥⌘[
+Folder as Workspace	文件夹工作区
+Font	字体
+Font size	字号
+Format	格式
+From character	起始字符数
+Full File Name Path	完整文件路径
+Full screen · Option-click to zoom	全屏 · 按住 Option 点击可缩放
+Function List	函数列表
+Function Parameters	函数参数
+General	通用
+Global Styles	全局样式
+Go	转到
+Go To	转到
+Go to Line…	转到行…
+Go to Matching Brace	转到匹配的括号
+Go to line	转到行
+Green	绿色
+Hex case	十六进制大小写
+Hide	隐藏
+Hide when only one tab is open	只有一个标签页时隐藏
+Highlight all	全部高亮
+Highlight matching text in the active document.	高亮活动文档中的匹配文本。
+Horizontal Scrolling	水平滚动
+Icon size	图标大小
+Ignore Case and Whole Word	不区分大小写和全词
+In all sub-folders	包含子文件夹
+In hidden folders	包含隐藏文件夹
+In selection	选中范围内
+Increase Font Size	放大字号
+Increase by	增量
+Incremental Search	增量查找
+Indent Guide	缩进参考线
+Indent Settings	缩进设置
+Indentation	缩进
+Initial number	初始值
+Insert	插入
+Insert Column Numbers	插入列编号
+Install nrr Command…	安装 nrr 命令…
+Integers Ascending	整数升序
+Integers Descending	整数降序
+Interface language	界面语言
+Invert Bookmarks	反转书签
+Invert Case	大小写互换
+Join Lines	合并行
+Join editors  ⌥⌘2	合并编辑器  ⌥⌘2
+Jump Down	向下跳转
+Jump Up	向上跳转
+Jump to Line	跳转到行
+Keep Find dialog open after Find All	全部查找后保持查找窗口打开
+Keep a copy of the previous version	保留上一版本的副本
+Keywords and words	关键字和单词
+Language	语言
+Language Menu	语言菜单
+Language keywords	语言关键字
+Large icons	大图标
+Last Page	末页
+Last Tab	最后一个标签页
+Last code point	结束码位
+Leading	前导填充
+Light	浅色
+Line	行
+Line Number	行号
+Line Wrap	自动换行
+Line numbers	行号
+Lines	行
+Load Session…	载入会话…
+Locale Order Ascending	按区域顺序升序
+Locale Order Descending	按区域顺序降序
+Lock (no drag and drop)	锁定（禁止拖放）
+Look & feel	外观与风格
+Lower Case a–f	小写 a–f
+Lowercase	小写
+Macro	宏
+Macros	宏
+Main Menu	主菜单
+Main menu	主菜单
+Manage Finder Extensions…	管理访达扩展…
+Manage file associations…	管理文件关联…
+Margins/Border/Edge	边距/边框/边线
+Mark	标记
+Mark All	全部标记
+Mark…	标记…
+Match Case	匹配大小写
+Match Case and Whole Word	匹配大小写和全词
+Match Whole Word	全词匹配
+Match case	匹配大小写
+Match whole word only	全词匹配
+Matching Braces	匹配的括号
+Max. number of entries	最大条目数
+Maximum Find All results	全部查找的结果上限
+Minimize	最小化
+Modified Time Ascending	按修改时间升序
+Modified Time Descending	按修改时间降序
+Monitoring (tail -f)	监视 (tail -f)
+Monitoring (tail -f)  ⇧⌘Y	监视 (tail -f)  ⇧⌘Y
+More Sort Options	更多排序选项
+Move Lines Down	下移行
+Move Lines Up	上移行
+Move Tab Backward	向左移动标签页
+Move Tab Forward	向右移动标签页
+Move Tab to New Window	将标签页移到新窗口
+Move Tab to Other Window…	将标签页移到其他窗口…
+Move to Trash…	移到废纸篓…
+Name	名称
+Name A to Z	名称 A 到 Z
+Name Z to A	名称 Z 到 A
+New  ⌘N	新建  ⌘N
+New Document	新建文档
+New File	新建文件
+New Tab	新建标签页
+New Window	新建窗口
+Next	下一个
+Next Bookmark	下一个书签
+Next Page	下一页
+Next Saved Change	下一处已保存的修改
+Next Search Result	下一个搜索结果
+Next Tab	下一个标签页
+Next Unsaved Change	下一处未保存的修改
+No Color	无颜色
+Non-ASCII (128 and higher)	非 ASCII（128 及以上）
+Non-Printing Characters	非打印字符
+None	无
+Number to Insert	要插入的数字
+OK	确定
+Occurrences	匹配项
+Offset	偏移量
+On losing focus	失去焦点时
+Only File Name	仅文件名
+Only when the editor has focus	仅当编辑器获得焦点时
+Open  ⌘O	打开  ⌘O
+Open File…	打开文件…
+Open Folder as Workspace…	打开文件夹作为工作区…
+Open Folder…	打开文件夹…
+Open Log…	打开日志…
+Open a document to choose its language.	打开文档后即可选择其语言。
+Open as Windows-1252…	以 Windows-1252 打开…
+Open as Windows-1254…	以 Windows-1254 打开…
+Open with Encoding	用指定编码打开
+Open…	打开…
+Orange	橙色
+Page	页
+Paged files are read-only.	分页文件为只读。
+Paste	粘贴
+Paste  ⌘V	粘贴  ⌘V
+Path A to Z	路径 A 到 Z
+Path Z to A	路径 Z 到 A
+Pin Tab	固定标签页
+Play Last Macro	运行上一个宏
+Play macro  ⌥⌘P	运行宏  ⌥⌘P
+Preferences	偏好设置
+Preferences…	偏好设置…
+Preview	预览
+Previous	上一个
+Previous Bookmark	上一个书签
+Previous Page	上一页
+Previous Saved Change	上一处已保存的修改
+Previous Search Result	上一个搜索结果
+Previous Tab	上一个标签页
+Previous Unsaved Change	上一处未保存的修改
+Print  ⌘P	打印  ⌘P
+Print…	打印…
+Project	项目
+Project Panel 1	项目面板 1
+Project Panel 2	项目面板 2
+Project Panel 3	项目面板 3
+Proper Case	词首字母大写
+Proper Case (blend)	词首字母大写（其余不变）
+Purge for each search	每次查找前清除旧标记
+Purple	紫色
+Randomize Line Order	随机排列行
+Read Only	只读
+Read only	只读
+Recent Files	最近文件
+Recent Files History	最近文件记录
+Recent Files…	最近文件…
+Recent files…	最近文件…
+Record macro  ⌥⌘R	录制宏  ⌥⌘R
+Recovery stores unsaved text locally. Turning it off removes the saved session.	恢复功能会将未保存的文本存储在本地。关闭后，已保存的会话将被删除。
+Red	红色
+Redo	重做
+Redo  ⇧⌘Z	重做  ⇧⌘Z
+Reduce	紧凑
+Refresh	刷新
+Regular expression	正则表达式
+Reload from Disk	从磁盘重新载入
+Remove Blank Lines	删除空白行（含空白字符）
+Remove Block Comment	移除块注释
+Remove Bookmarked Lines	删除书签行
+Remove Consecutive Duplicate Lines	删除连续的重复行
+Remove Duplicate Lines	删除重复行
+Remove Empty Lines	删除空行
+Remove Line Comment	移除行注释
+Remove Unmarked Lines	删除无书签的行
+Rename…	重命名…
+Reopen Closed Tab	重新打开关闭的标签页
+Reopen with Encoding	用指定编码重新打开
+Repeat	重复
+Replace	替换
+Replace  ⌥⌘F	替换  ⌥⌘F
+Replace All	全部替换
+Replace All in All Opened Documents	在所有打开的文档中全部替换
+Replace a selected match or find the next one.	替换选中的匹配项，或查找下一个。
+Replace in Files	在文件中替换
+Replace in Projects	在项目中替换
+Replace with	替换为
+Replace with:	替换为：
+Reset Font Size	重置字号
+Reset preferences	重置偏好设置
+Reset size	重置大小
+Reverse Line Order	反转行顺序
+Run a Macro Multiple Times…	多次运行宏…
+Save	保存
+Save  ⌘S	保存  ⌘S
+Save All	全部保存
+Save As…	另存为…
+Save Session…	保存会话…
+Save a Copy As…	副本另存为…
+Save all  ⌥⌘S	全部保存  ⌥⌘S
+Save as  ⇧⌘S	另存为  ⇧⌘S
+Save or open a file to use its directory	保存或打开文件后才能使用其所在文件夹
+Saved Macros…	已保存的宏…
+Saved macros  ⇧⌘M	已保存的宏  ⇧⌘M
+Saving files…	正在保存文件…
+Search	搜索
+Search Languages…	搜索语言…
+Search Mode	查找模式
+Search Results Window	搜索结果窗口
+Searching	搜索
+Select All	全选
+Select All Occurrences	选择所有匹配项
+Select Inside Matching Braces	选择匹配括号内的内容
+Select Next Occurrence	选择下一个匹配项
+Sentence case	句首字母大写
+Sentence case (blend)	句首字母大写（其余不变）
+Separate filters with semicolons. Disk replacement skips open files.	用分号分隔筛选条件。在磁盘上替换时会跳过已打开的文件。
+Session snapshot and periodic backup	会话快照与定期备份
+Settings	设置
+Settings  ⌘,	设置  ⌘,
+Settings…	设置…
+Shortcut	快捷键
+Activate Tab {}	激活标签页 {}
+Shortcut Mapper	快捷键管理
+Shortcut Mapper…	快捷键管理…
+Show All  ⇧⌘O	全部显示  ⇧⌘O
+Show Backups in Finder	在访达中显示备份
+Show close button	显示关闭按钮
+Show extension column	显示扩展名列
+Show indent guides	显示缩进参考线
+Show Menus in Window	在窗口中显示菜单
+Show path column	显示路径列
+Show spaces and tabs	显示空格和制表符
+Show status bar	显示状态栏
+Side by side	并排
+Size	大小
+Skip to Next Occurrence	跳到下一个匹配项
+Small icons	小图标
+Smart	智能
+Sort A to Z	按 A 到 Z 排序
+Sort By	排序方式
+Sort Numbers Ascending	数字升序排序
+Sort Numbers Descending	数字降序排序
+Sort Z to A	按 Z 到 A 排序
+Spaces	空格
+Split Lines	拆分行
+Split editor  ⌥⌘2	拆分编辑器  ⌥⌘2
+Split or Join Editors	拆分或合并编辑器
+Start or Stop Recording	开始或停止录制
+Status Bar	状态栏
+Stop	停止
+Stop recording  ⌥⌘R	停止录制  ⌥⌘R
+Style	样式
+Style All Occurrences of Token	为所有相同文本应用样式
+Style Configurator	样式配置器
+Style Configurator…	样式配置器…
+Style One Token	为选中文本应用样式
+Synchronize Views	同步视图
+System	跟随系统
+Tab Bar	标签栏
+Tab Color	标签页颜色
+Tab size	制表符宽度
+Tabs	制表符
+Tabs and Spaces	制表符和空格
+Text to Insert	要插入的文本
+To switch back, use Finder → Get Info → Open with → Change All.	如需改回，请在访达中选择“显示简介”→“打开方式”→“全部更改”。
+Toggle Block Comment	切换块注释
+Toggle Bookmark	切换书签
+Toggle Line Comment	切换行注释
+Toggle Line Numbers	显示/隐藏行号
+Toggle Local Recovery…	开启/关闭本地恢复…
+Toggle Toolbar	显示/隐藏工具栏
+Toggle Whitespace	显示/隐藏空白字符
+Toggle Word Wrap	开启/关闭自动换行
+Toggle bookmark  ⌘F2	切换书签  ⌘F2
+Toggle local recovery…	开启/关闭本地恢复…
+Toolbar	工具栏
+Transparency	透明度
+Trim Leading Space	删除行首空白
+Trim Leading and Trailing Space	删除行首和行尾空白
+Trim Trailing Space	删除行尾空白
+Type A to Z	类型 A 到 Z
+Type Z to A	类型 Z 到 A
+Undo	撤销
+Undo  ⌘Z	撤销  ⌘Z
+Undo Last Occurrence Selection	撤销上一次匹配项选择
+Unfold All	全部展开
+Unfold Level	展开层级
+Unfold all  ⌥⌘]	全部展开  ⌥⌘]
+Unicode code point	Unicode 码位
+Unified	统一视图
+Unpin Tab	取消固定标签页
+Up	向上
+Upper Case A–F	大写 A–F
+Uppercase	大写
+Use current document directory	使用当前文档所在文件夹
+Use monospaced font in Find dialog	查找窗口使用等宽字体
+Use word under caret when nothing is selected	未选中内容时使用光标处的单词
+User Defined	用户自定义
+Using 1st Style	使用样式 1
+Using 2nd Style	使用样式 2
+Using 3rd Style	使用样式 3
+Using 4th Style	使用样式 4
+Using 5th Style	使用样式 5
+Vertical Scrolling	垂直滚动
+View	视图
+When Find Dialog is Invoked	打开查找窗口时
+Whitespace	空白字符
+Window	窗口
+Windows…	窗口…
+Word completion	单词补全
+Word wrap	自动换行
+Word wrap  ⌥⌘W	自动换行  ⌥⌘W
+Wrap around	循环查找
+Wrap new documents	新文档自动换行
+Zeros	零
+Zoom	缩放
+Zoom in  ⌘+	放大  ⌘+
+Zoom out  ⌘−	缩小  ⌘−
+Tools	工具
+Generate…	生成…
+Generate from files…	从文件生成…
+Generate from selection into clipboard	从选中内容生成到剪贴板
+Run	运行
+Run…	运行…
+Select some text first.	请先选中一些文本。
+Copied to clipboard	已复制到剪贴板
+Choose at most 512 files.	最多选择 512 个文件。
+Reading files…	正在读取文件…
+Select at most 10,000 lines.	最多选择 10,000 行。
+Paste up to 4 MiB or use a file.	最多粘贴 4 MiB，更大的内容请使用文件。
+Error	错误
+Remove	移除
+The program to run	要运行的程序
+Browse…	浏览…
+Use an absolute program path. Quote paths with spaces.	请使用程序的绝对路径。含空格的路径需加引号。
+Text (UTF-8)	文本 (UTF-8)
+Each line separately	逐行分别处理
+Result	结果
+Copy to clipboard	复制到剪贴板
+Choose a unique name of 1–60 characters.	请使用 1–60 个字符的唯一名称。
+Save up to 32 commands.	最多可保存 32 条命令。
+Settings unavailable.	设置不可用。
+Could not save commands. Check your settings file.	无法保存命令。请检查设置文件。
+Could not start the program.	无法启动程序。
+Running command…	正在运行命令…
+Command completed.	命令已完成。
+Command failed.	命令失败。
+Use a single command of at most 4,096 bytes.	请使用不超过 4,096 字节的单条命令。
+Check the quotation marks.	请检查引号。
+Enter the full path of a program.	请输入程序的完整路径。
+Unknown command variable.	未知的命令变量。
+Save the document first.	请先保存文档。
+Invalid file path.	文件路径无效。
+Command changed in another window. Reopen it.	命令已在其他窗口中更改。请重新打开。
+Releases	版本发布
+View Release	查看新版本
+No compatible release was found for this version.	未找到与此版本兼容的发布版本。
+A newer release is missing its Mac installer or checksum. Try again later.	新版本缺少 Mac 安装包或校验和。请稍后再试。
+Retry	重试
+Dismiss	关闭
+Couldn’t check for updates. Try again later.	无法检查更新。请稍后再试。
+Checking for updates…	正在检查更新…
+Copy to Clipboard	复制到剪贴板
+Paste Special	选择性粘贴
+Read-Only in NotepadRR	在 NotepadRR 中只读
+Date Time (short)	日期时间（短）
+Date Time (long)	日期时间（长）
+Date Time (customized)	日期时间（自定义）
+Copy Current Full File Path	复制当前文件的完整路径
+Copy Current Filename	复制当前文件名
+Copy Current Dir. Path	复制当前文件夹路径
+Copy All Filenames	复制所有文件名
+Copy All File Paths	复制所有文件路径
+Paste HTML Content	粘贴 HTML 内容
+Paste RTF Content	粘贴 RTF 内容
+Copy Binary Content	复制二进制内容
+Cut Binary Content	剪切二进制内容
+Paste Binary Content	粘贴二进制内容
+Copy Hex as Binary	将十六进制复制为二进制
+Read-Only on Current Document	将当前文档设为只读
+Read-Only for All Documents	将所有文档设为只读
+Clear Read-Only for All Documents	清除所有文档的只读状态
+Find (Volatile) Next	查找下一个（临时）
+Find (Volatile) Previous	查找上一个（临时）
+Begin/End Select	开始/结束选择
+Begin/End Select in Column Mode	以列模式开始/结束选择
+Redact Selection █ (Shift: ●)	遮盖选中内容 █ (Shift: ●)
+Summary…	统计信息…
+Hide Lines	隐藏行
+Show All Lines	显示所有行
+Always on Top	窗口置顶
+Post-It Mode	便签模式
+Exit Post-It Mode  ·  Esc	退出便签模式  ·  Esc
+Automatic Text Direction	自动文字方向
+Text Direction LTR	文字方向从左到右
+Text Direction RTL	文字方向从右到左
+Print Now	立即打印
+Convert to CR (Classic Mac)	转换为 CR（经典 Mac）
+Help	帮助
+About NotepadRR	关于 NotepadRR
+Debug Info…	调试信息…
+Highlighting	高亮
+Highlight Matching Tags	高亮匹配的标签
+Smart Highlighting	智能高亮
+Use Find dialog settings	使用查找窗口的设置
+Find in Search Results…	在搜索结果中查找…
+Find in Search Results	在搜索结果中查找
+Search results	搜索结果
+Find in these search results…	在这些搜索结果中查找…
+Find in results…	在结果中查找…
+Search only in found lines	仅在找到的行中搜索
+Search the full lines in these results.	搜索这些结果所在行的完整内容。
+Search all text in the listed documents.	搜索所列文档的全部文本。
+No search results	没有搜索结果
+Close results	关闭结果
+Previous results	上一组结果
+Edit search	编辑搜索条件
+Enter a search term	请输入搜索内容
+No match found	未找到匹配项
+Searching…	正在搜索…
+ · previous results limited	 · 之前的结果已截断
+Results changed. Run the original search again.	结果已更改。请重新运行原来的搜索。
+File changed. Run the original search again.	文件已更改。请重新运行原来的搜索。
+Quit NotepadRR	退出 NotepadRR
+Settings store unavailable	设置存储不可用
+Shortcut conflict. Clear the other assignment first.	快捷键冲突。请先清除另一处的设定。
+Shortcut already used by a macro	快捷键已被某个宏使用
+Could not save shortcut	无法保存快捷键
+Press a shortcut or Escape to cancel	按下快捷键，或按 Escape 取消
+Use Command, Control or F1–F24. Escape cancels.	请使用 Command、Control 或 F1–F24。按 Escape 取消。
+Click a name to set or replace its shortcuts. Add keeps the defaults.	点击名称可设置或替换快捷键。“添加”会保留默认快捷键。
+Add	添加
+Reset	重置
+Filter commands or shortcuts	筛选命令或快捷键
+Enable smart highlighting	启用智能高亮
+Highlight another view	同时高亮另一视图
+Highlight matching tags	高亮匹配的标签
+Highlight tag attributes	高亮标签属性
+Keyword	关键字
+Comment	注释
+String	字符串
+Number	数字
+Constant	常量
+Function	函数
+Type	类型
+Variable	变量
+Operator	运算符
+Property	属性
+Attribute	特性
+Tag	标签
+Punctuation	标点
+Label	标号
+Preprocessor	预处理器
+Heading	标题
+Foreground	前景色
+Background	背景色
+Bold	粗体
+Italic	斜体
+Underline	下划线
+Reset style	重置样式
+Reset all styles	重置所有样式
+Import theme XML…	导入主题 XML…
+Apply styles	应用样式
+Styles changed in another window. Reopen this dialog.	样式已在其他窗口中更改。请重新打开此对话框。
+Could not save styles.	无法保存样式。
+Styles saved.	样式已保存。
+Theme imported. Apply to replace saved styles.	主题已导入。点击“应用”将替换已保存的样式。
+Apply to restore built-in colors.	点击“应用”将恢复内置颜色。
+Enter six hex digits or leave blank.	请输入六位十六进制数字，或留空。
+Blank colors inherit the theme.	留空的颜色沿用主题设置。
+Invalid or unsupported style theme.	样式主题无效或不受支持。
+Choose a theme XML file up to 2 MiB.	请选择不超过 2 MiB 的主题 XML 文件。
+Show Symbol	显示符号
+Show Space and Tab	显示空格和制表符
+Show End of Line	显示行尾符
+Show Non-Printing Characters	显示非打印字符
+Show Control Characters & Unicode EOL	显示控制字符和 Unicode 行尾符
+Show All Characters	显示所有字符
+Show Indent Guide	显示缩进参考线
+Show Wrap Symbol	显示换行符号
+Function Parameters Previous Hint	上一个函数参数提示
+Function Parameters Next Hint	下一个函数参数提示
+Auto-Insert	自动插入
+HTML/XML close tag	HTML/XML 结束标签
+Built-in pairs follow the document language.	内置配对取决于文档语言。
+Matched pair	配对
+Apply pairs	应用配对
+Pairs applied.	配对已应用。
+Pairs changed in another window. Reopen this page.	配对已在其他窗口中更改。请重新打开此页面。
+Enter two visible characters per pair. Use a unique opener.	每个配对请输入两个可见字符。起始字符不能重复。
+Opener	起始字符
+Closer	结束字符
+File changed on disk	文件在磁盘上已更改
+File missing or inaccessible	文件缺失或无法访问
+Your edits are still here	编辑内容仍保留在这里
+Reload	重新载入
+Move to Other View	移到另一视图
+Rotate Views	旋转视图
+File Status	文件状态
+File Status Auto-Detection	自动检测文件状态
+Update unmodified files silently	静默更新未修改的文件
+Scroll to the last line after update	更新后滚动到最后一行
+Modified tabs keep your edits and show a warning.	已修改的标签页会保留编辑内容并显示警告。
+Open two tabs to move a document	打开两个标签页后才能移动文档
+Clone View requires an editable document	克隆视图需要可编辑的文档
+Find history	查找历史
+Replace history	替换历史
+Filter history	筛选历史
+Directory history	文件夹历史
+No history	无历史记录
+Swap Find with Replace	交换查找和替换内容
+Copy Find to Replace	将查找内容复制到替换栏
+Copy Replace to Find	将替换内容复制到查找栏
+Transfer search text	传送查找文本
+Two find buttons	两个查找按钮
+Replace and stop	替换后停留
+Opacity	不透明度
+Document Switcher	文档切换器
+Release Control to switch · Esc to cancel	松开 Control 切换 · 按 Esc 取消
+Align wrapped lines with indentation	换行后的内容按缩进对齐
+Automatic	自动
+Blink interval	闪烁间隔
+Caret Settings	光标设置
+Column	列
+Default language	默认语言
+Default settings	默认设置
+Enable scrolling beyond last line	允许滚动到最后一行之后
+Format (Line ending)	格式（行尾符）
+Macintosh (CR)	Macintosh (CR)
+Most recently used first	最近使用的优先
+Multi-line	多行
+No edge	无边线
+Plain Text	纯文本
+Preview documents on hover	悬停时预览文档
+Show switcher on Control-Tab	按 Control-Tab 显示切换器
+Single line	单行
+Steady	不闪烁
+Tab layout	标签页布局
+Unix (LF)	Unix (LF)
+Use default value	使用默认值
+Vertical	垂直
+Vertical Edge Settings	垂直边线设置
+Width	宽度
+Windows (CR LF)	Windows (CR LF)
+Relink Session…	重新关联会话…
+Relink Session	重新关联会话
+Load Session	载入会话
+Choose a new location for this folder	为此文件夹选择新位置
+Choose Folder…	选择文件夹…
+Rename	重命名
+Duplicate	复制一份
+Set shortcut	设置快捷键
+Change shortcut	更改快捷键
+Clear shortcut	清除快捷键
+Confirm delete	确认删除
+Delete	删除
+Save recording	保存录制内容
+Run last recording	运行上次录制
+Until end of file	直到文件末尾
+Prefix 1	前缀 1
+Prefix 2	前缀 2
+Extras 1	附加字符 1
+Extras 2	附加字符 2
+Suffix 1	后缀 1
+Suffix 2	后缀 2
+Range	范围
+Decimal separator	小数分隔符
+Dot	句点
+Comma	逗号
+Both	两者
+Numbers	数字
+Separate number tokens with spaces.	用空格分隔各个数字标记。
+Print	打印
+Print Settings…	打印设置…
+Export Selection as PDF…	将选中内容导出为 PDF…
+Print Selection…	打印选中内容…
+Page layout	页面布局
+Letter	Letter
+Portrait	纵向
+Landscape	横向
+Print line numbers	打印行号
+Margins (mm)	页边距 (mm)
+Top	上
+Bottom	下
+Left	左
+Right	右
+Center	居中
+Header	页眉
+Footer	页脚
+File name	文件名
+Full path	完整路径
+Date	日期
+Time	时间
+Page number	页码
+Page / total	页码/总页数
+Total pages	总页数
+Reset print settings	重置打印设置
+These settings also apply to PDF export.	这些设置也适用于 PDF 导出。
+Simple backup	简单备份
+Verbose backup	详细备份
+Simple keeps the previous version. Verbose keeps a dated copy on every save.	简单备份保留上一版本。详细备份在每次保存时都保留一份带日期的副本。
+Save and Save All use a private folder on this Mac.	“保存”和“全部保存”使用这台 Mac 上的私有文件夹。
+Open Containing Folder	打开所在文件夹
+Reveal in Finder	在访达中显示
+Open Folder in Finder	在访达中打开文件夹
+Show Backups for This File	显示此文件的备份
+Open as Workspace	作为工作区打开
+Reading file…	正在读取文件…
+Saving…	正在保存…
+Byte	字节
+Length	长度
+Ln	行
+Col	列
+Page Ln	页内行
+Page Col	页内列
+Sel	选中
+Summary	统计信息
+Go to line  ⌘G	转到行  ⌘G
+Allow editing this document	允许编辑此文档
+Wrap on	换行开
+Wrap off	换行关
+Classic Mac output or first line ending in the loaded text	经典 Mac 输出格式，或已载入文本中的第一个行尾符
+Select and Find Next	选择并查找下一个
+Select and Find Previous	选择并查找上一个
+Show one entry per matching line	每个匹配行只显示一条结果
+Fallback encoding	备用编码
+Select text or place the caret on a word	请选中文本，或将光标放在单词上
+Select one text range of 1–8192 bytes to find	请选中一段 1–8192 字节的文本进行查找
+Next Change	下一处修改
+Previous Change	上一处修改
+Clear Change History	清除修改历史
+Import shortcuts.xml…	导入 shortcuts.xml…
+Export shortcuts.xml…	导出 shortcuts.xml…
+Validate shortcuts.xml…	验证 shortcuts.xml…
+Default Directory	默认文件夹
+Multi-Instance & Date	多实例与日期
+Delimiter	分隔符
+Performance	性能
+Cloud & Link	云与链接
+Search Engine	搜索引擎
+MISC.	其他
+Context Menus	快捷菜单
+Edit Context Menus…	编辑快捷菜单…
+Search on Internet	在互联网上搜索
+Change Search Engine…	更改搜索引擎…
+Open in Default Viewer	用默认查看器打开
+Launch in Browser	在浏览器中打开
+Random Case	随机大小写
+Default Open/Save file Directory	打开/保存文件的默认文件夹
+Follow current document	跟随当前文档
+Remember last used directory	记住上次使用的文件夹
+Always use this folder	始终使用此文件夹
+Multi-instance settings	多实例设置
+Use the active window	使用活动窗口
+Open external files in a new window	在新窗口中打开外部文件
+Customize insert Date Time	自定义插入日期时间
+Time before date (short and long)	时间在日期之前（短格式和长格式）
+Set the custom format in Edit → Insert → Date Time (customized).	自定义格式可在“编辑”→“插入”→“日期时间（自定义）”中设置。
+Word character list	单词字符列表
+Additional word characters	附加的单词字符
+Delimiter selection (⌥ double-click)	分隔符间选择（⌥ 双击）
+Allow on several lines	允许跨多行
+Large File Restriction	大文件限制
+Disable syntax, completion and smart highlighting	停用语法高亮、补全和智能高亮
+Large file size (1–2046 MiB)	大文件阈值 (1–2046 MiB)
+Paged files always use plain text.	分页文件始终使用纯文本。
+Settings on cloud	云端设置
+No Cloud	不使用云
+Choose a synced folder	选择同步文件夹
+An existing settings file will be loaded. Documents and local paths stay on this Mac.	如有现有设置文件，将会载入。文档和本地路径仍保留在这台 Mac 上。
+Clickable Link Settings	可点击链接设置
+⌘ click to open HTTP and HTTPS links	按住 ⌘ 点击打开 HTTP 和 HTTPS 链接
+Custom HTTPS search URL	自定义 HTTPS 搜索 URL
+Custom engine active	正在使用自定义搜索引擎
+Private local backup folder	本地私有备份文件夹
+Use default folder	使用默认文件夹
+Enable Save All confirmation	全部保存前确认
+Updater proxy	更新程序代理
+HTTP proxy (host:port)	HTTP 代理（主机:端口）
+Use system settings	使用系统设置
+Using system settings	正在使用系统设置
+Custom proxy active	正在使用自定义代理
+Tab menu	标签页菜单
+Editor menu	编辑器菜单
+Reset tab menu	重置标签页菜单
+Reset editor menu	重置编辑器菜单
+Save all modified documents?	保存所有已修改的文档？
+documents	个文档
+Applied	已应用
+Enter one character on each side.	请在两侧各输入一个字符。
+Enter 1 to 2046 MiB.	请输入 1 到 2046 MiB。
+Use an HTTPS search URL with one $(CURRENT_WORD) in the query	请使用查询部分含一个 $(CURRENT_WORD) 的 HTTPS 搜索 URL
+Update failed. Check Preferences → MISC. → Updater proxy.	更新失败。请检查“偏好设置”→“其他”→“更新程序代理”。
+Skip this folder	跳过此文件夹
+Next results	下一组结果
+Copy all results	复制所有结果
+Delete from results	从结果中删除
+Collapse all	全部折叠
+Expand all	全部展开
+Paste Binary as Hex	将二进制粘贴为十六进制
+Color Options	颜色选项
+WYSIWYG	所见即所得
+Invert	反色
+Black on white	白底黑字
+No background color	无背景色
+Print formfeed as page break	将换页符打印为分页
+Enable virtual space	启用虚拟空格
+Apply custom text	应用自定义文本
+Custom text	自定义文本
+Custom	自定义
+Import language TSV…	导入语言 TSV…
+Language file imported	语言文件已导入
+Invalid language row	语言文件中有无效行
+Language file exceeds 256 KiB	语言文件超过 256 KiB
+No translations found	未找到翻译
+Choose a regular file	请选择普通文件
+Restart before importing more languages	导入更多语言前请重新启动
+Select the entire data URL to copy or cut the original bytes	请选中整个数据 URL，以复制或剪切原始字节
+Select a complete binary data URL	请选中完整的二进制数据 URL
+Pasted binary as hex · select it and use Copy Hex as Binary to restore bytes	已将二进制粘贴为十六进制 · 选中后使用“将十六进制复制为二进制”可还原字节
+Clipboard write failed. Text left unchanged.	写入剪贴板失败。文本未更改。
+Select up to 16 MiB	最多选中 16 MiB
+Select one range up to 16 MiB. Cutting requires an editable document.	请选中一段不超过 16 MiB 的内容。剪切需要可编辑的文档。
+Clipboard format unavailable or larger than 16 MiB	剪贴板格式不可用或超过 16 MiB
+Pasted clipboard source	已粘贴剪贴板源内容
+Select only hexadecimal pairs and whitespace	请只选中十六进制数字对和空白字符
+Select complete hexadecimal byte pairs	请选中完整的十六进制字节对
+Import completion API XML…	导入补全 API XML…
+Import Function List XML…	导入函数列表 XML…
+Reset language imports…	重置导入的语言定义…
+Language definitions updated	语言定义已更新
+Language definitions unchanged	语言定义未更改
+Language definitions unavailable	语言定义不可用
+User Defined Language	用户自定义语言
+Language name	语言名称
+Extensions	扩展名
+Keywords	关键字
+Line comment	行注释
+Block start	块开始
+Block end	块结束
+Function keyword	函数关键字
+Create new…	新建…
+Save language	保存语言
+Import XML…	导入 XML…
+Export XML…	导出 XML…
+Enable advanced rules	启用高级规则
+Keywords Lists	关键字列表
+Comment & Number	注释与数字
+Folding	折叠
+Delimiters	分隔符
+Styles & Nesting	样式与嵌套
+Separate words with spaces. Custom extensions override built-in detection.	用空格分隔单词。自定义扩展名优先于内置检测。
+Use double quotes for multiline phrases and single quotes for one line.	多行短语用双引号，单行短语用单引号。
+Separate alternatives with spaces. Pair matches open and close lists by position. Use EOL for end of line.	用空格分隔备选项。“配对”按位置匹配开始和结束列表。用 EOL 表示行尾。
+Allow inside this region	允许在此区域内
+Prefix	前缀
+Operators 1	运算符 1
+Operators 2	运算符 2
+Line start	行注释开始
+Continuation	续行
+Line end	行注释结束
+Fold comments	折叠注释
+Compact folds	紧凑折叠
+Middle	中间
+Pair	配对
+Escape	转义
+Inherit font	继承字体
+DEFAULT	默认
+COMMENTS	注释
+LINE COMMENTS	行注释
+NUMBERS	数字
+OPERATORS	运算符
+FOLDER IN CODE1	代码折叠 1
+FOLDER IN CODE2	代码折叠 2
+FOLDER IN COMMENT	注释折叠
+KEYWORDS1	关键字 1
+DELIMITERS1	分隔符 1
+KEYWORDS2	关键字 2
+DELIMITERS2	分隔符 2
+KEYWORDS3	关键字 3
+DELIMITERS3	分隔符 3
+KEYWORDS4	关键字 4
+DELIMITERS4	分隔符 4
+KEYWORDS5	关键字 5
+DELIMITERS5	分隔符 5
+KEYWORDS6	关键字 6
+DELIMITERS6	分隔符 6
+KEYWORDS7	关键字 7
+DELIMITERS7	分隔符 7
+KEYWORDS8	关键字 8
+DELIMITERS8	分隔符 8
+Choose a folder	选择文件夹
+Copy Selected Line(s)	复制选中的行
+Copy Selected Pathname(s)	复制选中的路径
+Open Selected Pathname(s)	打开选中的路径
+Clear all results	清除所有结果
+Purge for every search	每次搜索前清除旧结果
+Word wrap long lines in results	结果中的长行自动换行
+Prefer disk over open documents in this window	优先搜索磁盘内容，而非此窗口中打开的文档
+Results exceed 16 MiB. Select fewer lines.	结果超过 16 MiB。请减少选中的行。
+Copying results…	正在复制结果…
+Results copied	结果已复制
+No file paths in this selection	选中内容中没有文件路径
+Cannot represent this path as text	此路径无法表示为文本
+File paths copied	文件路径已复制
+Open selected files?	打开选中的文件？
+Macros require an editable tab and one cursor	宏需要可编辑的标签页和单个光标
+Macro clipboard limit is 1 MiB	宏的剪贴板上限为 1 MiB
+Select clipboard text up to 1 MiB	请选择不超过 1 MiB 的剪贴板文本
+Macro cancelled. No changes made.	宏已取消。未做任何更改。
+Check the tab or view. Switching requires a fixed repeat count and separate documents.	请检查标签页或视图。切换需要固定的重复次数和不同的文档。
+No match, missing bookmark, incompatible selection or playback limit reached. No changes made.	无匹配项、缺少书签、选中内容不兼容或已达到回放上限。未做任何更改。
+Running macro…	正在运行宏…
+Macro cancelled because the document or selection changed	文档或选中内容已更改，宏已取消
+Macro must consume text and fit to the end within limits. No changes made.	宏每次运行都必须向前处理文本，并在限制内到达末尾。未做任何更改。
+No bookmarks in this tab	此标签页中没有书签
+Recording editor actions	正在录制编辑器操作
+Change pages to edit other ranges. Save writes them together.	切换页面可编辑其他范围。“保存”会一并写入。
+Save pending edits before copying a line across ranges	复制跨范围的行之前，请先保存待处理的编辑
+Save before jumping to a disk position	跳转到磁盘位置前请先保存
+Save edited ranges before searching all pages	搜索所有页之前，请先保存已编辑的范围
+The edited window exceeds 4 MiB	编辑的区段超过 4 MiB
+Pending edit limit reached. Save before changing ranges.	已达到待保存编辑的上限。切换范围前请先保存。
+File changed on disk. Your edits have been kept.	文件在磁盘上已更改。编辑内容已保留。
+Maximum interval during continuous editing	连续编辑时的最长间隔
+Use the first line as the tab title for untitled documents	用首行作为未命名文档的标签页标题
+Apply restrictions at this size	达到此大小时应用限制
+Disable syntax highlighting	停用语法高亮
+Disable completion and automatic pairs	停用补全和自动配对
+Disable smart highlighting and tag matching	停用智能高亮和标签匹配
+Activate	激活
+Add a folder…	添加文件夹…
+Backup folder unavailable	备份文件夹不可用
+Bookmarks cleared	书签已清除
+Bookmarks require an editable document	书签需要可编辑的文档
+Change history cleared	修改历史已清除
+Choose Edit → Modify File Path to link this file on Mac	选择“编辑”→“修改文件路径”，在 Mac 上关联此文件
+Choose a name of 1–512 bytes	请使用 1–512 字节的名称
+Choose an editable document	请选择可编辑的文档
+Cleared marked text	已清除文本标记
+Close Document List	关闭文档列表
+Close Document Map	关闭文档结构图
+Close dialog	关闭对话框
+Close folder panel	关闭文件夹面板
+Close function list	关闭函数列表
+Close project panel	关闭项目面板
+Close tab	关闭标签页
+Close the workspace XML tab before saving or choose Save As	保存前请关闭工作区 XML 标签页，或选择“另存为”
+Column Editor requires an editable document	列编辑器需要可编辑的文档
+Comparison requires two editable tabs	比较需要两个可编辑的标签页
+Confirm name	确认名称
+Could not open another window · tabs restored here	无法打开新窗口 · 标签页已在此处恢复
+Could not read custom shortcuts	无法读取自定义快捷键
+Could not read settings · using defaults	无法读取设置 · 正在使用默认值
+Could not read syntax styles	无法读取语法样式
+Current file is outside the workspace	当前文件不在工作区内
+Date and time inserted	已插入日期和时间
+Document or bookmarks changed. Try again.	文档或书签已更改。请重试。
+Document or selection changed. Insert the date again.	文档或选中内容已更改。请重新插入日期。
+Document or selection changed. Try again.	文档或选中内容已更改。请重试。
+Edit large file	编辑大文件
+Enter a Unicode code point, such as U+1F980 or 129408	请输入 Unicode 码位，例如 U+1F980 或 129408
+Enter a count from 1 to 10,000	请输入 1 到 10,000 之间的次数
+Enter a positive line number	请输入正整数行号
+Enter a valid UTF-8 byte offset outside a CRLF pair	请输入有效的 UTF-8 字节偏移量，且不能位于 CRLF 中间
+File changed. Search the open tab again.	文件已更改。请重新搜索打开的标签页。
+File is hidden or unavailable in this folder	文件已隐藏或不在此文件夹中
+Filter symbols	筛选符号
+Finding occurrences…	正在查找匹配项…
+Finish file operations and close Compare before moving a tab	移动标签页前，请先完成文件操作并关闭比较
+Finish file operations and close Compare before replacing	替换前，请先完成文件操作并关闭比较
+Finish file operations and close Compare first	请先完成文件操作并关闭比较
+Go to page	转到页
+I'm going nowhere	哪儿也不去
+Invalid date and time format	日期和时间格式无效
+Language, extension or file name	语言、扩展名或文件名
+Line outside the file	行号超出文件范围
+Loading session…	正在载入会话…
+Local profile unavailable. Reopen this panel after startup.	本地配置不可用。请在启动完成后重新打开此面板。
+Macro cleared	宏已清除
+Macro list changed in another window	宏列表已在其他窗口中更改
+Macro name	宏名称
+Macro stopped. Edit or recording too large.	宏已停止。编辑或录制内容过大。
+Macro stopped. Recording too large.	宏已停止。录制内容过大。
+Macros are being updated in another window	正在其他窗口中更新宏
+Move cancelled because the document changed	文档已更改，移动已取消
+Moved to Trash	已移到废纸篓
+Moved to Trash · new edits kept in this tab	已移到废纸篓 · 新的编辑保留在此标签页中
+No changes to save	没有需要保存的更改
+No closed files to reopen	没有可重新打开的已关闭文件
+No matching language	没有匹配的语言
+No matching tabs to close	没有符合条件的标签页可关闭
+No other match for this selection	选中内容没有其他匹配项
+No styled text to copy	没有带样式的文本可复制
+No text with this style	没有使用此样式的文本
+Number of repetitions	重复次数
+Open	打开
+Open Folder as Workspace	打开文件夹作为工作区
+Open two tabs to compare	打开两个标签页后才能比较
+Opening editable buffer…	正在打开可编辑缓冲区…
+PDF exported	PDF 已导出
+Paged files are read-only	分页文件为只读
+Preparing document…	正在准备文档…
+Press an unused Command or Control combination, or Escape	请按未使用的 Command 或 Control 组合键，或按 Escape
+Printing and PDF export require an editable document	打印和导出 PDF 需要可编辑的文档
+Project or folder name	项目或文件夹名称
+Record a macro first	请先录制宏
+Record and stop a macro first	请先录制宏并停止录制
+Recovered an earlier checkpoint	已恢复到较早的恢复点
+Reload cancelled because the tab changed	标签页已更改，重新载入已取消
+Remove this definition from every tab?	从所有标签页中移除此定义？
+Result changed. Run the search again.	结果已更改。请重新搜索。
+Result moved or outside the current page	结果已移动或不在当前页内
+Review the imported language and save it to enable its rules.	请检查导入的语言，保存后规则才会生效。
+Save a copy or discard your edits before reloading	重新载入前，请保存副本或放弃编辑
+Save a document before copying its path	复制路径前请先保存文档
+Save cancelled	保存已取消
+Save changes and finish file operations before monitoring	监视前，请保存更改并完成文件操作
+Save edits, unlock the tab and finish file operations first	请先保存编辑、解锁标签页并完成文件操作
+Save this document first	请先保存此文档
+Save this tab before monitoring	监视前请先保存此标签页
+Save this tab first	请先保存此标签页
+Select an editable document to insert text	请选择可编辑的文档以插入文本
+Select text first	请先选中文本
+Select text or place the caret in a word	请选中文本，或将光标放在单词中
+Select text to print or export	请选中要打印或导出的文本
+Selection changed. Try again.	选中内容已更改。请重试。
+Session cancelled during replacement	会话在替换过程中被取消
+Settings apply to this window only	设置仅适用于此窗口
+Show all recent files	显示所有最近文件
+Skipped invalid or conflicting shortcuts	已跳过无效或冲突的快捷键
+Sort Tabs	标签页排序
+Stop monitoring and finish file operations before changing modes	切换模式前，请停止监视并完成文件操作
+Stop monitoring before renaming	重命名前请停止监视
+Stopped because the document changed during save	保存过程中文档已更改，操作已停止
+Syntax highlighting requires an editable tab and the syntax build	语法高亮需要可编辑的标签页和含语法支持的版本
+Tabs changed. Compare again.	标签页已更改。请重新比较。
+Text styles require a fully loaded document	文本样式需要完全载入的文档
+The active document is read-only	活动文档为只读
+The document changed. Reopen Column Editor to update its selection.	文档已更改。请重新打开列编辑器以更新选中范围。
+The tab changed while opening the editable buffer	打开可编辑缓冲区时标签页已更改
+This document is read-only	此文档为只读
+This tab has no file on disk	此标签页在磁盘上没有对应文件
+Tree limit reached · collapse folders	已达到目录树上限 · 请折叠文件夹
+U+1F980 or 129408	U+1F980 或 129408
+Unlock this tab before renaming	重命名前请解锁此标签页
+Unlock this tab before saving, or use Save a Copy As	保存前请解锁此标签页，或使用“副本另存为”
+Use Find All or Replace All in a selection	请在选中范围内使用“全部查找”或“全部替换”
+Use Find All to search all pages	使用“全部查找”可搜索所有页
+Use Save to write the edited range to the original file	使用“保存”将编辑的范围写入原文件
+Use an editable document after file operations finish	请在文件操作完成后使用可编辑的文档
+Use an editable document to redact text	遮盖文本需要可编辑的文档
+Use an editable tab after file operations finish	请在文件操作完成后使用可编辑的标签页
+Use one selection in an editable document	请在可编辑的文档中只保留一处选中内容
+Wait for file operations to finish	请等待文件操作完成
+Wait for replacement to finish	请等待替换完成
+Wait for saving to finish	请等待保存完成
+Wait for session restore to finish	请等待会话恢复完成
+Wait for settings to load	请等待设置载入
+Wait for settings to load and stop macro recording first	请先等待设置载入并停止录制宏
+Wait for startup or replacement to finish	请等待启动或替换完成
+Wait for the current page	请等待当前页载入
+Windows	窗口
+Workspace limit reached	已达到工作区上限
+Workspace ready	工作区已就绪
+Name:	名称：
+times	次
+Path	路径
+Modified (UTC)	修改时间 (UTC)
+Close Tabs	关闭标签页
+Go To…	转到…
+You are here:	当前位置：
+You want to go to:	目标位置：
+You can’t go further than:	最远可到：
+Line number	行号
+Byte offset	字节偏移量
+Paged file	分页文件
+Scanned on demand	按需扫描
+No recent files	无最近文件
+Recent files	最近文件
+selected	个已选择
+open	个已打开
+projects	个项目
+Enter a page from 1 to {}	请输入 1 到 {} 之间的页码
+Enter a byte offset from 0 to {}	请输入 0 到 {} 之间的字节偏移量
+Enter a line from 1 to {}	请输入 1 到 {} 之间的行号
+Collapse	折叠
+Expand	展开
+First	首页
+Last	末页
+Tail	跟踪末尾
+Editing range	正在编辑范围
+Edit range	编辑范围
+other unsaved ranges	个其他未保存的范围
+pages	页
+Expand all folders	展开所有文件夹
+Collapse all folders	折叠所有文件夹
+Looking for line {}…	正在查找第 {} 行…
+Large-file editing is enabled	大文件编辑已启用
+Save All finished. New changes remain unsaved	全部保存已完成。新的更改仍未保存
+All changes saved	所有更改已保存
+The file changed on disk. Reload before editing.	文件在磁盘上已更改。编辑前请重新载入。
+Search cancelled	搜索已取消
+This pattern needs the whole file (limit 64 MiB) or a line exceeds the 8 MiB scan window. Use a bounded pattern or search the current page.	此表达式需要读取整个文件（上限 64 MiB），或有一行超过 8 MiB 的扫描窗口。请使用有长度限制的表达式，或在当前页中搜索。
+Ext.	扩展名
+Locate current file	定位当前文件
+Add to	添加到
+New search	新建搜索
+Open files	打开的文件
+Saved	已保存
+Restoring session…	正在恢复会话…
+Recovery off	恢复已关闭
+Checkpoint pending…	等待创建恢复点…
+Local recovery on	本地恢复已开启
+Recovery unavailable	恢复不可用
+Recovery failed	恢复失败
+Restored {} unsaved tab(s)	已恢复 {} 个未保存的标签页
+Could not reopen {} file(s)	无法重新打开 {} 个文件
+Loaded {} session files	已载入 {} 个会话文件
+Turn on local recovery?	开启本地恢复？
+Turn off local recovery?	关闭本地恢复？
+Unsaved tabs will be stored as plain text in your private application support folder.	未保存的标签页将以纯文本形式存储在应用的私有支持文件夹中。
+This removes the current and previous checkpoints. Open documents stay in the editor.	这将删除当前和上一个恢复点。打开的文档仍保留在编辑器中。
+Save references to files on disk?	保存对磁盘文件的引用？
+This session excludes untitled tabs and unsaved edits. Your open documents stay unchanged.	此会话不包含未命名标签页和未保存的编辑。打开的文档不会改变。
+Continue	继续
+Save Session	保存会话
+Save changes before closing?	关闭前保存更改？
+Discard	放弃更改
+Discard unsaved changes and quit?	放弃未保存的更改并退出？
+Recovery is off or unavailable. Save your changes before quitting.	恢复已关闭或不可用。退出前请保存更改。
+Quit cancelled. Review changes in all windows and try again.	退出已取消。请检查所有窗口中的更改，然后重试。
+Discard and Quit	放弃更改并退出
+Discard changes in this window?	放弃此窗口中的更改？
+Unsaved documents and projects in this window will be removed from recovery.	此窗口中未保存的文档和项目将从恢复数据中移除。
+Discard and Close	放弃更改并关闭
+Welcome	欢迎
+Move tab to window	将标签页移到窗口
+Session saved	会话已保存
+Could not save session	无法保存会话
+Desktop preferences reset	桌面偏好设置已重置
+Local copy unavailable	本地副本不可用
+Using local settings	正在使用本地设置
+Language file unavailable	语言文件不可用
+Macro completed · {} run	宏已完成 · 运行 {} 次
+Macro completed · {} runs	宏已完成 · 运行 {} 次
+Macro saved	宏已保存
+Macro removed	宏已移除
+Macro renamed	宏已重命名
+Macro duplicated	已复制宏
+Shortcut saved	快捷键已保存
+Shortcut cleared	快捷键已清除
+Working…	正在处理…
+Save the document first	请先保存文档
+Save your changes before opening another application	打开其他应用前请先保存更改
+Invalid file name	文件名无效
+Opened in another application	已在其他应用中打开
+Browser not installed	未安装该浏览器
+No default viewer for this file	此文件没有默认查看器
+NotepadRR is the default viewer for this file	NotepadRR 是此文件的默认查看器
+Could not open this file in another application	无法在其他应用中打开此文件
+Select a word or up to 4096 bytes of text	请选中一个单词或不超过 4096 字节的文本
+Could not save preferences	无法保存偏好设置
+Settings storage unavailable	设置存储不可用
+Could not save settings	无法保存设置
+Cloud settings unavailable	云端设置不可用
+Folder unavailable	文件夹不可用
+Preferences reset	偏好设置已重置
+Choose	选择
+Unmapped or merged	未映射或已合并
+Menu	菜单
+Show in File Manager	在文件管理器中显示
+Open Folder in File Manager	在文件管理器中打开文件夹
+Show Backups in File Manager	在文件管理器中显示备份
+Applies to Save and Save All. Copies stay on this computer until you delete them.	适用于“保存”和“全部保存”。副本会保留在这台电脑上，直到手动删除。
+Save and Save All use a private folder on this computer.	“保存”和“全部保存”使用这台电脑上的私有文件夹。
+An existing settings file will be loaded. Documents and local paths stay on this computer.	如有现有设置文件，将会载入。文档和本地路径仍保留在这台电脑上。
+A newer release is missing its Linux package or checksum. Try again later.	新版本缺少 Linux 软件包或校验和。请稍后再试。
+Choose Edit → Modify File Path to link this file on this computer	选择“编辑”→“修改文件路径”，在这台电脑上关联此文件
+Delimiter selection (Ctrl+double-click)	分隔符间选择（Ctrl+双击）
+Ctrl+click to open HTTP and HTTPS links	按住 Ctrl 点击打开 HTTP 和 HTTPS 链接
+Ctrl+Space shows suggestions on demand.	按 Ctrl+空格键可随时显示建议。
+Show switcher on Ctrl+Tab	按 Ctrl+Tab 显示切换器
+Release Ctrl to switch · Esc to cancel	松开 Ctrl 切换 · 按 Esc 取消
+Not available here. Right-click the title bar for the window menu.	此处不可用。右键点击标题栏可打开窗口菜单。
+Maximize	最大化
+Restore	还原
+Full Screen	全屏
+Use Ctrl, Super or F1–F24. Escape cancels.	请使用 Ctrl、Super 或 F1–F24。按 Escape 取消。
+Rename File	重命名文件
+The file stays in its current folder. Unsaved edits stay in this tab.	文件仍在当前文件夹中。未保存的编辑保留在此标签页中。
+New filename	新文件名
+Insert Date and Time	插入日期和时间
+Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	请使用日期格式，例如 yyyy-MM-dd HH:mm:ss。原样输出的文字请放在单引号内。
+Date and time format	日期和时间格式
+Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	文件类型由哪个应用打开取决于桌面环境。请在桌面设置中选择 NotepadRR，或在文件管理器中右键点击文件并选择“打开方式”。
+File changed. Nothing moved.	文件已更改。未移动任何内容。
+Could not move this file to the Trash	无法将此文件移到废纸篓
+Open dialog unavailable	“打开”对话框不可用
+Quit {}	退出 {}
+NotepadRR {0} is available. You have {1}.	NotepadRR {0} 现已推出。当前版本为 {1}。
+NotepadRR {} is up to date.	NotepadRR {} 已是最新版本。
+No public release found on GitHub. You have {}.	在 GitHub 上未找到公开发布版本。当前版本为 {}。
+1 position	1 个位置
+{} positions	{} 个位置
+Enabled. Right-click a folder background for New File or a text file for Open with {}.	已启用。右键点击文件夹空白处可新建文件，右键点击文本文件可用 {} 打开。
+Off. In Login Items & Extensions, find {} (nrr) under By App. Click ⓘ and enable File Provider (Finder on earlier macOS versions).	已关闭。在“登录项与扩展”的“按 App”下找到 {} (nrr)，点击 ⓘ 并启用“文件提供程序”（较早的 macOS 版本中为“访达”）。
+Loaded page only	仅已载入的页
+Full file path	完整文件路径
+Created	创建时间
+Modified	修改时间
+Bytes on disk	磁盘上的字节数
+Document	文档
+Scope	范围
+Characters without line endings	字符数（不含行尾符）
+Words	单词数
+Document length (UTF-8 bytes)	文档长度（UTF-8 字节）
+Selected characters	选中的字符数
+Selected UTF-8 bytes	选中的 UTF-8 字节数
+Selection ranges	选中范围数
+Search “{}”	搜索“{}”
+{0} hits in {1} files	{1} 个文件中有 {0} 处匹配
+limit reached	已达上限
+An independent project bringing the Notepad++ experience to macOS in Rust.	一个用 Rust 将 Notepad++ 体验带到 macOS 的独立项目。
+An independent project bringing the Notepad++ experience to Linux in Rust.	一个用 Rust 将 Notepad++ 体验带到 Linux 的独立项目。
+Version	版本
+Debug Info	调试信息
+All lines are already bookmarked	所有行都已添加书签
+Copy some text before replacing bookmarked lines	替换书签行前请先复制一些文本
+Inverting would exceed 10,000 bookmarks	反转后将超过 10,000 个书签
+No bookmarked lines in this tab	此标签页中没有书签行
+Over 10,000 bookmarks. Clear bookmarks or narrow your search.	书签超过 10,000 个。请清除书签或缩小搜索范围。
+Replacement exceeds 16 MiB. Copy less text or use fewer bookmarks.	替换内容超过 16 MiB。请减少复制的文本或书签数量。
+Column edited at 1 position	已在 1 个位置进行列编辑
+Enter the text to insert.	请输入要插入的文本。
+Choose an XML file up to 4 MiB	请选择不超过 4 MiB 的 XML 文件
+Import Function List XML	导入函数列表 XML
+Import completion API XML	导入补全 API XML
+Remove imported API and Function List?	移除导入的 API 和函数列表？
+Copy Full File Path	复制完整文件路径
+Selection changed	选中内容已更改
+Selection found	已找到选中内容
+Selection found · wrapped	已找到选中内容 · 已循环
+Classic Mac output disabled	经典 Mac 输出已停用
+Save to write classic Mac CR line endings	保存后将写入经典 Mac 的 CR 行尾符
+Another tab already uses this path.	另一个标签页已在使用此路径。
+Could not lay out the document	无法对文档进行排版
+Could not open the print panel.	无法打开打印面板。
+Could not start printing. Check the default printer.	无法开始打印。请检查默认打印机。
+Document output failed	文档输出失败
+Editing enabled	编辑已启用
+File changed or protected. Nothing moved.	文件已更改或受保护。未移动任何内容。
+Move this file to the Trash?	将此文件移到废纸篓？
+Move to Trash	移到废纸篓
+No backups for this file yet	此文件还没有备份
+Printing cancelled because the active document changed.	活动文档已更改，打印已取消。
+Rename failed	重命名失败
+Save dialog unavailable	“保存”对话框不可用
+Cancelled	已取消
+Choose an absolute directory path	请选择绝对路径的文件夹
+Enter decimal code points in order, from 0 to 1114111.	请按顺序输入 0 到 1114111 之间的十进制码位。
+Match found	已找到匹配项
+No character in range	范围内没有字符
+Wrapped to the bottom	已从末尾继续查找
+Wrapped to the top	已从开头继续查找
+Cancelled · no documents changed	已取消 · 未更改任何文档
+Cancelled · nothing written	已取消 · 未写入任何内容
+Documents changed. Try again.	文档已更改。请重试。
+Open files changed. Try again.	打开的文件已更改。请重试。
+Over 64 MiB of output. Narrow your search.	输出超过 64 MiB。请缩小搜索范围。
+Replace and save files on disk?	替换并保存磁盘上的文件？
+Replace in opened documents?	在打开的文档中替换？
+Use Undo in each tab to revert. Files will stay unsaved.	可在每个标签页中使用“撤销”还原。文件将保持未保存状态。
+Changes on disk cannot be undone in the editor.	磁盘上的更改无法在编辑器中撤销。
+Document changed. Try again.	文档已更改。请重试。
+Over 50,000 highlights. Clear this style or narrow your search.	高亮超过 50,000 处。请清除此样式或缩小搜索范围。
+Could not install nrr	无法安装 nrr
+Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	将在 ~/.local/bin 中创建指向此 NotepadRR 副本的链接。Shell 设置和现有命令不会改变。
+Install	安装
+Install the nrr command?	安装 nrr 命令？
+nrr installed	nrr 已安装
+Copy file name	复制文件名
+Copy path	复制路径
+Remove All	全部移除
+unavailable	不可用
+Redact up to 16 MiB at a time	每次最多遮盖 16 MiB
+Select text to redact	请选中要遮盖的文本
+Select up to 10,000 separate ranges	最多选中 10,000 个独立范围
+Macros are stored locally in plain text, including inserted text and search terms.	宏以纯文本形式存储在本地，包括插入的文本和搜索内容。
+Use Record, edit or search, then Stop to save a new macro.	点击“录制”，进行编辑或搜索，然后点击“停止”即可保存新宏。
+Select a smaller area for the column edit.	请为列编辑选择较小的区域。
+Select two or more lines first.	请先选中两行或更多行。
+Select up to 5,000 insertion points.	最多选择 5,000 个插入点。
+Select up to 5,000 lines for the column edit.	列编辑最多选中 5,000 行。
+Select up to 5,000 lines.	最多选中 5,000 行。
+The column edit exceeds 32 MiB. Select a smaller area.	列编辑超过 32 MiB。请选择较小的区域。
+Log rotated	日志已轮转
+Log truncated	日志已截断
+Log updated	日志已更新
+Monitoring	正在监视
+Pause	暂停
+Paused	已暂停
+Resume	继续
+First 2,000 symbols	前 2,000 个符号
+No matching symbols	没有匹配的符号
+No symbols found	未找到符号
+Indexing…	正在建立索引…
+Available for editable files up to 2 MiB.	适用于不超过 2 MiB 的可编辑文件。
+{} symbols	{} 个符号
+Dec	十进
+Hex	十六
+Comparing…	正在比较…
+Comparison is limited to 2 MiB and 50,000 lines per tab.	每个标签页的比较上限为 2 MiB 和 50,000 行。
+Comparison is limited to 2 MiB per tab.	每个标签页的比较上限为 2 MiB。
+Document text	文档文本
+Other document	另一文档
+No text differences	文本没有差异
+Cancel to save the workspace first. Files on disk stay in place.	如需先保存工作区，请取消。磁盘上的文件保持原位。
+Choose File…	选择文件…
+Discard changes to this workspace?	放弃对此工作区的更改？
+Nested items will also leave the project. Files on disk stay in place.	其中包含的条目也会从项目中移除。磁盘上的文件保持原位。
+Remove this item from the workspace?	从工作区中移除此项？
+Workspace	工作区
+Workspace save dialog unavailable	工作区保存对话框不可用
+Add Files from Directory…	从文件夹添加文件…
+Add Files…	添加文件…
+Add Folder	添加文件夹
+Add New Project	添加新项目
+Import Folder Contents	导入文件夹内容
+Modify File Path…	修改文件路径…
+Move Down	下移
+Move Up	上移
+New Workspace	新建工作区
+Open Workspace…	打开工作区…
+Reload Workspace	重新载入工作区
+Cannot use shortcuts.xml	无法使用 shortcuts.xml
+Export shortcuts.xml	导出 shortcuts.xml
+Validate shortcuts.xml	验证 shortcuts.xml
+Review shortcuts.xml	检查 shortcuts.xml
+Import	导入
+Settings changed. Review again.	设置已更改。请重新检查。
+No additional occurrence to undo	没有可撤销的附加匹配项
+No matching occurrences	没有匹配项
+Select up to 5,000 occurrences	最多选择 5,000 个匹配项
+Choose a UDL file under 1 MiB.	请选择小于 1 MiB 的 UDL 文件。
+Definition removed	定义已移除
+Enter both block comment markers.	请输入块注释的开始和结束标记。
+Ignore case	忽略大小写
+Use a language name of 1–48 characters.	请使用 1–48 个字符的语言名称。
+Use a single token per marker, up to 40 bytes.	每个标记只能使用一个词，最多 40 字节。
+Use at most 2,048 keywords and 32 KiB.	最多使用 2,048 个关键字和 32 KiB。
+Window level unavailable	窗口层级不可用
+✓ Ignore case	✓ 忽略大小写
+Matches: {}	匹配项：{}
+Match on line {}	第 {} 行有匹配项
+Matches marked: {}	已标记的匹配项：{}
+Matches marked: {0} · Bookmarked lines: {1}	已标记的匹配项：{0} · 带书签的行：{1}
+Matches styled: {}	已应用样式的匹配项：{}
+Copied {} bytes	已复制 {} 字节
+Bookmark on line {}	第 {} 行的书签
+Recorded {} steps	已录制 {} 个步骤
+Column edited at {} positions	已在 {} 个位置进行列编辑
+Bookmarks inverted · {}	书签已反转 · {}
+Relink the missing project file	请重新关联缺失的项目文件
+Copy saved to {}	副本已保存到 {}
+Renamed to {}	已重命名为 {}
+Could not save {}	无法保存 {}
+Saved {}	已保存 {}
+Reloaded as {}	已按 {} 重新载入
+Save to write {}	保存后将以 {} 写入
+Normal	普通
+Read only · editing locked	只读 · 编辑已锁定
+Opening…	正在打开…
+Choose File	选择文件
+Add to Project	添加到项目
+Open Workspace	打开工作区
+Search Here	在此处查找
+Document, selection or marks changed. Try again.	文档、选中内容或标记已更改。请重试。
+Place the cursor in the document.	请将光标置于文档中。
+No more matching occurrences	没有更多匹配项
+Place the caret beside a matching brace	请将光标置于成对括号旁
+Import UDL XML	导入 UDL XML
+Choose shortcuts.xml	选择 shortcuts.xml
+Phrase not found	未找到文本
+Search failed	查找失败
+Run and Save Macros	运行和保存宏
+Language exported.	语言已导出。
+Strike	删除线
+Panel {}:	面板 {}：

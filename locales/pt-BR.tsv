@@ -1,0 +1,1484 @@
+. matches newline	. corresponde a nova linha
+1st Style	1º estilo
+2nd Style	2º estilo
+3rd Style	3º estilo
+4th Style	4º estilo
+5th Style	5º estilo
+Add Block Comment	Adicionar comentário de bloco
+Add Column Cursors	Adicionar cursores em coluna
+Add Line Comment	Adicionar comentário de linha
+Add files or folders on the left. Check the panels to include on the right.	Adicione arquivos ou pastas à esquerda. Marque à direita os painéis a incluir.
+Add files or folders…	Adicionar arquivos ou pastas…
+Advanced Find…	Localização avançada…
+Advanced find  ⇧⌘F	Localização avançada  ⇧⌘F
+All Styles	Todos os estilos
+Always	Sempre
+Appearance	Aparência
+Applies to Save and Save All. Copies stay on this Mac until you delete them.	Vale para Salvar e Salvar tudo. As cópias ficam neste Mac até você excluí-las.
+Apply	Aplicar
+Ascending Ignoring Case	Crescente, ignorando maiúsculas
+Auto-Completion	Preenchimento automático
+Auto-indent	Recuo automático
+Backup	Backup
+Backup on save	Backup ao salvar
+Backward direction	Direção inversa
+Behavior	Comportamento
+Blank Operations	Operações com espaços
+Blue	Azul
+Bookmark	Marcador
+Bookmark line	Pôr marcador na linha
+Browse for directory	Escolher pasta
+By Length Ascending	Por tamanho crescente
+By Length Descending	Por tamanho decrescente
+Cancel	Cancelar
+Change History	Histórico de alterações
+Char	Car.
+Character Panel	Painel de caracteres
+Check for Updates…	Buscar atualizações…
+Choose language  ⌥⌘L	Escolher linguagem  ⌥⌘L
+Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	Escolha quais extensões de arquivo abrem no NotepadRR. Pesquise por extensão ou linguagem e veja o app padrão atual.
+Clear	Limpar
+Clear 1st Style	Limpar 1º estilo
+Clear 2nd Style	Limpar 2º estilo
+Clear 3rd Style	Limpar 3º estilo
+Clear 4th Style	Limpar 4º estilo
+Clear 5th Style	Limpar 5º estilo
+Clear All Marks	Limpar todas as marcas
+Clear All Styles	Limpar todos os estilos
+Clear Bookmarks	Limpar marcadores
+Clear Recording	Limpar gravação
+Clear Style	Limpar estilo
+Clear clipboard history	Limpar histórico da área de transferência
+Clear history	Limpar histórico
+Clipboard History	Histórico da área de transferência
+Clone to Other View	Clonar na outra visualização
+Close	Fechar
+Close All	Fechar tudo
+Close All Unchanged	Fechar todos os não alterados
+Close All but Active Document	Fechar tudo, exceto o documento ativo
+Close All but Pinned Documents	Fechar tudo, exceto os documentos fixados
+Close All to the Left	Fechar tudo à esquerda
+Close All to the Right	Fechar tudo à direita
+Close Multiple Documents	Fechar vários documentos
+Close Tab	Fechar aba
+Close preferences	Fechar preferências
+Close search	Fechar pesquisa
+Close tab  ⌘W	Fechar aba  ⌘W
+Close window	Fechar janela
+Column Editor	Editor de coluna
+Column Editor…	Editor de coluna…
+Comments	Comentários
+Compare Editors	Comparar editores
+Compare editors  ⌥⌘D	Comparar editores  ⌥⌘D
+Complete Word	Completar palavra
+Content Length Ascending	Tamanho do conteúdo (crescente)
+Content Length Descending	Tamanho do conteúdo (decrescente)
+Control-Space shows suggestions on demand.	Control-Espaço mostra sugestões quando você quiser.
+Convert Spaces to Tabs (All)	Converter espaços em tabulações (tudo)
+Convert Spaces to Tabs (Leading Only)	Converter espaços em tabulações (só no início)
+Convert Tabs to Spaces	Converter tabulações em espaços
+Convert to CRLF	Converter para CRLF
+Convert to Character Set	Converter para conjunto de caracteres
+Convert to LF	Converter para LF
+Convert to UTF-16 BE	Converter para UTF-16 BE
+Convert to UTF-16 LE	Converter para UTF-16 LE
+Convert to UTF-8	Converter para UTF-8
+Convert to UTF-8 BOM	Converter para UTF-8 BOM
+Convert to Windows-1252	Converter para Windows-1252
+Convert to Windows-1254	Converter para Windows-1254
+Copy	Copiar
+Copy  ⌘C	Copiar  ⌘C
+Copy Bookmarked Lines	Copiar linhas com marcador
+Copy Marked Text	Copiar texto marcado
+Copy Styled Text	Copiar texto com estilo
+Copy or cut text in the editor to add it here.	Copie ou corte texto no editor para adicioná-lo aqui.
+Count	Contar
+Current Line Indicator	Indicador da linha atual
+Current document	Documento atual
+Current page only	Só a página atual
+Custom decimal range	Intervalo decimal personalizado
+Cut	Cortar
+Cut  ⌘X	Cortar  ⌘X
+Cut Bookmarked Lines	Cortar linhas com marcador
+Paste to (Replace) Bookmarked Lines	Colar em (substituir) linhas com marcador
+Dark	Escuro
+Dark Mode	Modo escuro
+Decimals (Comma) Ascending	Decimais com vírgula (crescente)
+Decimals (Comma) Descending	Decimais com vírgula (decrescente)
+Decrease Font Size	Diminuir fonte
+Default Style	Estilo padrão
+Default editor	Editor padrão
+Define your language…	Definir sua linguagem…
+Delete Lines	Excluir linhas
+Descending Ignoring Case	Decrescente, ignorando maiúsculas
+Directory	Pasta
+Directory:	Pasta:
+Disable wrap for current tab	Desativar quebra de linha na aba atual
+Display	Exibição
+Display line numbers	Mostrar números de linha
+Distraction Free Mode	Modo sem distrações
+Document List	Lista de documentos
+Document Map	Mapa do documento
+Done	Concluído
+Double click to close document	Clique duplo para fechar o documento
+Down	Abaixo
+Draw a colored bar on active tab	Mostrar barra colorida na aba ativa
+Duplicate Lines	Duplicar linhas
+Edit	Editar
+Edit Large File	Editar arquivo grande
+Editing 1	Edição 1
+Editing 2	Edição 2
+Enable auto-completion on each input	Sugerir preenchimento a cada tecla digitada
+Enable wrap for current tab	Ativar quebra de linha na aba atual
+Encoding	Codificação
+Exit Distraction Free Mode  ·  Esc	Sair do modo sem distrações  ·  Esc
+Exit comparison  ⌥⌘D	Sair da comparação  ⌥⌘D
+Exit full screen	Sair da tela cheia
+Export Notepad++ Session…	Exportar sessão do Notepad++…
+Export as PDF…	Exportar como PDF…
+Extended (\n, \r, \t)	Estendido (\n, \r, \t)
+File	Arquivo
+File Association	Associação de arquivos
+Fill Find field with selected text	Preencher o campo Localizar com o texto selecionado
+Fill Find in Files directory from the active document	Preencher a pasta de Localizar em arquivos com a do documento ativo
+Filters	Filtros
+Filters:	Filtros:
+Find	Localizar
+Find  ⌘F	Localizar  ⌘F
+Find All	Localizar tudo
+Find All in All Opened Documents	Localizar tudo em todos os documentos abertos
+Find All in All Pages	Localizar tudo em todas as páginas
+Find All in Current Document	Localizar tudo no documento atual
+Find All in Selection	Localizar tudo na seleção
+Find All on Page	Localizar tudo na página
+Find Characters in Range	Localizar caracteres no intervalo
+Find Characters in Range…	Localizar caracteres no intervalo…
+Find Mark	Marca de pesquisa
+Find Mark Style	Estilo da marca de pesquisa
+Find Next	Localizar próximo
+Find Previous	Localizar anterior
+Find in Files	Localizar em arquivos
+Find in Files…	Localizar em arquivos…
+Find in Projects	Localizar em projetos
+Find in Projects…	Localizar em projetos…
+Find next	Localizar próximo
+Find previous	Localizar anterior
+Find text in the active document or all open tabs.	Localize texto no documento ativo ou em todas as abas abertas.
+Find what	Localizar
+Find what:	Localizar:
+Finder context menu	Menu de contexto do Finder
+First Page	Primeira página
+First Tab	Primeira aba
+First code point	Primeiro ponto de código
+Focus Other Editor	Ir para o outro editor
+Fold All	Recolher tudo
+Fold Level	Recolher nível
+Fold all  ⌥⌘[	Recolher tudo  ⌥⌘[
+Folder as Workspace	Pasta como espaço de trabalho
+Font	Fonte
+Font size	Tamanho da fonte
+Format	Formatar
+From character	A partir do caractere
+Full File Name Path	Caminho completo do arquivo
+Full screen · Option-click to zoom	Tela cheia · Clique com Option para zoom
+Function List	Lista de funções
+Function Parameters	Parâmetros da função
+General	Geral
+Global Styles	Estilos globais
+Go	Ir
+Go To	Ir para
+Go to Line…	Ir para a linha…
+Go to Matching Brace	Ir para a chave correspondente
+Go to line	Ir para a linha
+Green	Verde
+Hex case	Letras hexadecimais
+Hide	Ocultar
+Hide when only one tab is open	Ocultar quando só uma aba estiver aberta
+Highlight all	Realçar tudo
+Highlight matching text in the active document.	Realça o texto correspondente no documento ativo.
+Horizontal Scrolling	Rolagem horizontal
+Icon size	Tamanho dos ícones
+Ignore Case and Whole Word	Ignorar maiúsculas e palavra inteira
+In all sub-folders	Em todas as subpastas
+In hidden folders	Em pastas ocultas
+In selection	Na seleção
+Increase Font Size	Aumentar fonte
+Increase by	Incremento
+Incremental Search	Pesquisa incremental
+Indent Guide	Guia de recuo
+Indent Settings	Ajustes de recuo
+Indentation	Recuo
+Initial number	Número inicial
+Insert	Inserir
+Insert Column Numbers	Inserir números em coluna
+Install nrr Command…	Instalar comando nrr…
+Integers Ascending	Inteiros (crescente)
+Integers Descending	Inteiros (decrescente)
+Interface language	Idioma da interface
+Invert Bookmarks	Inverter marcadores
+Invert Case	Inverter maiúsculas/minúsculas
+Join Lines	Unir linhas
+Join editors  ⌥⌘2	Unir editores  ⌥⌘2
+Jump Down	Saltar abaixo
+Jump Up	Saltar acima
+Jump to Line	Saltar para a linha
+Keep Find dialog open after Find All	Manter a janela Localizar aberta após Localizar tudo
+Keep a copy of the previous version	Manter uma cópia da versão anterior
+Keywords and words	Palavras-chave e palavras
+Language	Linguagem
+Language Menu	Menu de linguagens
+Language keywords	Palavras-chave da linguagem
+Large icons	Ícones grandes
+Last Page	Última página
+Last Tab	Última aba
+Last code point	Último ponto de código
+Leading	Preencher com
+Light	Claro
+Line	Linha
+Line Number	Número da linha
+Line Wrap	Quebra de linha
+Line numbers	Números de linha
+Lines	Linhas
+Load Session…	Carregar sessão…
+Locale Order Ascending	Ordem do idioma (crescente)
+Locale Order Descending	Ordem do idioma (decrescente)
+Lock (no drag and drop)	Bloquear (sem arrastar e soltar)
+Look & feel	Visual
+Lower Case a–f	Minúsculas a–f
+Lowercase	Minúsculas
+Macro	Macro
+Macros	Macros
+Main Menu	Menu principal
+Main menu	Menu principal
+Manage Finder Extensions…	Gerenciar extensões do Finder…
+Manage file associations…	Gerenciar associações de arquivos…
+Margins/Border/Edge	Margens e bordas
+Mark	Marcar
+Mark All	Marcar tudo
+Mark…	Marcar…
+Match Case	Diferenciar maiúsculas
+Match Case and Whole Word	Diferenciar maiúsculas e palavra inteira
+Match Whole Word	Palavra inteira
+Match case	Diferenciar maiúsculas
+Match whole word only	Só palavras inteiras
+Matching Braces	Chaves correspondentes
+Max. number of entries	Número máximo de itens
+Maximum Find All results	Máximo de resultados de Localizar tudo
+Minimize	Minimizar
+Modified Time Ascending	Data de modificação (crescente)
+Modified Time Descending	Data de modificação (decrescente)
+Monitoring (tail -f)	Monitoramento (tail -f)
+Monitoring (tail -f)  ⇧⌘Y	Monitoramento (tail -f)  ⇧⌘Y
+More Sort Options	Mais opções de ordenação
+Move Lines Down	Mover linhas para baixo
+Move Lines Up	Mover linhas para cima
+Move Tab Backward	Mover aba para trás
+Move Tab Forward	Mover aba para a frente
+Move Tab to New Window	Mover aba para nova janela
+Move Tab to Other Window…	Mover aba para outra janela…
+Move to Trash…	Mover para o Lixo…
+Name	Nome
+Name A to Z	Nome, de A a Z
+Name Z to A	Nome, de Z a A
+New  ⌘N	Novo  ⌘N
+New Document	Novo documento
+New File	Novo arquivo
+New Tab	Nova aba
+New Window	Nova janela
+Next	Próximo
+Next Bookmark	Próximo marcador
+Next Page	Próxima página
+Next Saved Change	Próxima alteração salva
+Next Search Result	Próximo resultado da pesquisa
+Next Tab	Próxima aba
+Next Unsaved Change	Próxima alteração não salva
+No Color	Sem cor
+Non-ASCII (128 and higher)	Não ASCII (128 e acima)
+Non-Printing Characters	Caracteres não imprimíveis
+None	Nenhum
+Number to Insert	Número a inserir
+OK	OK
+Occurrences	Ocorrências
+Offset	Posição
+On losing focus	Ao perder o foco
+Only File Name	Só o nome do arquivo
+Only when the editor has focus	Só quando o editor estiver em foco
+Open  ⌘O	Abrir  ⌘O
+Open File…	Abrir arquivo…
+Open Folder as Workspace…	Abrir pasta como espaço de trabalho…
+Open Folder…	Abrir pasta…
+Open Log…	Abrir log…
+Open a document to choose its language.	Abra um documento para escolher a linguagem dele.
+Open as Windows-1252…	Abrir como Windows-1252…
+Open as Windows-1254…	Abrir como Windows-1254…
+Open with Encoding	Abrir com codificação
+Open…	Abrir…
+Orange	Laranja
+Page	Página
+Paged files are read-only.	Arquivos paginados são somente leitura.
+Paste	Colar
+Paste  ⌘V	Colar  ⌘V
+Path A to Z	Caminho, de A a Z
+Path Z to A	Caminho, de Z a A
+Pin Tab	Fixar aba
+Play Last Macro	Executar última macro
+Play macro  ⌥⌘P	Executar macro  ⌥⌘P
+Preferences	Preferências
+Preferences…	Preferências…
+Preview	Pré-visualização
+Previous	Anterior
+Previous Bookmark	Marcador anterior
+Previous Page	Página anterior
+Previous Saved Change	Alteração salva anterior
+Previous Search Result	Resultado anterior da pesquisa
+Previous Tab	Aba anterior
+Previous Unsaved Change	Alteração não salva anterior
+Print  ⌘P	Imprimir  ⌘P
+Print…	Imprimir…
+Project	Projeto
+Project Panel 1	Painel de projeto 1
+Project Panel 2	Painel de projeto 2
+Project Panel 3	Painel de projeto 3
+Proper Case	Iniciais maiúsculas
+Proper Case (blend)	Iniciais maiúsculas (manter o resto)
+Purge for each search	Limpar a cada pesquisa
+Purple	Roxo
+Randomize Line Order	Embaralhar linhas
+Read Only	Somente leitura
+Read only	Somente leitura
+Recent Files	Arquivos recentes
+Recent Files History	Histórico de arquivos recentes
+Recent Files…	Arquivos recentes…
+Recent files…	Arquivos recentes…
+Record macro  ⌥⌘R	Gravar macro  ⌥⌘R
+Recovery stores unsaved text locally. Turning it off removes the saved session.	A recuperação guarda o texto não salvo localmente. Ao desativá-la, a sessão salva é removida.
+Red	Vermelho
+Redo	Refazer
+Redo  ⇧⌘Z	Refazer  ⇧⌘Z
+Reduce	Compactar
+Refresh	Atualizar
+Regular expression	Expressão regular
+Reload from Disk	Recarregar do disco
+Remove Blank Lines	Remover linhas em branco
+Remove Block Comment	Remover comentário de bloco
+Remove Bookmarked Lines	Remover linhas com marcador
+Remove Consecutive Duplicate Lines	Remover linhas duplicadas consecutivas
+Remove Duplicate Lines	Remover linhas duplicadas
+Remove Empty Lines	Remover linhas vazias
+Remove Line Comment	Remover comentário de linha
+Remove Unmarked Lines	Remover linhas sem marcador
+Rename…	Renomear…
+Reopen Closed Tab	Reabrir aba fechada
+Reopen with Encoding	Reabrir com codificação
+Repeat	Repetir
+Replace	Substituir
+Replace  ⌥⌘F	Substituir  ⌥⌘F
+Replace All	Substituir tudo
+Replace All in All Opened Documents	Substituir tudo em todos os documentos abertos
+Replace a selected match or find the next one.	Substitua a ocorrência selecionada ou localize a próxima.
+Replace in Files	Substituir em arquivos
+Replace in Projects	Substituir em projetos
+Replace with	Substituir por
+Replace with:	Substituir por:
+Reset Font Size	Redefinir tamanho da fonte
+Reset preferences	Redefinir preferências
+Reset size	Redefinir tamanho
+Reverse Line Order	Inverter ordem das linhas
+Run a Macro Multiple Times…	Executar macro várias vezes…
+Save	Salvar
+Save  ⌘S	Salvar  ⌘S
+Save All	Salvar tudo
+Save As…	Salvar como…
+Save Session…	Salvar sessão…
+Save a Copy As…	Salvar uma cópia como…
+Save all  ⌥⌘S	Salvar tudo  ⌥⌘S
+Save as  ⇧⌘S	Salvar como  ⇧⌘S
+Save or open a file to use its directory	Salve ou abra um arquivo para usar a pasta dele
+Saved Macros…	Macros salvas…
+Saved macros  ⇧⌘M	Macros salvas  ⇧⌘M
+Saving files…	Salvando arquivos…
+Search	Pesquisar
+Search Languages…	Pesquisar linguagens…
+Search Mode	Modo de pesquisa
+Search Results Window	Janela de resultados da pesquisa
+Searching	Pesquisa
+Select All	Selecionar tudo
+Select All Occurrences	Selecionar todas as ocorrências
+Select Inside Matching Braces	Selecionar conteúdo entre chaves
+Select Next Occurrence	Selecionar próxima ocorrência
+Sentence case	Inicial da frase maiúscula
+Sentence case (blend)	Inicial da frase maiúscula (manter o resto)
+Separate filters with semicolons. Disk replacement skips open files.	Separe os filtros com ponto e vírgula. A substituição em disco ignora arquivos abertos.
+Session snapshot and periodic backup	Instantâneo da sessão e backup periódico
+Settings	Ajustes
+Settings  ⌘,	Ajustes  ⌘,
+Settings…	Ajustes…
+Shortcut	Atalho
+Activate Tab {}	Ativar aba {}
+Shortcut Mapper	Mapeador de atalhos
+Shortcut Mapper…	Mapeador de atalhos…
+Show All  ⇧⌘O	Mostrar tudo  ⇧⌘O
+Show Backups in Finder	Mostrar backups no Finder
+Show close button	Mostrar botão de fechar
+Show extension column	Mostrar coluna de extensão
+Show indent guides	Mostrar guias de recuo
+Show Menus in Window	Mostrar menus na janela
+Show path column	Mostrar coluna de caminho
+Show spaces and tabs	Mostrar espaços e tabulações
+Show status bar	Mostrar barra de status
+Side by side	Lado a lado
+Size	Tamanho
+Skip to Next Occurrence	Pular para a próxima ocorrência
+Small icons	Ícones pequenos
+Smart	Inteligente
+Sort A to Z	Ordenar de A a Z
+Sort By	Ordenar por
+Sort Numbers Ascending	Ordenar números (crescente)
+Sort Numbers Descending	Ordenar números (decrescente)
+Sort Z to A	Ordenar de Z a A
+Spaces	Espaços
+Split Lines	Dividir linhas
+Split editor  ⌥⌘2	Dividir editor  ⌥⌘2
+Split or Join Editors	Dividir ou unir editores
+Start or Stop Recording	Iniciar ou parar gravação
+Status Bar	Barra de status
+Stop	Parar
+Stop recording  ⌥⌘R	Parar gravação  ⌥⌘R
+Style	Estilo
+Style All Occurrences of Token	Aplicar estilo a todas as ocorrências
+Style Configurator	Configurador de estilos
+Style Configurator…	Configurador de estilos…
+Style One Token	Aplicar estilo a uma ocorrência
+Synchronize Views	Sincronizar visualizações
+System	Sistema
+Tab Bar	Barra de abas
+Tab Color	Cor da aba
+Tab size	Tamanho da tabulação
+Tabs	Tabulações
+Tabs and Spaces	Tabulações e espaços
+Text to Insert	Texto a inserir
+To switch back, use Finder → Get Info → Open with → Change All.	Para voltar atrás, use Finder → Obter Informações → Abrir com → Alterar Tudo.
+Toggle Block Comment	Alternar comentário de bloco
+Toggle Bookmark	Alternar marcador
+Toggle Line Comment	Alternar comentário de linha
+Toggle Line Numbers	Alternar números de linha
+Toggle Local Recovery…	Ativar/desativar recuperação local…
+Toggle Toolbar	Alternar barra de ferramentas
+Toggle Whitespace	Alternar espaços em branco
+Toggle Word Wrap	Alternar quebra de linha
+Toggle bookmark  ⌘F2	Alternar marcador  ⌘F2
+Toggle local recovery…	Ativar/desativar recuperação local…
+Toolbar	Barra de ferramentas
+Transparency	Transparência
+Trim Leading Space	Remover espaços no início
+Trim Leading and Trailing Space	Remover espaços no início e no fim
+Trim Trailing Space	Remover espaços no fim
+Type A to Z	Tipo, de A a Z
+Type Z to A	Tipo, de Z a A
+Undo	Desfazer
+Undo  ⌘Z	Desfazer  ⌘Z
+Undo Last Occurrence Selection	Desfazer última seleção de ocorrência
+Unfold All	Expandir tudo
+Unfold Level	Expandir nível
+Unfold all  ⌥⌘]	Expandir tudo  ⌥⌘]
+Unicode code point	Ponto de código Unicode
+Unified	Unificado
+Unpin Tab	Desafixar aba
+Up	Acima
+Upper Case A–F	Maiúsculas A–F
+Uppercase	Maiúsculas
+Use current document directory	Usar a pasta do documento atual
+Use monospaced font in Find dialog	Usar fonte monoespaçada na janela Localizar
+Use word under caret when nothing is selected	Usar a palavra sob o cursor quando nada estiver selecionado
+User Defined	Definido pelo usuário
+Using 1st Style	Com o 1º estilo
+Using 2nd Style	Com o 2º estilo
+Using 3rd Style	Com o 3º estilo
+Using 4th Style	Com o 4º estilo
+Using 5th Style	Com o 5º estilo
+Vertical Scrolling	Rolagem vertical
+View	Visualizar
+When Find Dialog is Invoked	Ao abrir a janela Localizar
+Whitespace	Espaços em branco
+Window	Janela
+Windows…	Janelas…
+Word completion	Completar palavras
+Word wrap	Quebra de linha
+Word wrap  ⌥⌘W	Quebra de linha  ⌥⌘W
+Wrap around	Pesquisa circular
+Wrap new documents	Quebrar linhas em novos documentos
+Zeros	Zeros
+Zoom	Zoom
+Zoom in  ⌘+	Ampliar  ⌘+
+Zoom out  ⌘−	Reduzir  ⌘−
+Tools	Ferramentas
+Generate…	Gerar…
+Generate from files…	Gerar a partir de arquivos…
+Generate from selection into clipboard	Gerar da seleção para a área de transferência
+Run	Executar
+Run…	Executar…
+Select some text first.	Selecione algum texto primeiro.
+Copied to clipboard	Copiado para a área de transferência
+Choose at most 512 files.	Escolha no máximo 512 arquivos.
+Reading files…	Lendo arquivos…
+Select at most 10,000 lines.	Selecione no máximo 10.000 linhas.
+Paste up to 4 MiB or use a file.	Cole até 4 MiB ou use um arquivo.
+Error	Erro
+Remove	Remover
+The program to run	O programa a executar
+Browse…	Procurar…
+Use an absolute program path. Quote paths with spaces.	Use o caminho absoluto do programa. Coloque entre aspas os caminhos com espaços.
+Text (UTF-8)	Texto (UTF-8)
+Each line separately	Cada linha separadamente
+Result	Resultado
+Copy to clipboard	Copiar para a área de transferência
+Choose a unique name of 1–60 characters.	Escolha um nome exclusivo de 1 a 60 caracteres.
+Save up to 32 commands.	Salve no máximo 32 comandos.
+Settings unavailable.	Ajustes indisponíveis.
+Could not save commands. Check your settings file.	Não foi possível salvar os comandos. Verifique o arquivo de ajustes.
+Could not start the program.	Não foi possível iniciar o programa.
+Running command…	Executando comando…
+Command completed.	Comando concluído.
+Command failed.	O comando falhou.
+Use a single command of at most 4,096 bytes.	Use um único comando de no máximo 4.096 bytes.
+Check the quotation marks.	Verifique as aspas.
+Enter the full path of a program.	Digite o caminho completo de um programa.
+Unknown command variable.	Variável de comando desconhecida.
+Save the document first.	Salve o documento primeiro.
+Invalid file path.	Caminho de arquivo inválido.
+Command changed in another window. Reopen it.	O comando foi alterado em outra janela. Abra-o novamente.
+Releases	Versões
+View Release	Ver versão
+No compatible release was found for this version.	Nenhuma versão compatível com esta foi encontrada.
+A newer release is missing its Mac installer or checksum. Try again later.	Falta o instalador para Mac ou a soma de verificação de uma versão mais nova. Tente novamente mais tarde.
+Retry	Tentar novamente
+Dismiss	Dispensar
+Couldn’t check for updates. Try again later.	Não foi possível buscar atualizações. Tente novamente mais tarde.
+Checking for updates…	Buscando atualizações…
+Copy to Clipboard	Copiar para a área de transferência
+Paste Special	Colar especial
+Read-Only in NotepadRR	Somente leitura no NotepadRR
+Date Time (short)	Data e hora (curta)
+Date Time (long)	Data e hora (longa)
+Date Time (customized)	Data e hora (personalizada)
+Copy Current Full File Path	Copiar caminho completo do arquivo atual
+Copy Current Filename	Copiar nome do arquivo atual
+Copy Current Dir. Path	Copiar caminho da pasta atual
+Copy All Filenames	Copiar todos os nomes de arquivo
+Copy All File Paths	Copiar todos os caminhos de arquivo
+Paste HTML Content	Colar conteúdo HTML
+Paste RTF Content	Colar conteúdo RTF
+Copy Binary Content	Copiar conteúdo binário
+Cut Binary Content	Cortar conteúdo binário
+Paste Binary Content	Colar conteúdo binário
+Copy Hex as Binary	Copiar hexadecimal como binário
+Read-Only on Current Document	Somente leitura no documento atual
+Read-Only for All Documents	Somente leitura em todos os documentos
+Clear Read-Only for All Documents	Remover somente leitura de todos os documentos
+Find (Volatile) Next	Localizar próximo (volátil)
+Find (Volatile) Previous	Localizar anterior (volátil)
+Begin/End Select	Iniciar/terminar seleção
+Begin/End Select in Column Mode	Iniciar/terminar seleção em modo de coluna
+Redact Selection █ (Shift: ●)	Tarjar seleção █ (Shift: ●)
+Summary…	Resumo…
+Hide Lines	Ocultar linhas
+Show All Lines	Mostrar todas as linhas
+Always on Top	Sempre visível
+Post-It Mode	Modo Post-it
+Exit Post-It Mode  ·  Esc	Sair do modo Post-it  ·  Esc
+Automatic Text Direction	Direção automática do texto
+Text Direction LTR	Texto da esquerda para a direita
+Text Direction RTL	Texto da direita para a esquerda
+Print Now	Imprimir agora
+Convert to CR (Classic Mac)	Converter para CR (Mac clássico)
+Help	Ajuda
+About NotepadRR	Sobre o NotepadRR
+Debug Info…	Informações de depuração…
+Highlighting	Realce
+Highlight Matching Tags	Realçar tags correspondentes
+Smart Highlighting	Realce inteligente
+Use Find dialog settings	Usar os ajustes da janela Localizar
+Find in Search Results…	Localizar nos resultados da pesquisa…
+Find in Search Results	Localizar nos resultados da pesquisa
+Search results	Resultados da pesquisa
+Find in these search results…	Localizar nestes resultados da pesquisa…
+Find in results…	Localizar nos resultados…
+Search only in found lines	Pesquisar só nas linhas encontradas
+Search the full lines in these results.	Pesquisa nas linhas completas destes resultados.
+Search all text in the listed documents.	Pesquisa em todo o texto dos documentos listados.
+No search results	Nenhum resultado de pesquisa
+Close results	Fechar resultados
+Previous results	Resultados anteriores
+Edit search	Editar pesquisa
+Enter a search term	Digite um termo de pesquisa
+No match found	Nenhuma ocorrência encontrada
+Searching…	Pesquisando…
+ · previous results limited	 · resultados anteriores limitados
+Results changed. Run the original search again.	Os resultados mudaram. Faça a pesquisa original novamente.
+File changed. Run the original search again.	O arquivo mudou. Faça a pesquisa original novamente.
+Quit NotepadRR	Encerrar NotepadRR
+Settings store unavailable	Armazenamento de ajustes indisponível
+Shortcut conflict. Clear the other assignment first.	Conflito de atalho. Limpe a outra atribuição primeiro.
+Shortcut already used by a macro	Atalho já usado por uma macro
+Could not save shortcut	Não foi possível salvar o atalho
+Press a shortcut or Escape to cancel	Pressione um atalho ou Escape para cancelar
+Use Command, Control or F1–F24. Escape cancels.	Use Command, Control ou F1–F24. Escape cancela.
+Click a name to set or replace its shortcuts. Add keeps the defaults.	Clique em um nome para definir ou substituir os atalhos. Adicionar mantém os padrões.
+Add	Adicionar
+Reset	Redefinir
+Filter commands or shortcuts	Filtrar comandos ou atalhos
+Enable smart highlighting	Ativar realce inteligente
+Highlight another view	Realçar na outra visualização
+Highlight matching tags	Realçar tags correspondentes
+Highlight tag attributes	Realçar atributos das tags
+Keyword	Palavra-chave
+Comment	Comentário
+String	String
+Number	Número
+Constant	Constante
+Function	Função
+Type	Tipo
+Variable	Variável
+Operator	Operador
+Property	Propriedade
+Attribute	Atributo
+Tag	Tag
+Punctuation	Pontuação
+Label	Rótulo
+Preprocessor	Pré-processador
+Heading	Título
+Foreground	Primeiro plano
+Background	Fundo
+Bold	Negrito
+Italic	Itálico
+Underline	Sublinhado
+Reset style	Redefinir estilo
+Reset all styles	Redefinir todos os estilos
+Import theme XML…	Importar XML de tema…
+Apply styles	Aplicar estilos
+Styles changed in another window. Reopen this dialog.	Os estilos foram alterados em outra janela. Reabra esta janela.
+Could not save styles.	Não foi possível salvar os estilos.
+Styles saved.	Estilos salvos.
+Theme imported. Apply to replace saved styles.	Tema importado. Aplique para substituir os estilos salvos.
+Apply to restore built-in colors.	Aplique para restaurar as cores originais.
+Enter six hex digits or leave blank.	Digite seis dígitos hexadecimais ou deixe em branco.
+Blank colors inherit the theme.	Cores em branco herdam as do tema.
+Invalid or unsupported style theme.	Tema de estilos inválido ou não compatível.
+Choose a theme XML file up to 2 MiB.	Escolha um arquivo XML de tema de até 2 MiB.
+Show Symbol	Mostrar símbolo
+Show Space and Tab	Mostrar espaços e tabulações
+Show End of Line	Mostrar fim de linha
+Show Non-Printing Characters	Mostrar caracteres não imprimíveis
+Show Control Characters & Unicode EOL	Mostrar caracteres de controle e fins de linha Unicode
+Show All Characters	Mostrar todos os caracteres
+Show Indent Guide	Mostrar guia de recuo
+Show Wrap Symbol	Mostrar símbolo de quebra de linha
+Function Parameters Previous Hint	Dica anterior de parâmetros da função
+Function Parameters Next Hint	Próxima dica de parâmetros da função
+Auto-Insert	Inserção automática
+HTML/XML close tag	Tag de fechamento HTML/XML
+Built-in pairs follow the document language.	Os pares padrão seguem a linguagem do documento.
+Matched pair	Par correspondente
+Apply pairs	Aplicar pares
+Pairs applied.	Pares aplicados.
+Pairs changed in another window. Reopen this page.	Os pares foram alterados em outra janela. Reabra esta página.
+Enter two visible characters per pair. Use a unique opener.	Digite dois caracteres visíveis por par. Use uma abertura exclusiva.
+Opener	Abertura
+Closer	Fechamento
+File changed on disk	Arquivo alterado no disco
+File missing or inaccessible	Arquivo ausente ou inacessível
+Your edits are still here	Suas edições continuam aqui
+Reload	Recarregar
+Move to Other View	Mover para a outra visualização
+Rotate Views	Girar visualizações
+File Status	Status do arquivo
+File Status Auto-Detection	Detecção automática do status do arquivo
+Update unmodified files silently	Atualizar arquivos não modificados sem avisar
+Scroll to the last line after update	Rolar até a última linha após atualizar
+Modified tabs keep your edits and show a warning.	Abas modificadas mantêm suas edições e mostram um aviso.
+Open two tabs to move a document	Abra duas abas para mover um documento
+Clone View requires an editable document	Clonar a visualização requer um documento editável
+Find history	Histórico de Localizar
+Replace history	Histórico de Substituir
+Filter history	Histórico de filtros
+Directory history	Histórico de pastas
+No history	Sem histórico
+Swap Find with Replace	Trocar Localizar e Substituir
+Copy Find to Replace	Copiar Localizar para Substituir
+Copy Replace to Find	Copiar Substituir para Localizar
+Transfer search text	Transferir texto da pesquisa
+Two find buttons	Dois botões de localizar
+Replace and stop	Substituir e parar
+Opacity	Opacidade
+Document Switcher	Alternador de documentos
+Release Control to switch · Esc to cancel	Solte Control para alternar · Esc para cancelar
+Align wrapped lines with indentation	Alinhar linhas quebradas com o recuo
+Automatic	Automático
+Blink interval	Intervalo de intermitência
+Caret Settings	Ajustes do cursor
+Column	Coluna
+Default language	Linguagem padrão
+Default settings	Ajustes padrão
+Enable scrolling beyond last line	Permitir rolagem além da última linha
+Format (Line ending)	Formato (fim de linha)
+Macintosh (CR)	Macintosh (CR)
+Most recently used first	Mais recentes primeiro
+Multi-line	Várias linhas
+No edge	Sem linha guia
+Plain Text	Texto simples
+Preview documents on hover	Pré-visualizar documentos ao passar o cursor
+Show switcher on Control-Tab	Mostrar alternador com Control-Tab
+Single line	Linha única
+Steady	Fixo
+Tab layout	Disposição das abas
+Unix (LF)	Unix (LF)
+Use default value	Usar valor padrão
+Vertical	Vertical
+Vertical Edge Settings	Ajustes da linha guia vertical
+Width	Largura
+Windows (CR LF)	Windows (CR LF)
+Relink Session…	Revincular sessão…
+Relink Session	Revincular sessão
+Load Session	Carregar sessão
+Choose a new location for this folder	Escolha um novo local para esta pasta
+Choose Folder…	Escolher pasta…
+Rename	Renomear
+Duplicate	Duplicar
+Set shortcut	Definir atalho
+Change shortcut	Alterar atalho
+Clear shortcut	Limpar atalho
+Confirm delete	Confirmar exclusão
+Delete	Excluir
+Save recording	Salvar gravação
+Run last recording	Executar última gravação
+Until end of file	Até o fim do arquivo
+Prefix 1	Prefixo 1
+Prefix 2	Prefixo 2
+Extras 1	Extras 1
+Extras 2	Extras 2
+Suffix 1	Sufixo 1
+Suffix 2	Sufixo 2
+Range	Intervalo
+Decimal separator	Separador decimal
+Dot	Ponto
+Comma	Vírgula
+Both	Ambos
+Numbers	Números
+Separate number tokens with spaces.	Separe os elementos numéricos com espaços.
+Print	Imprimir
+Print Settings…	Ajustes de impressão…
+Export Selection as PDF…	Exportar seleção como PDF…
+Print Selection…	Imprimir seleção…
+Page layout	Layout da página
+Letter	Carta
+Portrait	Retrato
+Landscape	Paisagem
+Print line numbers	Imprimir números de linha
+Margins (mm)	Margens (mm)
+Top	Superior
+Bottom	Inferior
+Left	Esquerda
+Right	Direita
+Center	Centro
+Header	Cabeçalho
+Footer	Rodapé
+File name	Nome do arquivo
+Full path	Caminho completo
+Date	Data
+Time	Hora
+Page number	Número da página
+Page / total	Página / total
+Total pages	Total de páginas
+Reset print settings	Redefinir ajustes de impressão
+These settings also apply to PDF export.	Estes ajustes também valem para a exportação em PDF.
+Simple backup	Backup simples
+Verbose backup	Backup detalhado
+Simple keeps the previous version. Verbose keeps a dated copy on every save.	O simples mantém a versão anterior. O detalhado mantém uma cópia datada a cada salvamento.
+Save and Save All use a private folder on this Mac.	Salvar e Salvar tudo usam uma pasta privada neste Mac.
+Open Containing Folder	Abrir pasta do arquivo
+Reveal in Finder	Mostrar no Finder
+Open Folder in Finder	Abrir pasta no Finder
+Show Backups for This File	Mostrar backups deste arquivo
+Open as Workspace	Abrir como espaço de trabalho
+Reading file…	Lendo arquivo…
+Saving…	Salvando…
+Byte	Byte
+Length	Tamanho
+Ln	Lin
+Col	Col
+Page Ln	Lin pág.
+Page Col	Col pág.
+Sel	Sel
+Summary	Resumo
+Go to line  ⌘G	Ir para a linha  ⌘G
+Allow editing this document	Permitir a edição deste documento
+Wrap on	Com quebra
+Wrap off	Sem quebra
+Classic Mac output or first line ending in the loaded text	Saída do Mac clássico ou primeiro fim de linha no texto carregado
+Select and Find Next	Selecionar e localizar próximo
+Select and Find Previous	Selecionar e localizar anterior
+Show one entry per matching line	Mostrar um item por linha encontrada
+Fallback encoding	Codificação alternativa
+Select text or place the caret on a word	Selecione texto ou coloque o cursor em uma palavra
+Select one text range of 1–8192 bytes to find	Selecione um único trecho de 1 a 8192 bytes para localizar
+Next Change	Próxima alteração
+Previous Change	Alteração anterior
+Clear Change History	Limpar histórico de alterações
+Import shortcuts.xml…	Importar shortcuts.xml…
+Export shortcuts.xml…	Exportar shortcuts.xml…
+Validate shortcuts.xml…	Validar shortcuts.xml…
+Default Directory	Pasta padrão
+Multi-Instance & Date	Multi-instância e data
+Delimiter	Delimitador
+Performance	Desempenho
+Cloud & Link	Nuvem e links
+Search Engine	Mecanismo de pesquisa
+MISC.	Diversos
+Context Menus	Menus de contexto
+Edit Context Menus…	Editar menus de contexto…
+Search on Internet	Pesquisar na internet
+Change Search Engine…	Alterar mecanismo de pesquisa…
+Open in Default Viewer	Abrir no visualizador padrão
+Launch in Browser	Abrir no navegador
+Random Case	Maiúsculas/minúsculas aleatórias
+Default Open/Save file Directory	Pasta padrão para abrir e salvar arquivos
+Follow current document	Seguir o documento atual
+Remember last used directory	Lembrar a última pasta usada
+Always use this folder	Usar sempre esta pasta
+Multi-instance settings	Ajustes de multi-instância
+Use the active window	Usar a janela ativa
+Open external files in a new window	Abrir arquivos externos em uma nova janela
+Customize insert Date Time	Personalizar a inserção de data e hora
+Time before date (short and long)	Hora antes da data (curta e longa)
+Set the custom format in Edit → Insert → Date Time (customized).	Defina o formato personalizado em Editar → Inserir → Data e hora (personalizada).
+Word character list	Lista de caracteres de palavra
+Additional word characters	Caracteres de palavra adicionais
+Delimiter selection (⌥ double-click)	Seleção por delimitador (⌥ clique duplo)
+Allow on several lines	Permitir em várias linhas
+Large File Restriction	Restrição de arquivos grandes
+Disable syntax, completion and smart highlighting	Desativar sintaxe, preenchimento e realce inteligente
+Large file size (1–2046 MiB)	Tamanho de arquivo grande (1–2046 MiB)
+Paged files always use plain text.	Arquivos paginados sempre usam texto simples.
+Settings on cloud	Ajustes na nuvem
+No Cloud	Sem nuvem
+Choose a synced folder	Escolher uma pasta sincronizada
+An existing settings file will be loaded. Documents and local paths stay on this Mac.	Se já houver um arquivo de ajustes, ele será carregado. Os documentos e caminhos locais ficam neste Mac.
+Clickable Link Settings	Ajustes de links clicáveis
+⌘ click to open HTTP and HTTPS links	⌘ clique para abrir links HTTP e HTTPS
+Custom HTTPS search URL	URL de pesquisa HTTPS personalizada
+Custom engine active	Mecanismo personalizado ativo
+Private local backup folder	Pasta de backup local privada
+Use default folder	Usar pasta padrão
+Enable Save All confirmation	Pedir confirmação em Salvar tudo
+Updater proxy	Proxy do atualizador
+HTTP proxy (host:port)	Proxy HTTP (host:porta)
+Use system settings	Usar ajustes do sistema
+Using system settings	Usando os ajustes do sistema
+Custom proxy active	Proxy personalizado ativo
+Tab menu	Menu da aba
+Editor menu	Menu do editor
+Reset tab menu	Redefinir menu da aba
+Reset editor menu	Redefinir menu do editor
+Save all modified documents?	Salvar todos os documentos modificados?
+documents	documento(s)
+Applied	Aplicado
+Enter one character on each side.	Digite um caractere de cada lado.
+Enter 1 to 2046 MiB.	Digite de 1 a 2046 MiB.
+Use an HTTPS search URL with one $(CURRENT_WORD) in the query	Use uma URL de pesquisa HTTPS com um único $(CURRENT_WORD) na consulta
+Update failed. Check Preferences → MISC. → Updater proxy.	A atualização falhou. Verifique Preferências → Diversos → Proxy do atualizador.
+Skip this folder	Ignorar esta pasta
+Next results	Próximos resultados
+Copy all results	Copiar todos os resultados
+Delete from results	Excluir dos resultados
+Collapse all	Recolher tudo
+Expand all	Expandir tudo
+Paste Binary as Hex	Colar binário como hexadecimal
+Color Options	Opções de cor
+WYSIWYG	Como na tela
+Invert	Inverter
+Black on white	Preto no branco
+No background color	Sem cor de fundo
+Print formfeed as page break	Imprimir avanço de formulário como quebra de página
+Enable virtual space	Ativar espaço virtual
+Apply custom text	Aplicar texto personalizado
+Custom text	Texto personalizado
+Custom	Personalizado
+Import language TSV…	Importar TSV de idioma…
+Language file imported	Arquivo de idioma importado
+Invalid language row	Linha de idioma inválida
+Language file exceeds 256 KiB	O arquivo de idioma excede 256 KiB
+No translations found	Nenhuma tradução encontrada
+Choose a regular file	Escolha um arquivo comum
+Restart before importing more languages	Reinicie antes de importar mais idiomas
+Select the entire data URL to copy or cut the original bytes	Selecione a URL de dados inteira para copiar ou cortar os bytes originais
+Select a complete binary data URL	Selecione uma URL de dados binários completa
+Pasted binary as hex · select it and use Copy Hex as Binary to restore bytes	Binário colado como hexadecimal · selecione-o e use Copiar hexadecimal como binário para restaurar os bytes
+Clipboard write failed. Text left unchanged.	Falha ao gravar na área de transferência. O texto não foi alterado.
+Select up to 16 MiB	Selecione até 16 MiB
+Select one range up to 16 MiB. Cutting requires an editable document.	Selecione um único trecho de até 16 MiB. Para cortar, o documento precisa ser editável.
+Clipboard format unavailable or larger than 16 MiB	Formato da área de transferência indisponível ou maior que 16 MiB
+Pasted clipboard source	Código-fonte da área de transferência colado
+Select only hexadecimal pairs and whitespace	Selecione apenas pares hexadecimais e espaços em branco
+Select complete hexadecimal byte pairs	Selecione pares de bytes hexadecimais completos
+Import completion API XML…	Importar XML da API de preenchimento…
+Import Function List XML…	Importar XML da Lista de funções…
+Reset language imports…	Redefinir importações de linguagem…
+Language definitions updated	Definições de linguagem atualizadas
+Language definitions unchanged	Definições de linguagem inalteradas
+Language definitions unavailable	Definições de linguagem indisponíveis
+User Defined Language	Linguagem definida pelo usuário
+Language name	Nome da linguagem
+Extensions	Extensões
+Keywords	Palavras-chave
+Line comment	Comentário de linha
+Block start	Início do bloco
+Block end	Fim do bloco
+Function keyword	Palavra-chave de função
+Create new…	Criar nova…
+Save language	Salvar linguagem
+Import XML…	Importar XML…
+Export XML…	Exportar XML…
+Enable advanced rules	Ativar regras avançadas
+Keywords Lists	Listas de palavras-chave
+Comment & Number	Comentário e número
+Folding	Recolhimento
+Delimiters	Delimitadores
+Styles & Nesting	Estilos e aninhamento
+Separate words with spaces. Custom extensions override built-in detection.	Separe as palavras com espaços. Extensões personalizadas têm prioridade sobre a detecção padrão.
+Use double quotes for multiline phrases and single quotes for one line.	Use aspas duplas para frases de várias linhas e aspas simples para uma só linha.
+Separate alternatives with spaces. Pair matches open and close lists by position. Use EOL for end of line.	Separe as alternativas com espaços. Emparelhar associa as listas de abertura e fechamento pela posição. Use EOL para fim de linha.
+Allow inside this region	Permitir dentro desta região
+Prefix	Prefixo
+Operators 1	Operadores 1
+Operators 2	Operadores 2
+Line start	Início da linha
+Continuation	Continuação
+Line end	Fim da linha
+Fold comments	Recolher comentários
+Compact folds	Recolhimento compacto
+Middle	Meio
+Pair	Emparelhar
+Escape	Escape
+Inherit font	Herdar fonte
+DEFAULT	PADRÃO
+COMMENTS	COMENTÁRIOS
+LINE COMMENTS	COMENTÁRIOS DE LINHA
+NUMBERS	NÚMEROS
+OPERATORS	OPERADORES
+FOLDER IN CODE1	RECOLHER CÓDIGO 1
+FOLDER IN CODE2	RECOLHER CÓDIGO 2
+FOLDER IN COMMENT	RECOLHER COMENTÁRIO
+KEYWORDS1	PALAVRAS-CHAVE 1
+DELIMITERS1	DELIMITADORES 1
+KEYWORDS2	PALAVRAS-CHAVE 2
+DELIMITERS2	DELIMITADORES 2
+KEYWORDS3	PALAVRAS-CHAVE 3
+DELIMITERS3	DELIMITADORES 3
+KEYWORDS4	PALAVRAS-CHAVE 4
+DELIMITERS4	DELIMITADORES 4
+KEYWORDS5	PALAVRAS-CHAVE 5
+DELIMITERS5	DELIMITADORES 5
+KEYWORDS6	PALAVRAS-CHAVE 6
+DELIMITERS6	DELIMITADORES 6
+KEYWORDS7	PALAVRAS-CHAVE 7
+DELIMITERS7	DELIMITADORES 7
+KEYWORDS8	PALAVRAS-CHAVE 8
+DELIMITERS8	DELIMITADORES 8
+Choose a folder	Escolha uma pasta
+Copy Selected Line(s)	Copiar linhas selecionadas
+Copy Selected Pathname(s)	Copiar caminhos selecionados
+Open Selected Pathname(s)	Abrir caminhos selecionados
+Clear all results	Limpar todos os resultados
+Purge for every search	Limpar a cada pesquisa
+Word wrap long lines in results	Quebrar linhas longas nos resultados
+Prefer disk over open documents in this window	Preferir o disco aos documentos abertos nesta janela
+Results exceed 16 MiB. Select fewer lines.	Os resultados excedem 16 MiB. Selecione menos linhas.
+Copying results…	Copiando resultados…
+Results copied	Resultados copiados
+No file paths in this selection	Nenhum caminho de arquivo nesta seleção
+Cannot represent this path as text	Não é possível representar este caminho como texto
+File paths copied	Caminhos de arquivo copiados
+Open selected files?	Abrir os arquivos selecionados?
+Macros require an editable tab and one cursor	Macros requerem uma aba editável e um único cursor
+Macro clipboard limit is 1 MiB	O limite da área de transferência para macros é 1 MiB
+Select clipboard text up to 1 MiB	Selecione até 1 MiB de texto da área de transferência
+Macro cancelled. No changes made.	Macro cancelada. Nenhuma alteração foi feita.
+Check the tab or view. Switching requires a fixed repeat count and separate documents.	Verifique a aba ou a visualização. A alternância requer um número fixo de repetições e documentos separados.
+No match, missing bookmark, incompatible selection or playback limit reached. No changes made.	Sem ocorrências, marcador ausente, seleção incompatível ou limite de execução atingido. Nenhuma alteração foi feita.
+Running macro…	Executando macro…
+Macro cancelled because the document or selection changed	Macro cancelada porque o documento ou a seleção mudou
+Macro must consume text and fit to the end within limits. No changes made.	A macro precisa consumir texto e chegar ao fim dentro dos limites. Nenhuma alteração foi feita.
+No bookmarks in this tab	Nenhum marcador nesta aba
+Recording editor actions	Gravando ações do editor
+Change pages to edit other ranges. Save writes them together.	Mude de página para editar outros intervalos. Salvar grava todos juntos.
+Save pending edits before copying a line across ranges	Salve as edições pendentes antes de copiar uma linha que atravessa intervalos
+Save before jumping to a disk position	Salve antes de ir para uma posição no disco
+Save edited ranges before searching all pages	Salve os intervalos editados antes de pesquisar em todas as páginas
+The edited window exceeds 4 MiB	O trecho editado excede 4 MiB
+Pending edit limit reached. Save before changing ranges.	Limite de edições pendentes atingido. Salve antes de mudar de intervalo.
+File changed on disk. Your edits have been kept.	O arquivo mudou no disco. Suas edições foram mantidas.
+Maximum interval during continuous editing	Intervalo máximo durante a edição contínua
+Use the first line as the tab title for untitled documents	Usar a primeira linha como título da aba em documentos sem título
+Apply restrictions at this size	Aplicar restrições a partir deste tamanho
+Disable syntax highlighting	Desativar realce de sintaxe
+Disable completion and automatic pairs	Desativar preenchimento e pares automáticos
+Disable smart highlighting and tag matching	Desativar realce inteligente e correspondência de tags
+Activate	Ativar
+Add a folder…	Adicionar uma pasta…
+Backup folder unavailable	Pasta de backup indisponível
+Bookmarks cleared	Marcadores removidos
+Bookmarks require an editable document	Marcadores requerem um documento editável
+Change history cleared	Histórico de alterações limpo
+Choose Edit → Modify File Path to link this file on Mac	Escolha Editar → Modificar caminho do arquivo para vincular este arquivo no Mac
+Choose a name of 1–512 bytes	Escolha um nome de 1 a 512 bytes
+Choose an editable document	Escolha um documento editável
+Cleared marked text	Texto marcado limpo
+Close Document List	Fechar lista de documentos
+Close Document Map	Fechar mapa do documento
+Close dialog	Fechar janela
+Close folder panel	Fechar painel de pastas
+Close function list	Fechar lista de funções
+Close project panel	Fechar painel de projeto
+Close tab	Fechar aba
+Close the workspace XML tab before saving or choose Save As	Feche a aba XML do espaço de trabalho antes de salvar ou escolha Salvar como
+Column Editor requires an editable document	O Editor de coluna requer um documento editável
+Comparison requires two editable tabs	A comparação requer duas abas editáveis
+Confirm name	Confirmar nome
+Could not open another window · tabs restored here	Não foi possível abrir outra janela · abas restauradas aqui
+Could not read custom shortcuts	Não foi possível ler os atalhos personalizados
+Could not read settings · using defaults	Não foi possível ler os ajustes · usando os padrões
+Could not read syntax styles	Não foi possível ler os estilos de sintaxe
+Current file is outside the workspace	O arquivo atual está fora do espaço de trabalho
+Date and time inserted	Data e hora inseridas
+Document or bookmarks changed. Try again.	O documento ou os marcadores mudaram. Tente novamente.
+Document or selection changed. Insert the date again.	O documento ou a seleção mudou. Insira a data novamente.
+Document or selection changed. Try again.	O documento ou a seleção mudou. Tente novamente.
+Edit large file	Editar arquivo grande
+Enter a Unicode code point, such as U+1F980 or 129408	Digite um ponto de código Unicode, como U+1F980 ou 129408
+Enter a count from 1 to 10,000	Digite uma quantidade de 1 a 10.000
+Enter a positive line number	Digite um número de linha positivo
+Enter a valid UTF-8 byte offset outside a CRLF pair	Digite uma posição em bytes UTF-8 válida, fora de um par CRLF
+File changed. Search the open tab again.	O arquivo mudou. Pesquise novamente na aba aberta.
+File is hidden or unavailable in this folder	O arquivo está oculto ou indisponível nesta pasta
+Filter symbols	Filtrar símbolos
+Finding occurrences…	Localizando ocorrências…
+Finish file operations and close Compare before moving a tab	Conclua as operações de arquivo e feche a comparação antes de mover uma aba
+Finish file operations and close Compare before replacing	Conclua as operações de arquivo e feche a comparação antes de substituir
+Finish file operations and close Compare first	Conclua as operações de arquivo e feche a comparação primeiro
+Go to page	Ir para a página
+I'm going nowhere	Vou ficar por aqui
+Invalid date and time format	Formato de data e hora inválido
+Language, extension or file name	Linguagem, extensão ou nome de arquivo
+Line outside the file	Linha fora do arquivo
+Loading session…	Carregando sessão…
+Local profile unavailable. Reopen this panel after startup.	Perfil local indisponível. Reabra este painel após a inicialização.
+Macro cleared	Macro limpa
+Macro list changed in another window	A lista de macros foi alterada em outra janela
+Macro name	Nome da macro
+Macro stopped. Edit or recording too large.	Macro interrompida. Edição ou gravação grande demais.
+Macro stopped. Recording too large.	Macro interrompida. Gravação grande demais.
+Macros are being updated in another window	As macros estão sendo atualizadas em outra janela
+Move cancelled because the document changed	Movimentação cancelada porque o documento mudou
+Moved to Trash	Movido para o Lixo
+Moved to Trash · new edits kept in this tab	Movido para o Lixo · novas edições mantidas nesta aba
+No changes to save	Nenhuma alteração para salvar
+No closed files to reopen	Nenhum arquivo fechado para reabrir
+No matching language	Nenhuma linguagem correspondente
+No matching tabs to close	Nenhuma aba correspondente para fechar
+No other match for this selection	Nenhuma outra ocorrência desta seleção
+No styled text to copy	Nenhum texto com estilo para copiar
+No text with this style	Nenhum texto com este estilo
+Number of repetitions	Número de repetições
+Open	Abrir
+Open Folder as Workspace	Abrir pasta como espaço de trabalho
+Open two tabs to compare	Abra duas abas para comparar
+Opening editable buffer…	Abrindo o documento para edição…
+PDF exported	PDF exportado
+Paged files are read-only	Arquivos paginados são somente leitura
+Preparing document…	Preparando documento…
+Press an unused Command or Control combination, or Escape	Pressione uma combinação livre com Command ou Control, ou Escape
+Printing and PDF export require an editable document	A impressão e a exportação em PDF requerem um documento editável
+Project or folder name	Nome do projeto ou da pasta
+Record a macro first	Grave uma macro primeiro
+Record and stop a macro first	Grave uma macro e pare a gravação primeiro
+Recovered an earlier checkpoint	Um ponto de recuperação anterior foi restaurado
+Reload cancelled because the tab changed	Recarregamento cancelado porque a aba mudou
+Remove this definition from every tab?	Remover esta definição de todas as abas?
+Result changed. Run the search again.	O resultado mudou. Faça a pesquisa novamente.
+Result moved or outside the current page	O resultado mudou de lugar ou está fora da página atual
+Review the imported language and save it to enable its rules.	Revise a linguagem importada e salve-a para ativar suas regras.
+Save a copy or discard your edits before reloading	Salve uma cópia ou descarte suas edições antes de recarregar
+Save a document before copying its path	Salve o documento antes de copiar o caminho dele
+Save cancelled	Salvamento cancelado
+Save changes and finish file operations before monitoring	Salve as alterações e conclua as operações de arquivo antes de monitorar
+Save edits, unlock the tab and finish file operations first	Salve as edições, desbloqueie a aba e conclua as operações de arquivo primeiro
+Save this document first	Salve este documento primeiro
+Save this tab before monitoring	Salve esta aba antes de monitorar
+Save this tab first	Salve esta aba primeiro
+Select an editable document to insert text	Selecione um documento editável para inserir texto
+Select text first	Selecione texto primeiro
+Select text or place the caret in a word	Selecione texto ou coloque o cursor em uma palavra
+Select text to print or export	Selecione texto para imprimir ou exportar
+Selection changed. Try again.	A seleção mudou. Tente novamente.
+Session cancelled during replacement	Sessão cancelada durante a substituição
+Settings apply to this window only	Os ajustes valem só para esta janela
+Show all recent files	Mostrar todos os arquivos recentes
+Skipped invalid or conflicting shortcuts	Atalhos inválidos ou em conflito foram ignorados
+Sort Tabs	Ordenar abas
+Stop monitoring and finish file operations before changing modes	Pare o monitoramento e conclua as operações de arquivo antes de mudar de modo
+Stop monitoring before renaming	Pare o monitoramento antes de renomear
+Stopped because the document changed during save	Interrompido porque o documento mudou durante o salvamento
+Syntax highlighting requires an editable tab and the syntax build	O realce de sintaxe requer uma aba editável e a versão com suporte a sintaxe
+Tabs changed. Compare again.	As abas mudaram. Compare novamente.
+Text styles require a fully loaded document	Estilos de texto requerem um documento totalmente carregado
+The active document is read-only	O documento ativo é somente leitura
+The document changed. Reopen Column Editor to update its selection.	O documento mudou. Reabra o Editor de coluna para atualizar a seleção.
+The tab changed while opening the editable buffer	A aba mudou ao abrir o documento para edição
+This document is read-only	Este documento é somente leitura
+This tab has no file on disk	Esta aba não tem arquivo no disco
+Tree limit reached · collapse folders	Limite da árvore atingido · recolha pastas
+U+1F980 or 129408	U+1F980 ou 129408
+Unlock this tab before renaming	Desbloqueie esta aba antes de renomear
+Unlock this tab before saving, or use Save a Copy As	Desbloqueie esta aba antes de salvar ou use Salvar uma cópia como
+Use Find All or Replace All in a selection	Use Localizar tudo ou Substituir tudo em uma seleção
+Use Find All to search all pages	Use Localizar tudo para pesquisar em todas as páginas
+Use Save to write the edited range to the original file	Use Salvar para gravar o intervalo editado no arquivo original
+Use an editable document after file operations finish	Use um documento editável quando as operações de arquivo terminarem
+Use an editable document to redact text	Use um documento editável para tarjar texto
+Use an editable tab after file operations finish	Use uma aba editável quando as operações de arquivo terminarem
+Use one selection in an editable document	Use uma única seleção em um documento editável
+Wait for file operations to finish	Aguarde o fim das operações de arquivo
+Wait for replacement to finish	Aguarde o fim da substituição
+Wait for saving to finish	Aguarde o fim do salvamento
+Wait for session restore to finish	Aguarde o fim da restauração da sessão
+Wait for settings to load	Aguarde o carregamento dos ajustes
+Wait for settings to load and stop macro recording first	Aguarde o carregamento dos ajustes e pare a gravação da macro primeiro
+Wait for startup or replacement to finish	Aguarde o fim da inicialização ou da substituição
+Wait for the current page	Aguarde a página atual
+Windows	Janelas
+Workspace limit reached	Limite do espaço de trabalho atingido
+Workspace ready	Espaço de trabalho pronto
+Name:	Nome:
+times	vezes
+Path	Caminho
+Modified (UTC)	Modificado (UTC)
+Close Tabs	Fechar abas
+Go To…	Ir para…
+You are here:	Você está aqui:
+You want to go to:	Você quer ir para:
+You can’t go further than:	Você não pode passar de:
+Line number	Número da linha
+Byte offset	Posição em bytes
+Paged file	Arquivo paginado
+Scanned on demand	Verificado sob demanda
+No recent files	Nenhum arquivo recente
+Recent files	Arquivos recentes
+selected	selecionado(s)
+open	aberto(s)
+projects	projetos
+Enter a page from 1 to {}	Digite uma página de 1 a {}
+Enter a byte offset from 0 to {}	Digite uma posição em bytes de 0 a {}
+Enter a line from 1 to {}	Digite uma linha de 1 a {}
+Collapse	Recolher
+Expand	Expandir
+First	Primeira
+Last	Última
+Tail	Fim do arquivo
+Editing range	Editando intervalo
+Edit range	Editar intervalo
+other unsaved ranges	outro(s) intervalo(s) não salvo(s)
+pages	página(s)
+Expand all folders	Expandir todas as pastas
+Collapse all folders	Recolher todas as pastas
+Looking for line {}…	Procurando a linha {}…
+Large-file editing is enabled	A edição de arquivos grandes está ativada
+Save All finished. New changes remain unsaved	Salvar tudo foi concluído. Alterações novas continuam não salvas
+All changes saved	Todas as alterações foram salvas
+The file changed on disk. Reload before editing.	O arquivo mudou no disco. Recarregue antes de editar.
+Search cancelled	Pesquisa cancelada
+This pattern needs the whole file (limit 64 MiB) or a line exceeds the 8 MiB scan window. Use a bounded pattern or search the current page.	Este padrão precisa do arquivo inteiro (limite de 64 MiB) ou uma linha excede a janela de leitura de 8 MiB. Use um padrão limitado ou pesquise na página atual.
+Ext.	Ext.
+Locate current file	Mostrar arquivo atual
+Add to	Adicionar a
+New search	Nova pesquisa
+Open files	Arquivos abertos
+Saved	Salvo
+Restoring session…	Restaurando sessão…
+Recovery off	Recuperação desativada
+Checkpoint pending…	Ponto de recuperação pendente…
+Local recovery on	Recuperação local ativada
+Recovery unavailable	Recuperação indisponível
+Recovery failed	A recuperação falhou
+Restored {} unsaved tab(s)	Abas não salvas restauradas: {}
+Could not reopen {} file(s)	Arquivos que não puderam ser reabertos: {}
+Loaded {} session files	Arquivos da sessão carregados: {}
+Turn on local recovery?	Ativar a recuperação local?
+Turn off local recovery?	Desativar a recuperação local?
+Unsaved tabs will be stored as plain text in your private application support folder.	As abas não salvas serão guardadas como texto simples na sua pasta privada de suporte a aplicativos.
+This removes the current and previous checkpoints. Open documents stay in the editor.	Isso remove os pontos de recuperação atual e anterior. Os documentos abertos permanecem no editor.
+Save references to files on disk?	Salvar referências a arquivos no disco?
+This session excludes untitled tabs and unsaved edits. Your open documents stay unchanged.	Esta sessão não inclui abas sem título nem edições não salvas. Seus documentos abertos não serão alterados.
+Continue	Continuar
+Save Session	Salvar sessão
+Save changes before closing?	Salvar as alterações antes de fechar?
+Discard	Descartar
+Discard unsaved changes and quit?	Descartar as alterações não salvas e encerrar?
+Recovery is off or unavailable. Save your changes before quitting.	A recuperação está desativada ou indisponível. Salve suas alterações antes de encerrar.
+Quit cancelled. Review changes in all windows and try again.	Encerramento cancelado. Revise as alterações em todas as janelas e tente novamente.
+Discard and Quit	Descartar e encerrar
+Discard changes in this window?	Descartar as alterações nesta janela?
+Unsaved documents and projects in this window will be removed from recovery.	Os documentos e projetos não salvos desta janela serão removidos da recuperação.
+Discard and Close	Descartar e fechar
+Welcome	Boas-vindas
+Move tab to window	Mover aba para janela
+Session saved	Sessão salva
+Could not save session	Não foi possível salvar a sessão
+Desktop preferences reset	Preferências da área de trabalho redefinidas
+Local copy unavailable	Cópia local indisponível
+Using local settings	Usando os ajustes locais
+Language file unavailable	Arquivo de idioma indisponível
+Macro completed · {} run	Macro concluída · {} execução
+Macro completed · {} runs	Macro concluída · {} execuções
+Macro saved	Macro salva
+Macro removed	Macro removida
+Macro renamed	Macro renomeada
+Macro duplicated	Macro duplicada
+Shortcut saved	Atalho salvo
+Shortcut cleared	Atalho removido
+Working…	Processando…
+Save the document first	Salve o documento primeiro
+Save your changes before opening another application	Salve suas alterações antes de abrir outro aplicativo
+Invalid file name	Nome de arquivo inválido
+Opened in another application	Aberto em outro aplicativo
+Browser not installed	Navegador não instalado
+No default viewer for this file	Nenhum visualizador padrão para este arquivo
+NotepadRR is the default viewer for this file	O NotepadRR é o visualizador padrão deste arquivo
+Could not open this file in another application	Não foi possível abrir este arquivo em outro aplicativo
+Select a word or up to 4096 bytes of text	Selecione uma palavra ou até 4096 bytes de texto
+Could not save preferences	Não foi possível salvar as preferências
+Settings storage unavailable	Armazenamento de ajustes indisponível
+Could not save settings	Não foi possível salvar os ajustes
+Cloud settings unavailable	Ajustes na nuvem indisponíveis
+Folder unavailable	Pasta indisponível
+Preferences reset	Preferências redefinidas
+Choose	Escolher
+Unmapped or merged	Não mapeados ou mesclados
+Menu	Menu
+Show in File Manager	Mostrar no gerenciador de arquivos
+Open Folder in File Manager	Abrir pasta no gerenciador de arquivos
+Show Backups in File Manager	Mostrar backups no gerenciador de arquivos
+Applies to Save and Save All. Copies stay on this computer until you delete them.	Vale para Salvar e Salvar tudo. As cópias ficam neste computador até você excluí-las.
+Save and Save All use a private folder on this computer.	Salvar e Salvar tudo usam uma pasta privada neste computador.
+An existing settings file will be loaded. Documents and local paths stay on this computer.	Se já houver um arquivo de ajustes, ele será carregado. Os documentos e caminhos locais ficam neste computador.
+A newer release is missing its Linux package or checksum. Try again later.	Falta o pacote para Linux ou a soma de verificação de uma versão mais nova. Tente novamente mais tarde.
+Choose Edit → Modify File Path to link this file on this computer	Escolha Editar → Modificar caminho do arquivo para vincular este arquivo neste computador
+Delimiter selection (Ctrl+double-click)	Seleção por delimitador (Ctrl+clique duplo)
+Ctrl+click to open HTTP and HTTPS links	Ctrl+clique para abrir links HTTP e HTTPS
+Ctrl+Space shows suggestions on demand.	Ctrl+Espaço mostra sugestões quando você quiser.
+Show switcher on Ctrl+Tab	Mostrar alternador com Ctrl+Tab
+Release Ctrl to switch · Esc to cancel	Solte Ctrl para alternar · Esc para cancelar
+Not available here. Right-click the title bar for the window menu.	Não disponível aqui. Clique com o botão direito na barra de título para ver o menu da janela.
+Maximize	Maximizar
+Restore	Restaurar
+Full Screen	Tela cheia
+Use Ctrl, Super or F1–F24. Escape cancels.	Use Ctrl, Super ou F1–F24. Escape cancela.
+Rename File	Renomear arquivo
+The file stays in its current folder. Unsaved edits stay in this tab.	O arquivo permanece na pasta atual. As edições não salvas permanecem nesta aba.
+New filename	Novo nome do arquivo
+Insert Date and Time	Inserir data e hora
+Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	Use um padrão de data como yyyy-MM-dd HH:mm:ss. Coloque palavras literais entre aspas simples.
+Date and time format	Formato de data e hora
+Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	Seu ambiente de trabalho define qual aplicativo abre cada tipo de arquivo. Escolha o NotepadRR nas configurações dele ou clique com o botão direito em um arquivo no gerenciador de arquivos e escolha Abrir com.
+File changed. Nothing moved.	O arquivo mudou. Nada foi movido.
+Could not move this file to the Trash	Não foi possível mover este arquivo para o Lixo
+Open dialog unavailable	Janela de abertura indisponível
+Quit {}	Encerrar {}
+NotepadRR {0} is available. You have {1}.	O NotepadRR {0} está disponível. Você tem a versão {1}.
+NotepadRR {} is up to date.	O NotepadRR {} está atualizado.
+No public release found on GitHub. You have {}.	Nenhuma versão pública encontrada no GitHub. Você tem a versão {}.
+1 position	1 posição
+{} positions	{} posições
+Enabled. Right-click a folder background for New File or a text file for Open with {}.	Ativado. Clique com o botão direito no fundo de uma pasta para Novo arquivo ou em um arquivo de texto para Abrir com {}.
+Off. In Login Items & Extensions, find {} (nrr) under By App. Click ⓘ and enable File Provider (Finder on earlier macOS versions).	Desativado. Em Itens de Início de Sessão e Extensões, encontre {} (nrr) em Por App. Clique em ⓘ e ative o Provedor de Arquivos (Finder em versões anteriores do macOS).
+Loaded page only	Só a página carregada
+Full file path	Caminho completo do arquivo
+Created	Criado
+Modified	Modificado
+Bytes on disk	Bytes no disco
+Document	Documento
+Scope	Escopo
+Characters without line endings	Caracteres sem fins de linha
+Words	Palavras
+Document length (UTF-8 bytes)	Tamanho do documento (bytes UTF-8)
+Selected characters	Caracteres selecionados
+Selected UTF-8 bytes	Bytes UTF-8 selecionados
+Selection ranges	Intervalos de seleção
+Search “{}”	Pesquisar “{}”
+{0} hits in {1} files	{0} ocorrência(s) em {1} arquivo(s)
+limit reached	limite atingido
+An independent project bringing the Notepad++ experience to macOS in Rust.	Um projeto independente que leva a experiência do Notepad++ ao macOS em Rust.
+An independent project bringing the Notepad++ experience to Linux in Rust.	Um projeto independente que leva a experiência do Notepad++ ao Linux em Rust.
+Version	Versão
+Debug Info	Informações de depuração
+All lines are already bookmarked	Todas as linhas já têm marcador
+Copy some text before replacing bookmarked lines	Copie algum texto antes de substituir as linhas com marcador
+Inverting would exceed 10,000 bookmarks	A inversão ultrapassaria 10.000 marcadores
+No bookmarked lines in this tab	Nenhuma linha com marcador nesta aba
+Over 10,000 bookmarks. Clear bookmarks or narrow your search.	Mais de 10.000 marcadores. Limpe os marcadores ou restrinja a pesquisa.
+Replacement exceeds 16 MiB. Copy less text or use fewer bookmarks.	A substituição excede 16 MiB. Copie menos texto ou use menos marcadores.
+Column edited at 1 position	Coluna editada em 1 posição
+Enter the text to insert.	Digite o texto a inserir.
+Choose an XML file up to 4 MiB	Escolha um arquivo XML de até 4 MiB
+Import Function List XML	Importar XML da Lista de funções
+Import completion API XML	Importar XML da API de preenchimento
+Remove imported API and Function List?	Remover a API e a Lista de funções importadas?
+Copy Full File Path	Copiar caminho completo do arquivo
+Selection changed	A seleção mudou
+Selection found	Seleção encontrada
+Selection found · wrapped	Seleção encontrada · pesquisa reiniciada
+Classic Mac output disabled	Saída do Mac clássico desativada
+Save to write classic Mac CR line endings	Salve para gravar fins de linha CR do Mac clássico
+Another tab already uses this path.	Outra aba já usa este caminho.
+Could not lay out the document	Não foi possível montar o layout do documento
+Could not open the print panel.	Não foi possível abrir a janela de impressão.
+Could not start printing. Check the default printer.	Não foi possível iniciar a impressão. Verifique a impressora padrão.
+Document output failed	A saída do documento falhou
+Editing enabled	Edição ativada
+File changed or protected. Nothing moved.	Arquivo alterado ou protegido. Nada foi movido.
+Move this file to the Trash?	Mover este arquivo para o Lixo?
+Move to Trash	Mover para o Lixo
+No backups for this file yet	Ainda não há backups deste arquivo
+Printing cancelled because the active document changed.	Impressão cancelada porque o documento ativo mudou.
+Rename failed	Não foi possível renomear
+Save dialog unavailable	Janela de salvamento indisponível
+Cancelled	Cancelado
+Choose an absolute directory path	Escolha um caminho de pasta absoluto
+Enter decimal code points in order, from 0 to 1114111.	Digite pontos de código decimais em ordem, de 0 a 1114111.
+Match found	Ocorrência encontrada
+No character in range	Nenhum caractere no intervalo
+Wrapped to the bottom	Pesquisa retomada do fim
+Wrapped to the top	Pesquisa retomada do início
+Cancelled · no documents changed	Cancelado · nenhum documento alterado
+Cancelled · nothing written	Cancelado · nada foi gravado
+Documents changed. Try again.	Os documentos mudaram. Tente novamente.
+Open files changed. Try again.	Os arquivos abertos mudaram. Tente novamente.
+Over 64 MiB of output. Narrow your search.	Mais de 64 MiB de saída. Restrinja a pesquisa.
+Replace and save files on disk?	Substituir e salvar os arquivos no disco?
+Replace in opened documents?	Substituir nos documentos abertos?
+Use Undo in each tab to revert. Files will stay unsaved.	Use Desfazer em cada aba para reverter. Os arquivos continuarão não salvos.
+Changes on disk cannot be undone in the editor.	As alterações no disco não podem ser desfeitas no editor.
+Document changed. Try again.	O documento mudou. Tente novamente.
+Over 50,000 highlights. Clear this style or narrow your search.	Mais de 50.000 realces. Limpe este estilo ou restrinja a pesquisa.
+Could not install nrr	Não foi possível instalar o nrr
+Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	Cria em ~/.local/bin um link para esta cópia do NotepadRR. Os ajustes do shell e os comandos existentes não serão alterados.
+Install	Instalar
+Install the nrr command?	Instalar o comando nrr?
+nrr installed	nrr instalado
+Copy file name	Copiar nome do arquivo
+Copy path	Copiar caminho
+Remove All	Remover tudo
+unavailable	indisponível
+Redact up to 16 MiB at a time	Tarje até 16 MiB por vez
+Select text to redact	Selecione o texto a tarjar
+Select up to 10,000 separate ranges	Selecione até 10.000 trechos separados
+Macros are stored locally in plain text, including inserted text and search terms.	As macros são guardadas localmente em texto simples, incluindo o texto inserido e os termos de pesquisa.
+Use Record, edit or search, then Stop to save a new macro.	Use Gravar, edite ou pesquise e depois use Parar para salvar uma nova macro.
+Select a smaller area for the column edit.	Selecione uma área menor para a edição em coluna.
+Select two or more lines first.	Selecione duas ou mais linhas primeiro.
+Select up to 5,000 insertion points.	Selecione até 5.000 pontos de inserção.
+Select up to 5,000 lines for the column edit.	Selecione até 5.000 linhas para a edição em coluna.
+Select up to 5,000 lines.	Selecione até 5.000 linhas.
+The column edit exceeds 32 MiB. Select a smaller area.	A edição em coluna excede 32 MiB. Selecione uma área menor.
+Log rotated	Log rotacionado
+Log truncated	Log truncado
+Log updated	Log atualizado
+Monitoring	Monitorando
+Pause	Pausar
+Paused	Pausado
+Resume	Retomar
+First 2,000 symbols	Primeiros 2.000 símbolos
+No matching symbols	Nenhum símbolo correspondente
+No symbols found	Nenhum símbolo encontrado
+Indexing…	Indexando…
+Available for editable files up to 2 MiB.	Disponível para arquivos editáveis de até 2 MiB.
+{} symbols	Símbolos: {}
+Dec	Dec
+Hex	Hex
+Comparing…	Comparando…
+Comparison is limited to 2 MiB and 50,000 lines per tab.	A comparação é limitada a 2 MiB e 50.000 linhas por aba.
+Comparison is limited to 2 MiB per tab.	A comparação é limitada a 2 MiB por aba.
+Document text	Texto do documento
+Other document	Outro documento
+No text differences	Nenhuma diferença de texto
+Cancel to save the workspace first. Files on disk stay in place.	Cancele para salvar o espaço de trabalho primeiro. Os arquivos no disco permanecem no lugar.
+Choose File…	Escolher arquivo…
+Discard changes to this workspace?	Descartar as alterações neste espaço de trabalho?
+Nested items will also leave the project. Files on disk stay in place.	Os itens aninhados também sairão do projeto. Os arquivos no disco permanecem no lugar.
+Remove this item from the workspace?	Remover este item do espaço de trabalho?
+Workspace	Espaço de trabalho
+Workspace save dialog unavailable	Janela para salvar o espaço de trabalho indisponível
+Add Files from Directory…	Adicionar arquivos da pasta…
+Add Files…	Adicionar arquivos…
+Add Folder	Adicionar pasta
+Add New Project	Adicionar novo projeto
+Import Folder Contents	Importar conteúdo da pasta
+Modify File Path…	Modificar caminho do arquivo…
+Move Down	Mover para baixo
+Move Up	Mover para cima
+New Workspace	Novo espaço de trabalho
+Open Workspace…	Abrir espaço de trabalho…
+Reload Workspace	Recarregar espaço de trabalho
+Cannot use shortcuts.xml	Não é possível usar shortcuts.xml
+Export shortcuts.xml	Exportar shortcuts.xml
+Validate shortcuts.xml	Validar shortcuts.xml
+Review shortcuts.xml	Revisar shortcuts.xml
+Import	Importar
+Settings changed. Review again.	Os ajustes mudaram. Revise novamente.
+No additional occurrence to undo	Nenhuma ocorrência adicional para desfazer
+No matching occurrences	Nenhuma ocorrência correspondente
+Select up to 5,000 occurrences	Selecione até 5.000 ocorrências
+Choose a UDL file under 1 MiB.	Escolha um arquivo UDL com menos de 1 MiB.
+Definition removed	Definição removida
+Enter both block comment markers.	Digite os dois símbolos do comentário de bloco.
+Ignore case	Ignorar maiúsculas
+Use a language name of 1–48 characters.	Use um nome de linguagem de 1 a 48 caracteres.
+Use a single token per marker, up to 40 bytes.	Use uma única palavra por símbolo, de até 40 bytes.
+Use at most 2,048 keywords and 32 KiB.	Use no máximo 2.048 palavras-chave e 32 KiB.
+Window level unavailable	Nível da janela indisponível
+✓ Ignore case	✓ Ignorar maiúsculas
+Matches: {}	Ocorrências: {}
+Match on line {}	Ocorrência na linha {}
+Matches marked: {}	Ocorrências marcadas: {}
+Matches marked: {0} · Bookmarked lines: {1}	Ocorrências marcadas: {0} · Linhas com marcador: {1}
+Matches styled: {}	Ocorrências com estilo: {}
+Copied {} bytes	{} bytes copiados
+Bookmark on line {}	Marcador na linha {}
+Recorded {} steps	{} passos gravados
+Column edited at {} positions	Coluna editada em {} posições
+Bookmarks inverted · {}	Marcadores invertidos · {}
+Relink the missing project file	Revincule o arquivo de projeto ausente
+Copy saved to {}	Cópia salva em {}
+Renamed to {}	Renomeado para {}
+Could not save {}	Não foi possível salvar {}
+Saved {}	{} salvo
+Reloaded as {}	Recarregado como {}
+Save to write {}	Salve para gravar em {}
+Normal	Normal
+Read only · editing locked	Somente leitura · edição bloqueada
+Opening…	Abrindo…
+Choose File	Escolher arquivo
+Add to Project	Adicionar ao projeto
+Open Workspace	Abrir espaço de trabalho
+Search Here	Pesquisar aqui
+Document, selection or marks changed. Try again.	O documento, a seleção ou as marcas mudaram. Tente novamente.
+Place the cursor in the document.	Coloque o cursor no documento.
+No more matching occurrences	Não há mais ocorrências
+Place the caret beside a matching brace	Coloque o cursor ao lado de uma chave correspondente
+Import UDL XML	Importar XML da UDL
+Choose shortcuts.xml	Escolher shortcuts.xml
+Phrase not found	Texto não encontrado
+Search failed	A pesquisa falhou
+Run and Save Macros	Executar e salvar macros
+Language exported.	Linguagem exportada.
+Strike	Tachado
+Panel {}:	Painel {}:

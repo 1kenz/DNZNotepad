@@ -1,0 +1,1484 @@
+. matches newline	. satır sonuyla eşleşir
+1st Style	1. Stil
+2nd Style	2. Stil
+3rd Style	3. Stil
+4th Style	4. Stil
+5th Style	5. Stil
+Add Block Comment	Blok Yorumu Ekle
+Add Column Cursors	Sütun İmleçleri Ekle
+Add Line Comment	Satır Yorumu Ekle
+Add files or folders on the left. Check the panels to include on the right.	Soldan dosya veya klasör ekleyin. Sağdan aranacak panelleri seçin.
+Add files or folders…	Dosya veya klasör ekle…
+Advanced Find…	Gelişmiş Arama…
+Advanced find  ⇧⌘F	Gelişmiş arama  ⇧⌘F
+All Styles	Tüm Stiller
+Always	Her zaman
+Appearance	Görünüm
+Applies to Save and Save All. Copies stay on this Mac until you delete them.	Kaydet ve Tümünü Kaydet için geçerlidir. Kopyalar siz silene kadar bu Mac'te kalır.
+Apply	Uygula
+Ascending Ignoring Case	Artan (harf boyutunu yoksay)
+Auto-Completion	Otomatik tamamlama
+Auto-indent	Otomatik girinti
+Backup	Yedekleme
+Backup on save	Kaydederken yedekle
+Backward direction	Geriye doğru
+Behavior	Davranış
+Blank Operations	Boşluk İşlemleri
+Blue	Mavi
+Bookmark	Yer İmi
+Bookmark line	Satıra yer imi ekle
+Browse for directory	Klasör seç
+By Length Ascending	Kısadan Uzuna
+By Length Descending	Uzundan Kısaya
+Cancel	İptal
+Change History	Değişiklik Geçmişi
+Char	Kar.
+Character Panel	Karakter Paneli
+Check for Updates…	Güncellemeleri Denetle…
+Choose language  ⌥⌘L	Dil seç  ⌥⌘L
+Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	NotepadRR ile açılacak uzantıları seçin. Uzantı veya dil arayıp geçerli varsayılan uygulamayı inceleyin.
+Clear	Temizle
+Clear 1st Style	1. Stili Temizle
+Clear 2nd Style	2. Stili Temizle
+Clear 3rd Style	3. Stili Temizle
+Clear 4th Style	4. Stili Temizle
+Clear 5th Style	5. Stili Temizle
+Clear All Marks	İşaretleri Temizle
+Clear All Styles	Tüm Stilleri Temizle
+Clear Bookmarks	Yer İmlerini Temizle
+Clear Recording	Kaydı Temizle
+Clear Style	Stili Temizle
+Clear clipboard history	Pano geçmişini temizle
+Clear history	Geçmişi temizle
+Clipboard History	Pano Geçmişi
+Clone to Other View	Diğer Görünümde Klonla
+Close	Kapat
+Close All	Tümünü Kapat
+Close All Unchanged	Değişmeyenleri Kapat
+Close All but Active Document	Etkin Belge Dışındakileri Kapat
+Close All but Pinned Documents	Sabitlenmemiş Belgeleri Kapat
+Close All to the Left	Soldakileri Kapat
+Close All to the Right	Sağdakileri Kapat
+Close Multiple Documents	Birden Fazla Belgeyi Kapat
+Close Tab	Sekmeyi Kapat
+Close preferences	Tercihleri kapat
+Close search	Aramayı kapat
+Close tab  ⌘W	Sekmeyi kapat  ⌘W
+Close window	Pencereyi kapat
+Column Editor	Sütun Düzenleyici
+Column Editor…	Sütun Düzenleyici…
+Comments	Yorumlar
+Compare Editors	Belgeleri Karşılaştır
+Compare editors  ⌥⌘D	Belgeleri karşılaştır  ⌥⌘D
+Complete Word	Sözcüğü Tamamla
+Content Length Ascending	İçerik uzunluğu (artan)
+Content Length Descending	İçerik uzunluğu (azalan)
+Control-Space shows suggestions on demand.	Önerileri görmek için Control-Boşluk tuşlarına basın.
+Convert Spaces to Tabs (All)	Tüm Boşlukları Sekmeye Dönüştür
+Convert Spaces to Tabs (Leading Only)	Baştaki Boşlukları Sekmeye Dönüştür
+Convert Tabs to Spaces	Sekmeleri Boşluğa Dönüştür
+Convert to CRLF	CRLF'ye Dönüştür
+Convert to Character Set	Karakter Kümesine Dönüştür
+Convert to LF	LF'ye Dönüştür
+Convert to UTF-16 BE	UTF-16 BE'ye Dönüştür
+Convert to UTF-16 LE	UTF-16 LE'ye Dönüştür
+Convert to UTF-8	UTF-8'e Dönüştür
+Convert to UTF-8 BOM	UTF-8 BOM'a Dönüştür
+Convert to Windows-1252	Windows-1252'ye dönüştür
+Convert to Windows-1254	Windows-1254'e dönüştür
+Copy	Kopyala
+Copy  ⌘C	Kopyala  ⌘C
+Copy Bookmarked Lines	İşaretli Satırları Kopyala
+Copy Marked Text	İşaretli Metni Kopyala
+Copy Styled Text	Renkli Metni Kopyala
+Copy or cut text in the editor to add it here.	Buraya eklemek için belgede metin kopyalayın veya kesin.
+Count	Say
+Current Line Indicator	Etkin satır göstergesi
+Current document	Geçerli belge
+Current page only	Yalnızca bu sayfa
+Custom decimal range	Özel ondalık aralık
+Cut	Kes
+Cut  ⌘X	Kes  ⌘X
+Cut Bookmarked Lines	İşaretli Satırları Kes
+Paste to (Replace) Bookmarked Lines	İşaretli Satırları Pano İçeriğiyle Değiştir
+Dark	Koyu
+Dark Mode	Koyu mod
+Decimals (Comma) Ascending	Virgüllü Sayılar (artan)
+Decimals (Comma) Descending	Virgüllü Sayılar (azalan)
+Decrease Font Size	Yazıyı Küçült
+Default Style	Varsayılan stil
+Default editor	Varsayılan düzenleyici
+Define your language…	Dil Tanımla…
+Delete Lines	Satırları Sil
+Descending Ignoring Case	Azalan (harf boyutunu yoksay)
+Directory	Klasör
+Directory:	Klasör:
+Disable wrap for current tab	Kaydırmayı kapat
+Display	Gösterim
+Display line numbers	Satır numaralarını göster
+Distraction Free Mode	Odak Modu
+Document List	Belge Listesi
+Document Map	Belge Haritası
+Done	Bitti
+Double click to close document	Çift tıklayarak belgeyi kapat
+Down	Aşağı
+Draw a colored bar on active tab	Etkin sekmede renkli çizgi göster
+Duplicate Lines	Satırları Çoğalt
+Edit	Düzen
+Edit Large File	Büyük Dosyayı Düzenle
+Editing 1	Düzenleme 1
+Editing 2	Düzenleme 2
+Enable auto-completion on each input	Yazarken otomatik tamamlamayı etkinleştir
+Enable wrap for current tab	Satırları kaydır
+Encoding	Kodlama
+Exit Distraction Free Mode  ·  Esc	Odak Modundan Çık  ·  Esc
+Exit comparison  ⌥⌘D	Karşılaştırmadan çık  ⌥⌘D
+Exit full screen	Tam ekrandan çık
+Export Notepad++ Session…	Notepad++ Oturumu Dışa Aktar…
+Export as PDF…	PDF Olarak Dışa Aktar…
+Extended (\n, \r, \t)	Genişletilmiş (\n, \r, \t)
+File	Dosya
+File Association	Dosya ilişkileri
+Fill Find field with selected text	Arama alanını seçili metinle doldur
+Fill Find in Files directory from the active document	Dosyalarda Bul klasörünü etkin belgeden al
+Filters	Filtreler
+Filters:	Filtreler:
+Find	Bul
+Find  ⌘F	Bul  ⌘F
+Find All	Tümünü Bul
+Find All in All Opened Documents	Açık Belgelerde Tümünü Bul
+Find All in All Pages	Tüm Sayfalarda Bul
+Find All in Current Document	Bu Belgede Tümünü Bul
+Find All in Selection	Seçimde Tümünü Bul
+Find All on Page	Sayfada Tümünü Bul
+Find Characters in Range	Aralıktaki Karakterleri Bul
+Find Characters in Range…	Aralıktaki Karakterleri Bul…
+Find Mark	Arama işareti
+Find Mark Style	Arama İşaretleri
+Find Next	Sonrakini Bul
+Find Previous	Öncekini Bul
+Find in Files	Dosyalarda Bul
+Find in Files…	Dosyalarda Bul…
+Find in Projects	Projelerde Bul
+Find in Projects…	Projelerde Bul…
+Find next	Sonrakini bul
+Find previous	Öncekini bul
+Find text in the active document or all open tabs.	Etkin belgede veya tüm açık sekmelerde metin bulun.
+Find what	Aranan
+Find what:	Aranan:
+Finder context menu	Finder bağlam menüsü
+First Page	İlk Sayfa
+First Tab	İlk Sekme
+First code point	İlk kod noktası
+Focus Other Editor	Diğer Görünüme Geç
+Fold All	Tümünü Katla
+Fold Level	Düzeyi Katla
+Fold all  ⌥⌘[	Tümünü katla  ⌥⌘[
+Folder as Workspace	Klasör Çalışma Alanı
+Font	Yazı tipi
+Font size	Yazı boyutu
+Format	Biçim
+From character	Başlangıç karakteri
+Full File Name Path	Tam dosya yolu
+Full screen · Option-click to zoom	Tam ekran · Büyütmek için Option ile tıklayın
+Function List	İşlev Listesi
+Function Parameters	İşlev Parametreleri
+General	Genel
+Global Styles	Genel stiller
+Go	Git
+Go To	Git
+Go to Line…	Satıra Git…
+Go to Matching Brace	Eşleşen Ayraca Git
+Go to line	Satıra git
+Green	Yeşil
+Hex case	Onaltılık harfler
+Hide	Gizle
+Hide when only one tab is open	Tek sekme açıkken gizle
+Highlight all	Tümünü vurgula
+Highlight matching text in the active document.	Etkin belgede eşleşen metni vurgulayın.
+Horizontal Scrolling	Yatay Kaydırma
+Icon size	Simge boyutu
+Ignore Case and Whole Word	Harf Boyutunu ve Sözcük Sınırını Yoksay
+In all sub-folders	Alt klasörlerde
+In hidden folders	Gizli klasörlerde
+In selection	Seçimde
+Increase Font Size	Yazıyı Büyüt
+Increase by	Artış
+Incremental Search	Yazarken Ara
+Indent Guide	Girinti kılavuzu
+Indent Settings	Girinti ayarları
+Indentation	Girinti
+Initial number	İlk sayı
+Insert	Ekle
+Insert Column Numbers	Sütuna Numara Ekle
+Install nrr Command…	nrr Komutunu Kur…
+Integers Ascending	Tam Sayılar (artan)
+Integers Descending	Tam Sayılar (azalan)
+Interface language	Arayüz dili
+Invert Bookmarks	Yer İmlerini Tersine Çevir
+Invert Case	Büyük/Küçük Harf Değiştir
+Join Lines	Satırları Birleştir
+Join editors  ⌥⌘2	Düzenleyicileri birleştir  ⌥⌘2
+Jump Down	Sonrakine Git
+Jump Up	Öncekine Git
+Jump to Line	Satıra Git
+Keep Find dialog open after Find All	Tümünü Bul işleminden sonra pencereyi açık tut
+Keep a copy of the previous version	Önceki sürümün bir kopyasını sakla
+Keywords and words	Anahtar sözcükler ve sözcükler
+Language	Dil
+Language Menu	Dil menüsü
+Language keywords	Dilin anahtar sözcükleri
+Large icons	Büyük simgeler
+Last Page	Son Sayfa
+Last Tab	Son Sekme
+Last code point	Son kod noktası
+Leading	Dolgu
+Light	Açık
+Line	Satır
+Line Number	Satır numarası
+Line Wrap	Satır kaydırma
+Line numbers	Satır numaraları
+Lines	Satırlar
+Load Session…	Oturumu Yükle…
+Locale Order Ascending	Yerel Alfabe (artan)
+Locale Order Descending	Yerel Alfabe (azalan)
+Lock (no drag and drop)	Sürükleyip bırakmayı kilitle
+Look & feel	Görsel ayarlar
+Lower Case a–f	Küçük harf a–f
+Lowercase	Küçük Harf
+Macro	Makro
+Macros	Makrolar
+Main Menu	Ana Menü
+Main menu	Ana menü
+Manage Finder Extensions…	Finder uzantılarını yönet…
+Manage file associations…	Dosya ilişkilerini yönet…
+Margins/Border/Edge	Kenar boşlukları
+Mark	İşaretle
+Mark All	Tümünü İşaretle
+Mark…	İşaretle…
+Match Case	Büyük/Küçük Harf Eşleştir
+Match Case and Whole Word	Harf Boyutunu ve Tam Sözcüğü Eşleştir
+Match Whole Word	Tam Sözcüğü Eşleştir
+Match case	Büyük/küçük harf eşleştir
+Match whole word only	Yalnızca tam sözcükler
+Matching Braces	Eşleşen Ayraçlar
+Max. number of entries	En fazla kayıt sayısı
+Maximum Find All results	En fazla sonuç sayısı
+Minimize	Simge durumuna küçült
+Modified Time Ascending	Değişiklik tarihi (artan)
+Modified Time Descending	Değişiklik tarihi (azalan)
+Monitoring (tail -f)	Günlüğü İzle (tail -f)
+Monitoring (tail -f)  ⇧⌘Y	Günlüğü izle (tail -f)  ⇧⌘Y
+More Sort Options	Diğer Sıralama Seçenekleri
+Move Lines Down	Satırları Aşağı Taşı
+Move Lines Up	Satırları Yukarı Taşı
+Move Tab Backward	Sekmeyi Geri Taşı
+Move Tab Forward	Sekmeyi İleri Taşı
+Move Tab to New Window	Sekmeyi Yeni Pencereye Taşı
+Move Tab to Other Window…	Sekmeyi Başka Pencereye Taşı…
+Move to Trash…	Çöp Sepetine Taşı…
+Name	Ad
+Name A to Z	Ada göre A'dan Z'ye
+Name Z to A	Ada göre Z'den A'ya
+New  ⌘N	Yeni  ⌘N
+New Document	Yeni belge
+New File	Yeni Dosya
+New Tab	Yeni Sekme
+New Window	Yeni Pencere
+Next	Sonraki
+Next Bookmark	Sonraki Yer İmi
+Next Page	Sonraki Sayfa
+Next Saved Change	Sonraki Kaydedilmiş Değişiklik
+Next Search Result	Sonraki Sonuç
+Next Tab	Sonraki Sekme
+Next Unsaved Change	Sonraki Kaydedilmemiş Değişiklik
+No Color	Renksiz
+Non-ASCII (128 and higher)	ASCII dışı (128 ve üstü)
+Non-Printing Characters	Yazdırılmayan karakterler
+None	Yok
+Number to Insert	Eklenecek sayı
+OK	Tamam
+Occurrences	Eşleşmeler
+Offset	Bayt konumu
+On losing focus	Odak dışındayken
+Only File Name	Yalnızca dosya adı
+Only when the editor has focus	Yalnızca düzenleyici odaktayken
+Open  ⌘O	Aç  ⌘O
+Open File…	Dosya Aç…
+Open Folder as Workspace…	Klasörü Çalışma Alanı Olarak Aç…
+Open Folder…	Klasör Aç…
+Open Log…	Günlük Aç…
+Open a document to choose its language.	Dilini seçmek için bir belge açın.
+Open as Windows-1252…	Windows-1252 olarak aç…
+Open as Windows-1254…	Windows-1254 olarak aç…
+Open with Encoding	Kodlama Seçerek Aç
+Open…	Aç…
+Orange	Turuncu
+Page	Sayfa
+Paged files are read-only.	Sayfalı dosyalar salt okunurdur.
+Paste	Yapıştır
+Paste  ⌘V	Yapıştır  ⌘V
+Path A to Z	Yola göre A'dan Z'ye
+Path Z to A	Yola göre Z'den A'ya
+Pin Tab	Sekmeyi Sabitle
+Play Last Macro	Son Makroyu Çalıştır
+Play macro  ⌥⌘P	Makroyu çalıştır  ⌥⌘P
+Preferences	Tercihler
+Preferences…	Tercihler…
+Preview	Önizleme
+Previous	Önceki
+Previous Bookmark	Önceki Yer İmi
+Previous Page	Önceki Sayfa
+Previous Saved Change	Önceki Kaydedilmiş Değişiklik
+Previous Search Result	Önceki Sonuç
+Previous Tab	Önceki Sekme
+Previous Unsaved Change	Önceki Kaydedilmemiş Değişiklik
+Print  ⌘P	Yazdır  ⌘P
+Print…	Yazdır…
+Project	Proje
+Project Panel 1	Proje Paneli 1
+Project Panel 2	Proje Paneli 2
+Project Panel 3	Proje Paneli 3
+Proper Case	Sözcük Başlarını Büyüt
+Proper Case (blend)	Sözcük Başlarını Büyüt (karma)
+Purge for each search	Her aramada temizle
+Purple	Mor
+Randomize Line Order	Satırları Karıştır
+Read Only	Salt Okunur
+Read only	Salt okunur
+Recent Files	Son Dosyalar
+Recent Files History	Son dosyalar
+Recent Files…	Son Dosyalar…
+Recent files…	Son dosyalar…
+Record macro  ⌥⌘R	Makro kaydet  ⌥⌘R
+Recovery stores unsaved text locally. Turning it off removes the saved session.	Kurtarma, kaydedilmemiş metinleri bu bilgisayarda saklar. Kapatırsanız kayıtlı oturum silinir.
+Red	Kırmızı
+Redo	Yinele
+Redo  ⇧⌘Z	Yinele  ⇧⌘Z
+Reduce	Daralt
+Refresh	Yenile
+Regular expression	Düzenli ifade
+Reload from Disk	Diskten Yeniden Yükle
+Remove Blank Lines	Yalnızca Boşluk İçeren Satırları Sil
+Remove Block Comment	Blok Yorumunu Kaldır
+Remove Bookmarked Lines	İşaretli Satırları Sil
+Remove Consecutive Duplicate Lines	Art Arda Yinelenen Satırları Sil
+Remove Duplicate Lines	Yinelenen Satırları Sil
+Remove Empty Lines	Boş Satırları Sil
+Remove Line Comment	Satır Yorumunu Kaldır
+Remove Unmarked Lines	İşaretsiz Satırları Sil
+Rename…	Yeniden Adlandır…
+Reopen Closed Tab	Kapatılan Sekmeyi Yeniden Aç
+Reopen with Encoding	Kodlama Seçerek Yeniden Aç
+Repeat	Tekrar
+Replace	Değiştir
+Replace  ⌥⌘F	Değiştir  ⌥⌘F
+Replace All	Tümünü Değiştir
+Replace All in All Opened Documents	Açık Belgelerde Tümünü Değiştir
+Replace a selected match or find the next one.	Seçili eşleşmeyi değiştirin veya sonrakini bulun.
+Replace in Files	Dosyalarda Değiştir
+Replace in Projects	Projelerde Değiştir
+Replace with	Yeni metin
+Replace with:	Yeni metin:
+Reset Font Size	Yazı Boyutunu Sıfırla
+Reset preferences	Tercihleri sıfırla
+Reset size	Boyutu sıfırla
+Reverse Line Order	Satır Sırasını Ters Çevir
+Run a Macro Multiple Times…	Makroyu Birden Çok Kez Çalıştır…
+Save	Kaydet
+Save  ⌘S	Kaydet  ⌘S
+Save All	Tümünü Kaydet
+Save As…	Farklı Kaydet…
+Save Session…	Oturumu Kaydet…
+Save a Copy As…	Kopyasını Kaydet…
+Save all  ⌥⌘S	Tümünü kaydet  ⌥⌘S
+Save as  ⇧⌘S	Farklı kaydet  ⇧⌘S
+Save or open a file to use its directory	Klasörünü kullanmak için bir dosya açın veya kaydedin
+Saved Macros…	Kayıtlı Makrolar…
+Saved macros  ⇧⌘M	Kayıtlı makrolar  ⇧⌘M
+Saving files…	Dosyalar kaydediliyor…
+Search	Ara
+Search Languages…	Dillerde Ara…
+Search Mode	Arama modu
+Search Results Window	Arama Sonuçları
+Searching	Arama
+Select All	Tümünü Seç
+Select All Occurrences	Tüm Eşleşmeleri Seç
+Select Inside Matching Braces	Ayraçların İçini Seç
+Select Next Occurrence	Sonraki Eşleşmeyi Seç
+Sentence case	Cümle Başlarını Büyüt
+Sentence case (blend)	Cümle Başlarını Büyüt (karma)
+Separate filters with semicolons. Disk replacement skips open files.	Filtreleri noktalı virgülle ayırın. Diskte değişiklik yapılırken açık dosyalar atlanır.
+Session snapshot and periodic backup	Oturum kaydı ve düzenli yedekleme
+Settings	Ayarlar
+Settings  ⌘,	Ayarlar  ⌘,
+Settings…	Ayarlar…
+Shortcut	Kısayol
+Activate Tab {}	{}. sekmeyi etkinleştir
+Shortcut Mapper	Kısayol ayarları
+Shortcut Mapper…	Kısayol Ayarları…
+Show All  ⇧⌘O	Tümünü Göster  ⇧⌘O
+Show Backups in Finder	Yedekleri Finder'da göster
+Show close button	Kapat düğmesini göster
+Show extension column	Uzantı sütununu göster
+Show indent guides	Girinti kılavuzlarını göster
+Show Menus in Window	Menüleri Pencerede Göster
+Show path column	Yol sütununu göster
+Show spaces and tabs	Boşluk ve sekmeleri göster
+Show status bar	Durum çubuğunu göster
+Side by side	Yan yana
+Size	Boyut
+Skip to Next Occurrence	Sonraki Eşleşmeye Atla
+Small icons	Küçük simgeler
+Smart	Akıllı
+Sort A to Z	A'dan Z'ye Sırala
+Sort By	Sıralama Ölçütü
+Sort Numbers Ascending	Küçükten Büyüğe Sırala
+Sort Numbers Descending	Büyükten Küçüğe Sırala
+Sort Z to A	Z'den A'ya Sırala
+Spaces	Boşluk
+Split Lines	Satırları Böl
+Split editor  ⌥⌘2	Düzenleyiciyi böl  ⌥⌘2
+Split or Join Editors	Düzenleyiciyi Böl/Birleştir
+Start or Stop Recording	Kaydı Başlat/Durdur
+Status Bar	Durum Çubuğu
+Stop	Durdur
+Stop recording  ⌥⌘R	Kaydı durdur  ⌥⌘R
+Style	Stil
+Style All Occurrences of Token	Tüm Eşleşmeleri Renklendir
+Style Configurator	Stil ayarları
+Style Configurator…	Stil Ayarları…
+Style One Token	Seçimi Renklendir
+Synchronize Views	Görünümleri Eşzamanla
+System	Sistem
+Tab Bar	Sekme çubuğu
+Tab Color	Sekme Rengi
+Tab size	Sekme boyutu
+Tabs	Sekme
+Tabs and Spaces	Sekmeler ve Boşluklar
+Text to Insert	Eklenecek metin
+To switch back, use Finder → Get Info → Open with → Change All.	Geri almak için Finder → Bilgi Ver → Şununla Aç → Tümünü Değiştir yolunu izleyin.
+Toggle Block Comment	Blok Yorumu Ekle/Kaldır
+Toggle Bookmark	Yer İmi Ekle/Kaldır
+Toggle Line Comment	Satır Yorumu Ekle/Kaldır
+Toggle Line Numbers	Satır Numaralarını Göster/Gizle
+Toggle Local Recovery…	Yerel Kurtarmayı Aç/Kapat…
+Toggle Toolbar	Araç Çubuğunu Göster/Gizle
+Toggle Whitespace	Boşlukları Göster/Gizle
+Toggle Word Wrap	Satır Kaydırmayı Aç/Kapat
+Toggle bookmark  ⌘F2	Yer imi ekle/kaldır  ⌘F2
+Toggle local recovery…	Yerel kurtarmayı aç/kapat…
+Toolbar	Araç çubuğu
+Transparency	Saydamlık
+Trim Leading Space	Baştaki Boşlukları Sil
+Trim Leading and Trailing Space	Baştaki ve Sondaki Boşlukları Sil
+Trim Trailing Space	Sondaki Boşlukları Sil
+Type A to Z	Türe göre A'dan Z'ye
+Type Z to A	Türe göre Z'den A'ya
+Undo	Geri Al
+Undo  ⌘Z	Geri al  ⌘Z
+Undo Last Occurrence Selection	Son Eşleşme Seçimini Geri Al
+Unfold All	Tümünü Genişlet
+Unfold Level	Düzeyi Genişlet
+Unfold all  ⌥⌘]	Tümünü genişlet  ⌥⌘]
+Unicode code point	Unicode kod noktası
+Unified	Birleşik
+Unpin Tab	Sekmeyi Çöz
+Up	Yukarı
+Upper Case A–F	Büyük harf A–F
+Uppercase	Büyük Harf
+Use current document directory	Belgenin klasörünü kullan
+Use monospaced font in Find dialog	Aramada eş aralıklı yazı tipi kullan
+Use word under caret when nothing is selected	Seçim yoksa imlecin altındaki sözcüğü kullan
+User Defined	Kullanıcı Tanımlı
+Using 1st Style	1. Stili Kullan
+Using 2nd Style	2. Stili Kullan
+Using 3rd Style	3. Stili Kullan
+Using 4th Style	4. Stili Kullan
+Using 5th Style	5. Stili Kullan
+Vertical Scrolling	Dikey Kaydırma
+View	Görünüm
+When Find Dialog is Invoked	Arama penceresi açıldığında
+Whitespace	Boşluklar
+Window	Pencere
+Windows…	Pencereler…
+Word completion	Sözcük tamamlama
+Word wrap	Satır kaydırma
+Word wrap  ⌥⌘W	Satır kaydırma  ⌥⌘W
+Wrap around	Başa dön
+Wrap new documents	Yeni belgelerde satırları kaydır
+Zeros	Sıfırlar
+Zoom	Yakınlaştırma
+Zoom in  ⌘+	Yakınlaştır  ⌘+
+Zoom out  ⌘−	Uzaklaştır  ⌘−
+Tools	Araçlar
+Generate…	Oluştur…
+Generate from files…	Dosyalardan oluştur…
+Generate from selection into clipboard	Seçimin özetini panoya kopyala
+Run	Çalıştır
+Run…	Çalıştır…
+Select some text first.	Önce metin seçin.
+Copied to clipboard	Panoya kopyalandı
+Choose at most 512 files.	En fazla 512 dosya seçin.
+Reading files…	Dosyalar okunuyor…
+Select at most 10,000 lines.	En fazla 10.000 satır seçin.
+Paste up to 4 MiB or use a file.	En fazla 4 MiB yapıştırın veya bir dosya kullanın.
+Error	Hata
+Remove	Kaldır
+The program to run	Çalıştırılacak program
+Browse…	Göz at…
+Use an absolute program path. Quote paths with spaces.	Programın tam yolunu yazın. Boşluk içeren yolları tırnak içine alın.
+Text (UTF-8)	Metin (UTF-8)
+Each line separately	Her satır ayrı
+Result	Sonuç
+Copy to clipboard	Panoya kopyala
+Choose a unique name of 1–60 characters.	1–60 karakterlik benzersiz bir ad seçin.
+Save up to 32 commands.	En fazla 32 komut kaydedebilirsiniz.
+Settings unavailable.	Ayarlara erişilemiyor.
+Could not save commands. Check your settings file.	Komutlar kaydedilemedi. Ayar dosyanızı kontrol edin.
+Could not start the program.	Program başlatılamadı.
+Running command…	Komut çalıştırılıyor…
+Command completed.	Komut tamamlandı.
+Command failed.	Komut başarısız oldu.
+Use a single command of at most 4,096 bytes.	En fazla 4.096 baytlık tek bir komut girin.
+Check the quotation marks.	Tırnak işaretlerini kontrol edin.
+Enter the full path of a program.	Programın tam yolunu girin.
+Unknown command variable.	Bilinmeyen komut değişkeni.
+Save the document first.	Önce belgeyi kaydedin.
+Invalid file path.	Geçersiz dosya yolu.
+Command changed in another window. Reopen it.	Komut başka bir pencerede değişti. Yeniden açın.
+Releases	Sürümler
+View Release	Sürümü Gör
+No compatible release was found for this version.	Bu sürümle uyumlu bir yayın bulunamadı.
+A newer release is missing its Mac installer or checksum. Try again later.	Yeni sürümün Mac yükleyicisi veya sağlama toplamı eksik. Daha sonra tekrar deneyin.
+Retry	Yeniden Dene
+Dismiss	Kapat
+Couldn’t check for updates. Try again later.	Güncellemeler denetlenemedi. Daha sonra tekrar deneyin.
+Checking for updates…	Güncellemeler denetleniyor…
+Copy to Clipboard	Panoya Kopyala
+Paste Special	Özel Yapıştır
+Read-Only in NotepadRR	NotepadRR’de Salt Okunur
+Date Time (short)	Tarih ve Saat (kısa)
+Date Time (long)	Tarih ve Saat (uzun)
+Date Time (customized)	Tarih ve Saat (özel)
+Copy Current Full File Path	Geçerli Dosyanın Tam Yolunu Kopyala
+Copy Current Filename	Geçerli Dosya Adını Kopyala
+Copy Current Dir. Path	Geçerli Klasör Yolunu Kopyala
+Copy All Filenames	Tüm Dosya Adlarını Kopyala
+Copy All File Paths	Tüm Dosya Yollarını Kopyala
+Paste HTML Content	HTML İçeriğini Yapıştır
+Paste RTF Content	RTF İçeriğini Yapıştır
+Copy Binary Content	İkili İçeriği Kopyala
+Cut Binary Content	İkili İçeriği Kes
+Paste Binary Content	İkili İçeriği Yapıştır
+Copy Hex as Binary	Onaltılık Metni İkili Olarak Kopyala
+Read-Only on Current Document	Geçerli Belgeyi Salt Okunur Yap
+Read-Only for All Documents	Tüm Belgeleri Salt Okunur Yap
+Clear Read-Only for All Documents	Tüm Belgelerin Salt Okunur Kilidini Kaldır
+Find (Volatile) Next	Sonrakini Bul (Geçici)
+Find (Volatile) Previous	Öncekini Bul (Geçici)
+Begin/End Select	Seçimi Başlat/Bitir
+Begin/End Select in Column Mode	Sütun Modunda Seçimi Başlat/Bitir
+Redact Selection █ (Shift: ●)	Seçimi Sansürle █ (Shift: ●)
+Summary…	Özet…
+Hide Lines	Satırları Gizle
+Show All Lines	Tüm Satırları Göster
+Always on Top	Her Zaman Üstte
+Post-It Mode	Post-it Modu
+Exit Post-It Mode  ·  Esc	Post-it Modundan Çık  ·  Esc
+Automatic Text Direction	Otomatik Metin Yönü
+Text Direction LTR	Soldan Sağa Metin Yönü
+Text Direction RTL	Sağdan Sola Metin Yönü
+Print Now	Şimdi Yazdır
+Convert to CR (Classic Mac)	CR’ye Dönüştür (Klasik Mac)
+Help	Yardım
+About NotepadRR	NotepadRR Hakkında
+Debug Info…	Hata Ayıklama Bilgileri…
+Highlighting	Vurgulama
+Highlight Matching Tags	Eşleşen Etiketleri Vurgula
+Smart Highlighting	Akıllı Vurgulama
+Use Find dialog settings	Bul penceresindeki ayarları kullan
+Find in Search Results…	Arama Sonuçlarında Bul…
+Find in Search Results	Arama Sonuçlarında Bul
+Search results	Arama sonuçları
+Find in these search results…	Bu arama sonuçlarında bul…
+Find in results…	Sonuçlarda bul…
+Search only in found lines	Yalnızca bulunan satırlarda ara
+Search the full lines in these results.	Bu sonuçlardaki satırların tamamında ara.
+Search all text in the listed documents.	Listelenen belgelerin tamamında ara.
+No search results	Arama sonucu yok
+Close results	Sonuçları kapat
+Previous results	Önceki sonuçlar
+Edit search	Aramayı düzenle
+Enter a search term	Aranacak bir ifade girin
+No match found	Eşleşme bulunamadı
+Searching…	Aranıyor…
+ · previous results limited	 · önceki sonuçlar sınırlı
+Results changed. Run the original search again.	Sonuçlar değişti. İlk aramayı yeniden çalıştırın.
+File changed. Run the original search again.	Dosya değişti. İlk aramayı yeniden çalıştırın.
+Quit NotepadRR	NotepadRR’dan Çık
+Settings store unavailable	Ayar deposuna erişilemiyor
+Shortcut conflict. Clear the other assignment first.	Kısayol çakışıyor. Önce diğer atamayı kaldırın.
+Shortcut already used by a macro	Bu kısayolu bir makro kullanıyor
+Could not save shortcut	Kısayol kaydedilemedi
+Press a shortcut or Escape to cancel	Kısayola basın veya Escape ile iptal edin
+Use Command, Control or F1–F24. Escape cancels.	Command, Control veya F1–F24 kullanın. Escape ile iptal edebilirsiniz.
+Click a name to set or replace its shortcuts. Add keeps the defaults.	Kısayol atamak veya değiştirmek için ada tıklayın. Ekle, varsayılanları korur.
+Add	Ekle
+Reset	Sıfırla
+Filter commands or shortcuts	Komut veya kısayol filtrele
+Enable smart highlighting	Akıllı vurgulamayı etkinleştir
+Highlight another view	Diğer görünümde de vurgula
+Highlight matching tags	Eşleşen etiketleri vurgula
+Highlight tag attributes	Etiket niteliklerini vurgula
+Keyword	Anahtar sözcük
+Comment	Yorum
+String	Metin dizisi
+Number	Sayı
+Constant	Sabit
+Function	İşlev
+Type	Tür
+Variable	Değişken
+Operator	İşleç
+Property	Özellik
+Attribute	Öznitelik
+Tag	Etiket
+Punctuation	Noktalama
+Label	Etiket adı
+Preprocessor	Ön işlemci
+Heading	Başlık
+Foreground	Ön plan
+Background	Arka plan
+Bold	Kalın
+Italic	İtalik
+Underline	Altı çizili
+Reset style	Stili sıfırla
+Reset all styles	Tüm stilleri sıfırla
+Import theme XML…	Tema XML'i içe aktar…
+Apply styles	Stilleri uygula
+Styles changed in another window. Reopen this dialog.	Stiller başka pencerede değişti. Pencereyi yeniden açın.
+Could not save styles.	Stiller kaydedilemedi.
+Styles saved.	Stiller kaydedildi.
+Theme imported. Apply to replace saved styles.	Tema içe aktarıldı. Kayıtlı stilleri değiştirmek için uygulayın.
+Apply to restore built-in colors.	Yerleşik renklere dönmek için uygulayın.
+Enter six hex digits or leave blank.	Altı onaltılık basamak girin veya boş bırakın.
+Blank colors inherit the theme.	Boş renk alanlarında temanın renkleri kullanılır.
+Invalid or unsupported style theme.	Geçersiz veya desteklenmeyen stil teması.
+Choose a theme XML file up to 2 MiB.	En fazla 2 MiB boyutunda bir tema XML'i seçin.
+Show Symbol	Sembolleri Göster
+Show Space and Tab	Boşluk ve Sekmeleri Göster
+Show End of Line	Satır Sonlarını Göster
+Show Non-Printing Characters	Yazdırılmayan Karakterleri Göster
+Show Control Characters & Unicode EOL	Denetim Karakterlerini ve Unicode Satır Sonlarını Göster
+Show All Characters	Tüm Karakterleri Göster
+Show Indent Guide	Girinti Kılavuzunu Göster
+Show Wrap Symbol	Satır Kaydırma Sembolünü Göster
+Function Parameters Previous Hint	Önceki İşlev İmzası
+Function Parameters Next Hint	Sonraki İşlev İmzası
+Auto-Insert	Otomatik Ekleme
+HTML/XML close tag	HTML/XML kapanış etiketi
+Built-in pairs follow the document language.	Yerleşik çiftler belgenin diline göre çalışır.
+Matched pair	Eşleşen çift
+Apply pairs	Çiftleri uygula
+Pairs applied.	Çiftler uygulandı.
+Pairs changed in another window. Reopen this page.	Çiftler başka bir pencerede değişti. Bu sayfayı yeniden açın.
+Enter two visible characters per pair. Use a unique opener.	Her çift için iki görünür karakter girin. Açılış karakteri benzersiz olmalı.
+Opener	Açılış
+Closer	Kapanış
+File changed on disk	Dosya diskte değişti
+File missing or inaccessible	Dosya bulunamadı veya dosyaya erişilemiyor
+Your edits are still here	Düzenlemeleriniz korunuyor
+Reload	Yeniden Yükle
+Move to Other View	Diğer Görünüme Taşı
+Rotate Views	Görünümleri Döndür
+File Status	Dosya Durumu
+File Status Auto-Detection	Dosya Durumunu Otomatik Algıla
+Update unmodified files silently	Değiştirilmemiş dosyaları sessizce güncelle
+Scroll to the last line after update	Güncellemeden sonra son satıra kaydır
+Modified tabs keep your edits and show a warning.	Değişiklik yaptığınız sekmelerde düzenlemeleriniz korunur ve uyarı gösterilir.
+Open two tabs to move a document	Belgeyi taşımak için iki sekme açın
+Clone View requires an editable document	Görünümü çoğaltmak için düzenlenebilir bir belge gerekiyor
+Find history	Arama geçmişi
+Replace history	Değiştirme geçmişi
+Filter history	Filtre geçmişi
+Directory history	Klasör geçmişi
+No history	Geçmiş boş
+Swap Find with Replace	Bul ve Değiştir alanlarını takas et
+Copy Find to Replace	Bul alanını Değiştir alanına kopyala
+Copy Replace to Find	Değiştir alanını Bul alanına kopyala
+Transfer search text	Arama metnini aktar
+Two find buttons	İki arama düğmesi
+Replace and stop	Değiştir ve dur
+Opacity	Opaklık
+Document Switcher	Belge Değiştirici
+Release Control to switch · Esc to cancel	Geçmek için Control tuşunu bırakın · İptal için Esc
+Align wrapped lines with indentation	Kaydırılan satırları girintiye hizala
+Automatic	Otomatik
+Blink interval	Yanıp sönme aralığı
+Caret Settings	İmleç ayarları
+Column	Sütun
+Default language	Varsayılan dil
+Default settings	Varsayılan ayarlar
+Enable scrolling beyond last line	Son satırdan sonra kaydırmaya izin ver
+Format (Line ending)	Biçim (Satır sonu)
+Macintosh (CR)	Macintosh (CR)
+Most recently used first	Son kullanılanlar önce
+Multi-line	Çok satır
+No edge	Kılavuz yok
+Plain Text	Düz Metin
+Preview documents on hover	Üzerine gelince belgeyi önizle
+Show switcher on Control-Tab	Control-Tab ile belge değiştiriciyi göster
+Single line	Tek satır
+Steady	Sabit
+Tab layout	Sekme düzeni
+Unix (LF)	Unix (LF)
+Use default value	Varsayılan değeri kullan
+Vertical	Dikey
+Vertical Edge Settings	Dikey kılavuz ayarları
+Width	Genişlik
+Windows (CR LF)	Windows (CR LF)
+Relink Session…	Oturumu Yeniden Bağla…
+Relink Session	Oturumu Yeniden Bağla
+Load Session	Oturumu Yükle
+Choose a new location for this folder	Bu klasör için yeni bir konum seçin
+Choose Folder…	Klasör Seç…
+Rename	Yeniden Adlandır
+Duplicate	Çoğalt
+Set shortcut	Kısayol ata
+Change shortcut	Kısayolu değiştir
+Clear shortcut	Kısayolu kaldır
+Confirm delete	Silmeyi onayla
+Delete	Sil
+Save recording	Kaydı kaydet
+Run last recording	Son kaydı çalıştır
+Until end of file	Dosya sonuna kadar
+Prefix 1	Önek 1
+Prefix 2	Önek 2
+Extras 1	Ek karakterler 1
+Extras 2	Ek karakterler 2
+Suffix 1	Sonek 1
+Suffix 2	Sonek 2
+Range	Aralık
+Decimal separator	Ondalık ayırıcı
+Dot	Nokta
+Comma	Virgül
+Both	İkisi de
+Numbers	Sayılar
+Separate number tokens with spaces.	Sayı kurallarındaki öğeleri boşlukla ayırın.
+Print	Yazdırma
+Print Settings…	Yazdırma Ayarları…
+Export Selection as PDF…	Seçimi PDF Olarak Dışa Aktar…
+Print Selection…	Seçimi Yazdır…
+Page layout	Sayfa düzeni
+Letter	Letter
+Portrait	Dikey
+Landscape	Yatay
+Print line numbers	Satır numaralarını yazdır
+Margins (mm)	Kenar boşlukları (mm)
+Top	Üst
+Bottom	Alt
+Left	Sol
+Right	Sağ
+Center	Orta
+Header	Üstbilgi
+Footer	Altbilgi
+File name	Dosya adı
+Full path	Tam yol
+Date	Tarih
+Time	Saat
+Page number	Sayfa numarası
+Page / total	Sayfa / toplam
+Total pages	Toplam sayfa
+Reset print settings	Yazdırma ayarlarını sıfırla
+These settings also apply to PDF export.	Bu ayarlar PDF çıktısına da uygulanır.
+Simple backup	Basit yedekleme
+Verbose backup	Sürümlü yedekleme
+Simple keeps the previous version. Verbose keeps a dated copy on every save.	Basit yedekleme önceki sürümü saklar. Sürümlü yedekleme her kayıtta tarihli bir kopya oluşturur.
+Save and Save All use a private folder on this Mac.	Kaydet ve Tümünü Kaydet bu Mac’te özel bir klasör kullanır.
+Open Containing Folder	Dosyanın Klasörünü Aç
+Reveal in Finder	Finder’da Göster
+Open Folder in Finder	Klasörü Finder’da Aç
+Show Backups for This File	Bu Dosyanın Yedeklerini Göster
+Open as Workspace	Çalışma Alanı Olarak Aç
+Reading file…	Dosya okunuyor…
+Saving…	Kaydediliyor…
+Byte	Bayt
+Length	Uzunluk
+Ln	Sat
+Col	Süt
+Page Ln	Sayfa satırı
+Page Col	Sayfa sütunu
+Sel	Seç
+Summary	Özet
+Go to line  ⌘G	Satıra git  ⌘G
+Allow editing this document	Bu belgeyi düzenlemeye izin ver
+Wrap on	Kaydırma açık
+Wrap off	Kaydırma kapalı
+Classic Mac output or first line ending in the loaded text	Klasik Mac çıktısı veya yüklü metindeki ilk satır sonu
+Select and Find Next	Seç ve Sonrakini Bul
+Select and Find Previous	Seç ve Öncekini Bul
+Show one entry per matching line	Her eşleşen satır için tek sonuç göster
+Fallback encoding	Yedek kodlama
+Select text or place the caret on a word	Metin seçin veya imleci bir sözcüğün üzerine getirin
+Select one text range of 1–8192 bytes to find	Aramak için 1–8192 baytlık bir metin seçin
+Next Change	Sonraki Değişiklik
+Previous Change	Önceki Değişiklik
+Clear Change History	Değişiklik Geçmişini Temizle
+Import shortcuts.xml…	shortcuts.xml İçe Aktar…
+Export shortcuts.xml…	shortcuts.xml Dışa Aktar…
+Validate shortcuts.xml…	shortcuts.xml Doğrula…
+Default Directory	Varsayılan Klasör
+Multi-Instance & Date	Çoklu Pencere ve Tarih
+Delimiter	Ayraç
+Performance	Performans
+Cloud & Link	Bulut ve Bağlantılar
+Search Engine	Arama Motoru
+MISC.	Diğer
+Context Menus	Sağ Tık Menüleri
+Edit Context Menus…	Sağ Tık Menülerini Düzenle…
+Search on Internet	İnternette Ara
+Change Search Engine…	Arama Motorunu Değiştir…
+Open in Default Viewer	Varsayılan Görüntüleyicide Aç
+Launch in Browser	Tarayıcıda Aç
+Random Case	Rastgele Büyük/Küçük Harf
+Default Open/Save file Directory	Dosya açma ve kaydetme klasörü
+Follow current document	Geçerli belgenin klasörünü kullan
+Remember last used directory	Son kullanılan klasörü hatırla
+Always use this folder	Her zaman bu klasörü kullan
+Multi-instance settings	Pencere ayarları
+Use the active window	Etkin pencereyi kullan
+Open external files in a new window	Dışarıdan açılan dosyaları yeni pencerede göster
+Customize insert Date Time	Tarih ve saat ekleme
+Time before date (short and long)	Saati tarihten önce göster (kısa ve uzun)
+Set the custom format in Edit → Insert → Date Time (customized).	Özel biçimi Düzen → Ekle → Tarih ve Saat menüsünden ayarlayın.
+Word character list	Sözcük karakterleri
+Additional word characters	Sözcüğe dahil edilecek ek karakterler
+Delimiter selection (⌥ double-click)	Ayraçlar arasını seç (⌥ çift tık)
+Allow on several lines	Birden fazla satırda seçime izin ver
+Large File Restriction	Büyük dosya sınırlaması
+Disable syntax, completion and smart highlighting	Sözdizimi renklendirmesini, tamamlamayı ve akıllı vurgulamayı kapat
+Large file size (1–2046 MiB)	Büyük dosya eşiği (1–2046 MiB)
+Paged files always use plain text.	Sayfalı dosyalar her zaman düz metin olarak gösterilir.
+Settings on cloud	Bulutta saklanan ayarlar
+No Cloud	Bulut kullanma
+Choose a synced folder	Eşzamanlanan bir klasör seç
+An existing settings file will be loaded. Documents and local paths stay on this Mac.	Varsa mevcut ayar dosyası yüklenecek. Belgeler ve yerel dosya yolları bu Mac’te kalır.
+Clickable Link Settings	Tıklanabilir bağlantılar
+⌘ click to open HTTP and HTTPS links	HTTP ve HTTPS bağlantılarını ⌘ tıkla aç
+Custom HTTPS search URL	Özel HTTPS arama adresi
+Custom engine active	Özel arama motoru etkin
+Private local backup folder	Özel yerel yedek klasörü
+Use default folder	Varsayılan klasörü kullan
+Enable Save All confirmation	Tümünü kaydetmeden önce onay iste
+Updater proxy	Güncelleme için vekil sunucu
+HTTP proxy (host:port)	HTTP vekil sunucusu (sunucu:port)
+Use system settings	Sistem ayarlarını kullan
+Using system settings	Sistem ayarları kullanılıyor
+Custom proxy active	Özel vekil sunucu etkin
+Tab menu	Sekme menüsü
+Editor menu	Düzenleyici menüsü
+Reset tab menu	Sekme menüsünü sıfırla
+Reset editor menu	Düzenleyici menüsünü sıfırla
+Save all modified documents?	Değiştirilen tüm belgeler kaydedilsin mi?
+documents	belge
+Applied	Uygulandı
+Enter one character on each side.	Her iki alana birer karakter girin.
+Enter 1 to 2046 MiB.	1 ile 2046 MiB arasında bir değer girin.
+Use an HTTPS search URL with one $(CURRENT_WORD) in the query	Sorgusunda tek bir $(CURRENT_WORD) bulunan HTTPS arama adresi girin
+Update failed. Check Preferences → MISC. → Updater proxy.	Güncelleme kontrolü başarısız. Tercihler → Diğer → Güncelleme için vekil sunucu ayarını kontrol edin.
+Skip this folder	Bu klasörü atla
+Next results	Sonraki sonuçlar
+Copy all results	Tüm sonuçları kopyala
+Delete from results	Sonuçlardan sil
+Collapse all	Tümünü daralt
+Expand all	Tümünü genişlet
+Paste Binary as Hex	İkili Veriyi Onaltılık Olarak Yapıştır
+Color Options	Renk Seçenekleri
+WYSIWYG	Ekranda göründüğü gibi
+Invert	Renkleri ters çevir
+Black on white	Beyaz üzerine siyah
+No background color	Arka plan rengi yok
+Print formfeed as page break	Form besleme karakterinde yeni sayfaya geç
+Enable virtual space	Sanal boşluğu etkinleştir
+Apply custom text	Özel metni uygula
+Custom text	Özel metin
+Custom	Özel
+Import language TSV…	Dil dosyası içe aktar (TSV)…
+Language file imported	Dil dosyası içe aktarıldı
+Invalid language row	Geçersiz dil dosyası satırı
+Language file exceeds 256 KiB	Dil dosyası 256 KiB sınırını aşıyor
+No translations found	Çeviri bulunamadı
+Choose a regular file	Normal bir dosya seçin
+Restart before importing more languages	Başka dil yüklemek için uygulamayı yeniden başlatın
+Select the entire data URL to copy or cut the original bytes	Özgün baytları kopyalamak veya kesmek için veri URL’sinin tamamını seçin
+Select a complete binary data URL	İkili veri URL’sinin tamamını seçin
+Pasted binary as hex · select it and use Copy Hex as Binary to restore bytes	İkili veri onaltılık biçimde yapıştırıldı · Baytları geri almak için metni seçip Onaltılık Veriyi İkili Olarak Kopyala komutunu kullanın
+Clipboard write failed. Text left unchanged.	Panoya yazılamadı. Metin korunuyor.
+Select up to 16 MiB	En fazla 16 MiB seçin
+Select one range up to 16 MiB. Cutting requires an editable document.	En fazla 16 MiB boyutunda tek bir aralık seçin. Kesmek için belge düzenlenebilir olmalı.
+Clipboard format unavailable or larger than 16 MiB	Pano biçimi kullanılamıyor veya veri 16 MiB sınırını aşıyor
+Pasted clipboard source	Pano içeriği yapıştırıldı
+Select only hexadecimal pairs and whitespace	Yalnızca onaltılık rakam çiftlerini ve boşlukları seçin
+Select complete hexadecimal byte pairs	Onaltılık bayt çiftlerini eksiksiz seçin
+Import completion API XML…	Tamamlama API XML dosyasını içe aktar…
+Import Function List XML…	İşlev Listesi XML dosyasını içe aktar…
+Reset language imports…	İçe aktarılan dil tanımlarını sıfırla…
+Language definitions updated	Dil tanımları güncellendi
+Language definitions unchanged	Dil tanımları değişmedi
+Language definitions unavailable	Dil tanımlarına erişilemiyor
+User Defined Language	Kullanıcı Tanımlı Dil
+Language name	Dil adı
+Extensions	Uzantılar
+Keywords	Anahtar sözcükler
+Line comment	Satır yorumu
+Block start	Blok başlangıcı
+Block end	Blok sonu
+Function keyword	İşlev anahtar sözcüğü
+Create new…	Yeni oluştur…
+Save language	Dili kaydet
+Import XML…	XML içe aktar…
+Export XML…	XML dışa aktar…
+Enable advanced rules	Gelişmiş kuralları etkinleştir
+Keywords Lists	Anahtar Sözcük Listeleri
+Comment & Number	Yorum ve Sayı
+Folding	Katlama
+Delimiters	Sınırlayıcılar
+Styles & Nesting	Stiller ve İç İçe Geçme
+Separate words with spaces. Custom extensions override built-in detection.	Sözcükleri boşlukla ayırın. Özel uzantılar yerleşik dil algılamasına göre önceliklidir.
+Use double quotes for multiline phrases and single quotes for one line.	Çok satırlı ifadeler için çift, tek satırlı ifadeler için tek tırnak kullanın.
+Separate alternatives with spaces. Pair matches open and close lists by position. Use EOL for end of line.	Seçenekleri boşlukla ayırın. Eşleştir, açılış ve kapanışları sırasına göre eşler. Satır sonu için EOL kullanın.
+Allow inside this region	Bu bölgede izin ver
+Prefix	Önek
+Operators 1	İşleçler 1
+Operators 2	İşleçler 2
+Line start	Satır başı
+Continuation	Devam
+Line end	Satır sonu
+Fold comments	Yorumları katla
+Compact folds	Sıkı katlama
+Middle	Orta
+Pair	Eşleştir
+Escape	Kaçış
+Inherit font	Yazı tipini devral
+DEFAULT	VARSAYILAN
+COMMENTS	YORUMLAR
+LINE COMMENTS	SATIR YORUMLARI
+NUMBERS	SAYILAR
+OPERATORS	İŞLEÇLER
+FOLDER IN CODE1	KOD KATLAMA 1
+FOLDER IN CODE2	KOD KATLAMA 2
+FOLDER IN COMMENT	YORUM KATLAMA
+KEYWORDS1	ANAHTAR SÖZCÜKLER 1
+DELIMITERS1	SINIRLAYICILAR 1
+KEYWORDS2	ANAHTAR SÖZCÜKLER 2
+DELIMITERS2	SINIRLAYICILAR 2
+KEYWORDS3	ANAHTAR SÖZCÜKLER 3
+DELIMITERS3	SINIRLAYICILAR 3
+KEYWORDS4	ANAHTAR SÖZCÜKLER 4
+DELIMITERS4	SINIRLAYICILAR 4
+KEYWORDS5	ANAHTAR SÖZCÜKLER 5
+DELIMITERS5	SINIRLAYICILAR 5
+KEYWORDS6	ANAHTAR SÖZCÜKLER 6
+DELIMITERS6	SINIRLAYICILAR 6
+KEYWORDS7	ANAHTAR SÖZCÜKLER 7
+DELIMITERS7	SINIRLAYICILAR 7
+KEYWORDS8	ANAHTAR SÖZCÜKLER 8
+DELIMITERS8	SINIRLAYICILAR 8
+Choose a folder	Klasör seçin
+Copy Selected Line(s)	Seçili satırları kopyala
+Copy Selected Pathname(s)	Seçili dosya yollarını kopyala
+Open Selected Pathname(s)	Seçili dosyaları aç
+Clear all results	Tüm sonuçları temizle
+Purge for every search	Her aramada geçmişi temizle
+Word wrap long lines in results	Sonuçlardaki uzun satırları kaydır
+Prefer disk over open documents in this window	Bu penceredeki açık belgeler yerine diskteki içeriği ara
+Results exceed 16 MiB. Select fewer lines.	Sonuçlar 16 MiB sınırını aşıyor. Daha az satır seçin.
+Copying results…	Sonuçlar kopyalanıyor…
+Results copied	Sonuçlar kopyalandı
+No file paths in this selection	Seçimde dosya yolu yok
+Cannot represent this path as text	Bu dosya yolu metin olarak gösterilemiyor
+File paths copied	Dosya yolları kopyalandı
+Open selected files?	Seçilen dosyalar açılsın mı?
+Macros require an editable tab and one cursor	Makrolar için düzenlenebilir bir sekme ve tek bir imleç gerekiyor
+Macro clipboard limit is 1 MiB	Makrolar için pano sınırı 1 MiB
+Select clipboard text up to 1 MiB	En fazla 1 MiB pano metni seçin
+Macro cancelled. No changes made.	Makro iptal edildi. Değişiklik yapılmadı.
+Check the tab or view. Switching requires a fixed repeat count and separate documents.	Sekmeyi veya görünümü kontrol edin. Geçiş için sabit tekrar sayısı ve ayrı belgeler gerekiyor.
+No match, missing bookmark, incompatible selection or playback limit reached. No changes made.	Eşleşme veya yer imi bulunamadı, seçim uyumsuz ya da oynatma sınırına ulaşıldı. Değişiklik yapılmadı.
+Running macro…	Makro çalışıyor…
+Macro cancelled because the document or selection changed	Belge veya seçim değiştiği için makro iptal edildi
+Macro must consume text and fit to the end within limits. No changes made.	Makro her tekrarda kalan metni azaltmalı ve sınırları aşmamalı. Değişiklik yapılmadı.
+No bookmarks in this tab	Bu sekmede yer imi yok
+Recording editor actions	Düzenleme işlemleri kaydediliyor
+Change pages to edit other ranges. Save writes them together.	Başka bölümleri düzenlemek için sayfa değiştirin. Kaydet tüm değişiklikleri birlikte yazar.
+Save pending edits before copying a line across ranges	Aralıklar arasında uzanan bir satırı kopyalamadan önce değişiklikleri kaydedin
+Save before jumping to a disk position	Diskteki bir konuma gitmeden önce kaydedin
+Save edited ranges before searching all pages	Tüm sayfalarda aramadan önce düzenlenen bölümleri kaydedin
+The edited window exceeds 4 MiB	Düzenlenen bölüm 4 MiB sınırını aşıyor
+Pending edit limit reached. Save before changing ranges.	Bekleyen düzenleme sınırına ulaşıldı. Bölüm değiştirmeden önce kaydedin.
+File changed on disk. Your edits have been kept.	Dosya diskte değişti. Düzenlemeleriniz korundu.
+Maximum interval during continuous editing	Kesintisiz düzenlemede en uzun kayıt aralığı
+Use the first line as the tab title for untitled documents	Adsız belgelerde ilk satırı sekme başlığı olarak kullan
+Apply restrictions at this size	Bu boyuttan itibaren kısıtlamaları uygula
+Disable syntax highlighting	Sözdizimi vurgulamayı devre dışı bırak
+Disable completion and automatic pairs	Otomatik tamamlama ve eşlemeyi devre dışı bırak
+Disable smart highlighting and tag matching	Akıllı vurgulamayı ve etiket eşlemeyi devre dışı bırak
+Activate	Etkinleştir
+Add a folder…	Klasör ekle…
+Backup folder unavailable	Yedek klasörüne erişilemiyor
+Bookmarks cleared	Yer imleri temizlendi
+Bookmarks require an editable document	Yer imleri için düzenlenebilir bir belge gerekiyor
+Change history cleared	Değişiklik geçmişi temizlendi
+Choose Edit → Modify File Path to link this file on Mac	Dosyayı Mac’te bağlamak için Düzen → Dosya Yolunu Değiştir’i seçin
+Choose a name of 1–512 bytes	1–512 bayt uzunluğunda bir ad seçin
+Choose an editable document	Düzenlenebilir bir belge seçin
+Cleared marked text	Metindeki işaretler temizlendi
+Close Document List	Belge listesini kapat
+Close Document Map	Belge haritasını kapat
+Close dialog	İletişim kutusunu kapat
+Close folder panel	Klasör panelini kapat
+Close function list	İşlev listesini kapat
+Close project panel	Proje panelini kapat
+Close tab	Sekmeyi kapat
+Close the workspace XML tab before saving or choose Save As	Kaydetmeden önce çalışma alanının XML sekmesini kapatın veya Farklı Kaydet’i seçin
+Column Editor requires an editable document	Sütun düzenleyicisi için düzenlenebilir bir belge gerekiyor
+Comparison requires two editable tabs	Karşılaştırmak için iki düzenlenebilir sekme gerekiyor
+Confirm name	Adı onayla
+Could not open another window · tabs restored here	Yeni pencere açılamadı · sekmeler bu pencerede geri yüklendi
+Could not read custom shortcuts	Özel kısayollar okunamadı
+Could not read settings · using defaults	Ayarlar okunamadı · varsayılanlar kullanılıyor
+Could not read syntax styles	Sözdizimi stilleri okunamadı
+Current file is outside the workspace	Geçerli dosya çalışma alanının dışında
+Date and time inserted	Tarih ve saat eklendi
+Document or bookmarks changed. Try again.	Belge veya yer imleri değişti. Yeniden deneyin.
+Document or selection changed. Insert the date again.	Belge veya seçim değişti. Tarihi yeniden ekleyin.
+Document or selection changed. Try again.	Belge veya seçim değişti. Yeniden deneyin.
+Edit large file	Büyük dosyayı düzenle
+Enter a Unicode code point, such as U+1F980 or 129408	U+1F980 veya 129408 gibi bir Unicode kod noktası girin
+Enter a count from 1 to 10,000	1 ile 10.000 arasında bir sayı girin
+Enter a positive line number	Pozitif bir satır numarası girin
+Enter a valid UTF-8 byte offset outside a CRLF pair	CRLF çiftini bölmeyen geçerli bir UTF-8 bayt konumu girin
+File changed. Search the open tab again.	Dosya değişti. Açık sekmede yeniden arayın.
+File is hidden or unavailable in this folder	Dosya gizli veya bu klasörde yok
+Filter symbols	Simgeleri filtrele
+Finding occurrences…	Eşleşmeler aranıyor…
+Finish file operations and close Compare before moving a tab	Sekmeyi taşımadan önce dosya işlemlerini tamamlayıp karşılaştırmayı kapatın
+Finish file operations and close Compare before replacing	Değiştirmeden önce dosya işlemlerini tamamlayıp karşılaştırmayı kapatın
+Finish file operations and close Compare first	Önce dosya işlemlerini tamamlayıp karşılaştırmayı kapatın
+Go to page	Sayfaya git
+I'm going nowhere	Vazgeç
+Invalid date and time format	Tarih ve saat biçimi geçersiz
+Language, extension or file name	Dil, uzantı veya dosya adı
+Line outside the file	Satır dosya sınırlarının dışında
+Loading session…	Oturum yükleniyor…
+Local profile unavailable. Reopen this panel after startup.	Yerel profil kullanılamıyor. Başlatma tamamlanınca paneli yeniden açın.
+Macro cleared	Makro temizlendi
+Macro list changed in another window	Makro listesi başka bir pencerede değişti
+Macro name	Makro adı
+Macro stopped. Edit or recording too large.	Düzenleme veya kayıt çok büyük olduğu için makro durduruldu.
+Macro stopped. Recording too large.	Kayıt çok büyük olduğu için makro durduruldu.
+Macros are being updated in another window	Makrolar başka bir pencerede güncelleniyor
+Move cancelled because the document changed	Belge değiştiği için taşıma iptal edildi
+Moved to Trash	Çöp Sepeti’ne taşındı
+Moved to Trash · new edits kept in this tab	Çöp Sepeti’ne taşındı · yeni düzenlemeler bu sekmede korundu
+No changes to save	Kaydedilecek değişiklik yok
+No closed files to reopen	Yeniden açılacak kapalı dosya yok
+No matching language	Eşleşen dil yok
+No matching tabs to close	Kapatılacak eşleşen sekme yok
+No other match for this selection	Seçimle eşleşen başka metin yok
+No styled text to copy	Kopyalanacak stilli metin yok
+No text with this style	Bu stilde metin yok
+Number of repetitions	Tekrar sayısı
+Open	Aç
+Open Folder as Workspace	Klasörü çalışma alanı olarak aç
+Open two tabs to compare	Karşılaştırmak için iki sekme açın
+Opening editable buffer…	Belge düzenleme için açılıyor…
+PDF exported	PDF dışa aktarıldı
+Paged files are read-only	Sayfalı dosyalar salt okunur
+Preparing document…	Belge hazırlanıyor…
+Press an unused Command or Control combination, or Escape	Kullanılmayan bir Command veya Control kısayoluna ya da Escape tuşuna basın
+Printing and PDF export require an editable document	Yazdırma ve PDF dışa aktarma için düzenlenebilir bir belge gerekiyor
+Project or folder name	Proje veya klasör adı
+Record a macro first	Önce bir makro kaydedin
+Record and stop a macro first	Önce bir makro kaydedip kaydı durdurun
+Recovered an earlier checkpoint	Önceki kurtarma noktası geri yüklendi
+Reload cancelled because the tab changed	Sekme değiştiği için yeniden yükleme iptal edildi
+Remove this definition from every tab?	Bu tanım tüm sekmelerden kaldırılsın mı?
+Result changed. Run the search again.	Sonuç değişti. Aramayı tekrarlayın.
+Result moved or outside the current page	Sonuç taşındı veya geçerli sayfanın dışında
+Review the imported language and save it to enable its rules.	İçe aktarılan dili inceleyip kuralları etkinleştirmek için kaydedin.
+Save a copy or discard your edits before reloading	Yeniden yüklemeden önce bir kopya kaydedin veya değişiklikleri silin
+Save a document before copying its path	Yolu kopyalamadan önce belgeyi kaydedin
+Save cancelled	Kaydetme iptal edildi
+Save changes and finish file operations before monitoring	İzlemeye başlamadan önce değişiklikleri kaydedip dosya işlemlerini tamamlayın
+Save edits, unlock the tab and finish file operations first	Önce değişiklikleri kaydedin, sekmenin kilidini açın ve dosya işlemlerini tamamlayın
+Save this document first	Önce bu belgeyi kaydedin
+Save this tab before monitoring	İzlemeye başlamadan önce bu sekmeyi kaydedin
+Save this tab first	Önce bu sekmeyi kaydedin
+Select an editable document to insert text	Metin eklemek için düzenlenebilir bir belge seçin
+Select text first	Önce metin seçin
+Select text or place the caret in a word	Metni seçin veya imleci bir sözcüğün içine yerleştirin
+Select text to print or export	Yazdırmak veya dışa aktarmak için metin seçin
+Selection changed. Try again.	Seçim değişti. Yeniden deneyin.
+Session cancelled during replacement	Değiştirme sırasında oturum iptal edildi
+Settings apply to this window only	Ayarlar yalnızca bu pencere için geçerli
+Show all recent files	Tüm son dosyaları göster
+Skipped invalid or conflicting shortcuts	Geçersiz veya çakışan kısayollar atlandı
+Sort Tabs	Sekmeleri sırala
+Stop monitoring and finish file operations before changing modes	Modu değiştirmeden önce izlemeyi durdurup dosya işlemlerini tamamlayın
+Stop monitoring before renaming	Yeniden adlandırmadan önce izlemeyi durdurun
+Stopped because the document changed during save	Kaydetme sırasında belge değiştiği için işlem durduruldu
+Syntax highlighting requires an editable tab and the syntax build	Sözdizimi renklendirmesi için düzenlenebilir bir sekme ve sözdizimi destekli sürüm gerekiyor
+Tabs changed. Compare again.	Sekmeler değişti. Yeniden karşılaştırın.
+Text styles require a fully loaded document	Metin stilleri için belgenin tamamı yüklenmiş olmalı
+The active document is read-only	Etkin belge salt okunur
+The document changed. Reopen Column Editor to update its selection.	Belge değişti. Seçimi güncellemek için sütun düzenleyicisini yeniden açın.
+The tab changed while opening the editable buffer	Belge düzenleme için açılırken sekme değişti
+This document is read-only	Bu belge salt okunur
+This tab has no file on disk	Bu sekmenin diskte bir dosyası yok
+Tree limit reached · collapse folders	Ağaç sınırına ulaşıldı · klasörleri daraltın
+U+1F980 or 129408	U+1F980 veya 129408
+Unlock this tab before renaming	Yeniden adlandırmadan önce sekmenin kilidini açın
+Unlock this tab before saving, or use Save a Copy As	Kaydetmeden önce sekmenin kilidini açın veya Kopyasını Farklı Kaydet’i kullanın
+Use Find All or Replace All in a selection	Seçim içinde Tümünü Bul veya Tümünü Değiştir’i kullanın
+Use Find All to search all pages	Tüm sayfalarda aramak için Tümünü Bul’u kullanın
+Use Save to write the edited range to the original file	Düzenlenen aralığı asıl dosyaya yazmak için Kaydet’i kullanın
+Use an editable document after file operations finish	Dosya işlemleri bitince düzenlenebilir bir belge kullanın
+Use an editable document to redact text	Metni gizlemek için düzenlenebilir bir belge kullanın
+Use an editable tab after file operations finish	Dosya işlemleri bitince düzenlenebilir bir sekme kullanın
+Use one selection in an editable document	Düzenlenebilir bir belgede tek bir seçim yapın
+Wait for file operations to finish	Dosya işlemlerinin bitmesini bekleyin
+Wait for replacement to finish	Değiştirmenin bitmesini bekleyin
+Wait for saving to finish	Kaydetmenin bitmesini bekleyin
+Wait for session restore to finish	Oturumun geri yüklenmesini bekleyin
+Wait for settings to load	Ayarların yüklenmesini bekleyin
+Wait for settings to load and stop macro recording first	Önce ayarların yüklenmesini bekleyin ve makro kaydını durdurun
+Wait for startup or replacement to finish	Başlatma veya değiştirme işleminin bitmesini bekleyin
+Wait for the current page	Geçerli sayfayı bekleyin
+Windows	Pencereler
+Workspace limit reached	Çalışma alanı sınırına ulaşıldı
+Workspace ready	Çalışma alanı hazır
+Name:	Adı:
+times	kez
+Path	Yol
+Modified (UTC)	Değişiklik (UTC)
+Close Tabs	Sekmeleri kapat
+Go To…	Git…
+You are here:	Şu anki konum:
+You want to go to:	Hedef konum:
+You can’t go further than:	Son konum:
+Line number	Satır numarası
+Byte offset	Bayt konumu
+Paged file	Sayfalı dosya
+Scanned on demand	Gerektiğinde taranır
+No recent files	Son dosya yok
+Recent files	Son dosyalar
+selected	seçili
+open	açık
+projects	proje
+Enter a page from 1 to {}	1 ile {} arasında bir sayfa girin
+Enter a byte offset from 0 to {}	0 ile {} arasında bir bayt konumu girin
+Enter a line from 1 to {}	1 ile {} arasında bir satır girin
+Collapse	Daralt
+Expand	Genişlet
+First	İlk
+Last	Son
+Tail	Sondan izle
+Editing range	Aralık düzenleniyor
+Edit range	Aralığı düzenle
+other unsaved ranges	diğer kaydedilmemiş aralık
+pages	sayfa
+Expand all folders	Tüm klasörleri genişlet
+Collapse all folders	Tüm klasörleri daralt
+Looking for line {}…	{}. satır aranıyor…
+Large-file editing is enabled	Büyük dosya düzenleme etkin
+Save All finished. New changes remain unsaved	Tümünü Kaydet tamamlandı. Yeni değişiklikler henüz kaydedilmedi
+All changes saved	Tüm değişiklikler kaydedildi
+The file changed on disk. Reload before editing.	Dosya diskte değişti. Düzenlemeden önce yeniden yükleyin.
+Search cancelled	Arama iptal edildi
+This pattern needs the whole file (limit 64 MiB) or a line exceeds the 8 MiB scan window. Use a bounded pattern or search the current page.	Bu desen dosyanın tamamını gerektiriyor (sınır 64 MiB) veya bir satır 8 MiB tarama sınırını aşıyor. Uzunluğu sınırlı bir desen kullanın ya da geçerli sayfada arayın.
+Ext.	Uzt.
+Locate current file	Geçerli dosyayı bul
+Add to	Ekle
+New search	Yeni arama
+Open files	Açık dosyalar
+Saved	Kaydedildi
+Restoring session…	Oturum geri yükleniyor…
+Recovery off	Kurtarma kapalı
+Checkpoint pending…	Kurtarma kaydı bekliyor…
+Local recovery on	Yerel kurtarma açık
+Recovery unavailable	Kurtarma kullanılamıyor
+Recovery failed	Kurtarma kaydı başarısız
+Restored {} unsaved tab(s)	Kaydedilmemiş {} sekme geri yüklendi
+Could not reopen {} file(s)	{} dosya yeniden açılamadı
+Loaded {} session files	Oturumdan {} dosya yüklendi
+Turn on local recovery?	Yerel kurtarma açılsın mı?
+Turn off local recovery?	Yerel kurtarma kapatılsın mı?
+Unsaved tabs will be stored as plain text in your private application support folder.	Kaydedilmemiş sekmeler size özel uygulama destek klasöründe düz metin olarak saklanacak.
+This removes the current and previous checkpoints. Open documents stay in the editor.	Son iki kurtarma kaydı silinecek. Açık belgeler düzenleyicide kalacak.
+Save references to files on disk?	Diskteki dosyaların yolları kaydedilsin mi?
+This session excludes untitled tabs and unsaved edits. Your open documents stay unchanged.	Adsız sekmeler ve kaydedilmemiş değişiklikler oturuma eklenmeyecek. Açık belgeleriniz değişmeyecek.
+Continue	Devam Et
+Save Session	Oturumu Kaydet
+Save changes before closing?	Kapatmadan önce değişiklikler kaydedilsin mi?
+Discard	Kaydetme
+Discard unsaved changes and quit?	Kaydedilmemiş değişikliklerden vazgeçip çıkılsın mı?
+Recovery is off or unavailable. Save your changes before quitting.	Kurtarma kapalı veya kullanılamıyor. Çıkmadan önce değişikliklerinizi kaydedin.
+Quit cancelled. Review changes in all windows and try again.	Çıkış iptal edildi. Tüm pencerelerdeki değişiklikleri kontrol edip tekrar deneyin.
+Discard and Quit	Kaydetmeden Çık
+Discard changes in this window?	Bu penceredeki değişikliklerden vazgeçilsin mi?
+Unsaved documents and projects in this window will be removed from recovery.	Bu penceredeki kaydedilmemiş belgeler ve projeler kurtarma kaydından silinecek.
+Discard and Close	Kaydetmeden Kapat
+Welcome	Hoş geldiniz
+Move tab to window	Sekmeyi pencereye taşı
+Session saved	Oturum kaydedildi
+Could not save session	Oturum kaydedilemedi
+Desktop preferences reset	Masaüstü tercihleri sıfırlandı
+Local copy unavailable	Yerel kopya kullanılamıyor
+Using local settings	Yerel ayarlar kullanılıyor
+Language file unavailable	Dil dosyası kullanılamıyor
+Macro completed · {} run	Makro {} kez çalıştı
+Macro completed · {} runs	Makro {} kez çalıştı
+Macro saved	Makro kaydedildi
+Macro removed	Makro kaldırıldı
+Macro renamed	Makronun adı değiştirildi
+Macro duplicated	Makro çoğaltıldı
+Shortcut saved	Kısayol kaydedildi
+Shortcut cleared	Kısayol kaldırıldı
+Working…	İşleniyor…
+Save the document first	Önce belgeyi kaydedin
+Save your changes before opening another application	Başka bir uygulamada açmadan önce değişiklikleri kaydedin
+Invalid file name	Geçersiz dosya adı
+Opened in another application	Başka bir uygulamada açıldı
+Browser not installed	Tarayıcı yüklü değil
+No default viewer for this file	Bu dosya için varsayılan görüntüleyici yok
+NotepadRR is the default viewer for this file	Bu dosyanın varsayılan görüntüleyicisi NotepadRR
+Could not open this file in another application	Dosya başka bir uygulamada açılamadı
+Select a word or up to 4096 bytes of text	Bir kelime veya en fazla 4096 bayt metin seçin
+Could not save preferences	Tercihler kaydedilemedi
+Settings storage unavailable	Ayarlar için depolama alanı kullanılamıyor
+Could not save settings	Ayarlar kaydedilemedi
+Cloud settings unavailable	Bulut ayarlarına erişilemiyor
+Folder unavailable	Klasöre erişilemiyor
+Preferences reset	Tercihler sıfırlandı
+Choose	Seç
+Unmapped or merged	Eşleşmeyen veya birleştirilen
+Menu	Menü
+Show in File Manager	Dosya Yöneticisinde Göster
+Open Folder in File Manager	Klasörü Dosya Yöneticisinde Aç
+Show Backups in File Manager	Yedekleri dosya yöneticisinde göster
+Applies to Save and Save All. Copies stay on this computer until you delete them.	Kaydet ve Tümünü Kaydet için geçerlidir. Kopyalar siz silene kadar bu bilgisayarda kalır.
+Save and Save All use a private folder on this computer.	Kaydet ve Tümünü Kaydet bu bilgisayarda özel bir klasör kullanır.
+An existing settings file will be loaded. Documents and local paths stay on this computer.	Varsa mevcut ayar dosyası yüklenecek. Belgeler ve yerel dosya yolları bu bilgisayarda kalır.
+A newer release is missing its Linux package or checksum. Try again later.	Yeni sürümün Linux paketi veya sağlama toplamı eksik. Daha sonra tekrar deneyin.
+Choose Edit → Modify File Path to link this file on this computer	Dosyayı bu bilgisayarda bağlamak için Düzen → Dosya Yolunu Değiştir’i seçin
+Delimiter selection (Ctrl+double-click)	Ayraçlar arasını seç (Ctrl+çift tık)
+Ctrl+click to open HTTP and HTTPS links	HTTP ve HTTPS bağlantılarını Ctrl+tıkla aç
+Ctrl+Space shows suggestions on demand.	Önerileri görmek için Ctrl+Boşluk tuşlarına basın.
+Show switcher on Ctrl+Tab	Ctrl+Tab ile belge değiştiriciyi göster
+Release Ctrl to switch · Esc to cancel	Geçmek için Ctrl'yi bırakın · İptal için Esc
+Not available here. Right-click the title bar for the window menu.	Burada kullanılamıyor. Pencere menüsü için başlık çubuğuna sağ tıklayın.
+Maximize	Büyüt
+Restore	Önceki boyuta getir
+Full Screen	Tam Ekran
+Use Ctrl, Super or F1–F24. Escape cancels.	Ctrl, Super veya F1–F24 kullanın. Escape ile iptal edebilirsiniz.
+Rename File	Dosyayı Yeniden Adlandır
+The file stays in its current folder. Unsaved edits stay in this tab.	Dosya bulunduğu klasörde kalır. Kaydedilmemiş düzenlemeler bu sekmede kalır.
+New filename	Yeni dosya adı
+Insert Date and Time	Tarih ve Saat Ekle
+Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	yyyy-MM-dd HH:mm:ss gibi bir tarih kalıbı yazın. Düz metinleri tek tırnak içine alın.
+Date and time format	Tarih ve saat biçimi
+Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	Bir dosya türünü hangi uygulamanın açacağını masaüstünüz belirler. Masaüstü ayarlarından NotepadRR’ı seçin ya da dosya yöneticisinde bir dosyaya sağ tıklayıp Birlikte Aç’ı kullanın.
+File changed. Nothing moved.	Dosya değişti. Hiçbir şey taşınmadı.
+Could not move this file to the Trash	Bu dosya Çöp Sepeti’ne taşınamadı
+Open dialog unavailable	Aç penceresi kullanılamıyor
+Quit {}	{} uygulamasından çık
+NotepadRR {0} is available. You have {1}.	NotepadRR {0} çıktı. Yüklü sürüm {1}.
+NotepadRR {} is up to date.	NotepadRR {} güncel.
+No public release found on GitHub. You have {}.	GitHub’da yayımlanmış sürüm bulunamadı. Yüklü sürüm {}.
+1 position	1 konum
+{} positions	{} konum
+Enabled. Right-click a folder background for New File or a text file for Open with {}.	Etkin. Yeni dosya oluşturmak için klasörün boş alanına, {} ile açmak için bir metin dosyasına sağ tıklayın.
+Off. In Login Items & Extensions, find {} (nrr) under By App. Click ⓘ and enable File Provider (Finder on earlier macOS versions).	Kapalı. Oturum Açma Öğeleri ve Genişletmeler bölümünde {} yanındaki ⓘ düğmesine tıklayıp Dosya Sağlayıcı'yı etkinleştirin.
+Loaded page only	Yalnızca yüklü sayfa
+Full file path	Tam dosya yolu
+Created	Oluşturulma
+Modified	Değiştirilme
+Bytes on disk	Diskteki bayt
+Document	Belge
+Scope	Kapsam
+Characters without line endings	Satır sonları hariç karakter
+Words	Sözcük
+Document length (UTF-8 bytes)	Belge uzunluğu (UTF-8 bayt)
+Selected characters	Seçili karakter
+Selected UTF-8 bytes	Seçili UTF-8 bayt
+Selection ranges	Seçim aralığı
+Search “{}”	Ara “{}”
+{0} hits in {1} files	{1} dosyada {0} eşleşme
+limit reached	sınıra ulaşıldı
+An independent project bringing the Notepad++ experience to macOS in Rust.	Notepad++ deneyimini Rust ile macOS’a taşıyan bağımsız bir proje.
+An independent project bringing the Notepad++ experience to Linux in Rust.	Notepad++ deneyimini Rust ile Linux’a taşıyan bağımsız bir proje.
+Version	Sürüm
+Debug Info	Hata Ayıklama Bilgileri
+All lines are already bookmarked	Bütün satırlar zaten işaretli
+Copy some text before replacing bookmarked lines	İşaretli satırları değiştirmeden önce metin kopyalayın
+Inverting would exceed 10,000 bookmarks	Tersine çevirince 10.000 işaret sınırı aşılır
+No bookmarked lines in this tab	Bu sekmede işaretli satır yok
+Over 10,000 bookmarks. Clear bookmarks or narrow your search.	10.000 işaretten fazla. İşaretleri temizleyin veya aramayı daraltın.
+Replacement exceeds 16 MiB. Copy less text or use fewer bookmarks.	Değiştirilecek metin 16 MiB’ı aşıyor. Daha az metin kopyalayın veya işaret sayısını azaltın.
+Column edited at 1 position	Sütun 1 konumda düzenlendi
+Enter the text to insert.	Eklenecek metni girin.
+Choose an XML file up to 4 MiB	En fazla 4 MiB’lık bir XML dosyası seçin
+Import Function List XML	İşlev Listesi XML’ini İçe Aktar
+Import completion API XML	Tamamlama API XML’ini İçe Aktar
+Remove imported API and Function List?	İçe aktarılan API ve İşlev Listesi kaldırılsın mı?
+Copy Full File Path	Tam Dosya Yolunu Kopyala
+Selection changed	Seçim değişti
+Selection found	Seçim bulundu
+Selection found · wrapped	Seçim bulundu · baştan devam edildi
+Classic Mac output disabled	Classic Mac çıktısı kapatıldı
+Save to write classic Mac CR line endings	Classic Mac CR satır sonlarını yazmak için kaydedin
+Another tab already uses this path.	Bu yolu başka bir sekme kullanıyor.
+Could not lay out the document	Belge sayfalara yerleştirilemedi
+Could not open the print panel.	Yazdırma penceresi açılamadı.
+Could not start printing. Check the default printer.	Yazdırma başlatılamadı. Varsayılan yazıcıyı kontrol edin.
+Document output failed	Belge çıktısı alınamadı
+Editing enabled	Düzenleme açıldı
+File changed or protected. Nothing moved.	Dosya değişti veya korunuyor. Hiçbir şey taşınmadı.
+Move this file to the Trash?	Bu dosya Çöp Sepeti’ne taşınsın mı?
+Move to Trash	Çöp Sepeti’ne Taşı
+No backups for this file yet	Bu dosyanın henüz yedeği yok
+Printing cancelled because the active document changed.	Etkin belge değiştiği için yazdırma iptal edildi.
+Rename failed	Yeniden adlandırılamadı
+Save dialog unavailable	Kaydetme penceresi kullanılamıyor
+Cancelled	İptal edildi
+Choose an absolute directory path	Mutlak bir klasör yolu seçin
+Enter decimal code points in order, from 0 to 1114111.	Ondalık kod noktalarını 0 ile 1114111 arasında, sırayla girin.
+Match found	Eşleşme bulundu
+No character in range	Aralıkta karakter yok
+Wrapped to the bottom	Sondan devam edildi
+Wrapped to the top	Baştan devam edildi
+Cancelled · no documents changed	İptal edildi · hiçbir belge değişmedi
+Cancelled · nothing written	İptal edildi · hiçbir şey yazılmadı
+Documents changed. Try again.	Belgeler değişti. Tekrar deneyin.
+Open files changed. Try again.	Açık dosyalar değişti. Tekrar deneyin.
+Over 64 MiB of output. Narrow your search.	Çıktı 64 MiB’ı aşıyor. Aramayı daraltın.
+Replace and save files on disk?	Diskteki dosyalarda değiştirilip kaydedilsin mi?
+Replace in opened documents?	Açık belgelerde değiştirilsin mi?
+Use Undo in each tab to revert. Files will stay unsaved.	Geri dönmek için her sekmede Geri Al’ı kullanın. Dosyalar kaydedilmeden kalır.
+Changes on disk cannot be undone in the editor.	Diskteki değişiklikler düzenleyicide geri alınamaz.
+Document changed. Try again.	Belge değişti. Tekrar deneyin.
+Over 50,000 highlights. Clear this style or narrow your search.	50.000 vurgudan fazla. Bu stili temizleyin veya aramayı daraltın.
+Could not install nrr	nrr kurulamadı
+Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	~/.local/bin içinde bu NotepadRR kopyasına bir bağlantı oluşturulur. Kabuk ayarlarınız ve var olan komutlar değişmez.
+Install	Kur
+Install the nrr command?	nrr komutu kurulsun mu?
+nrr installed	nrr kuruldu
+Copy file name	Dosya adını kopyala
+Copy path	Yolu kopyala
+Remove All	Tümünü Kaldır
+unavailable	kullanılamıyor
+Redact up to 16 MiB at a time	Tek seferde en fazla 16 MiB karartılabilir
+Select text to redact	Karartılacak metni seçin
+Select up to 10,000 separate ranges	En fazla 10.000 ayrı aralık seçin
+Macros are stored locally in plain text, including inserted text and search terms.	Makrolar, eklenen metin ve arama terimleriyle birlikte bu bilgisayarda düz metin olarak saklanır.
+Use Record, edit or search, then Stop to save a new macro.	Yeni bir makro için Kaydet’e basın, düzenleyin veya arayın, sonra Durdur’a basın.
+Select a smaller area for the column edit.	Sütun düzenlemesi için daha küçük bir alan seçin.
+Select two or more lines first.	Önce iki veya daha fazla satır seçin.
+Select up to 5,000 insertion points.	En fazla 5.000 ekleme noktası seçin.
+Select up to 5,000 lines for the column edit.	Sütun düzenlemesi için en fazla 5.000 satır seçin.
+Select up to 5,000 lines.	En fazla 5.000 satır seçin.
+The column edit exceeds 32 MiB. Select a smaller area.	Sütun düzenlemesi 32 MiB’ı aşıyor. Daha küçük bir alan seçin.
+Log rotated	Günlük dosyası yenilendi
+Log truncated	Günlük kısaltıldı
+Log updated	Günlük güncellendi
+Monitoring	İzleniyor
+Pause	Duraklat
+Paused	Duraklatıldı
+Resume	Sürdür
+First 2,000 symbols	İlk 2.000 sembol
+No matching symbols	Eşleşen sembol yok
+No symbols found	Sembol bulunamadı
+Indexing…	Dizin oluşturuluyor…
+Available for editable files up to 2 MiB.	En fazla 2 MiB’lık düzenlenebilir dosyalarda kullanılabilir.
+{} symbols	{} sembol
+Dec	Ond
+Hex	Onalt
+Comparing…	Karşılaştırılıyor…
+Comparison is limited to 2 MiB and 50,000 lines per tab.	Karşılaştırma sekme başına 2 MiB ve 50.000 satırla sınırlıdır.
+Comparison is limited to 2 MiB per tab.	Karşılaştırma sekme başına 2 MiB ile sınırlıdır.
+Document text	Belge metni
+Other document	Diğer belge
+No text differences	Metin farkı yok
+Cancel to save the workspace first. Files on disk stay in place.	Önce çalışma alanını kaydetmek için iptal edin. Diskteki dosyalar yerinde kalır.
+Choose File…	Dosya Seç…
+Discard changes to this workspace?	Bu çalışma alanındaki değişiklikler atılsın mı?
+Nested items will also leave the project. Files on disk stay in place.	İçindeki ögeler de projeden çıkar. Diskteki dosyalar yerinde kalır.
+Remove this item from the workspace?	Bu öge çalışma alanından kaldırılsın mı?
+Workspace	Çalışma Alanı
+Workspace save dialog unavailable	Çalışma alanını kaydetme penceresi kullanılamıyor
+Add Files from Directory…	Klasördeki Dosyaları Ekle…
+Add Files…	Dosya Ekle…
+Add Folder	Klasör Ekle
+Add New Project	Yeni Proje Ekle
+Import Folder Contents	Klasör İçeriğini İçe Aktar
+Modify File Path…	Dosya Yolunu Değiştir…
+Move Down	Aşağı Taşı
+Move Up	Yukarı Taşı
+New Workspace	Yeni Çalışma Alanı
+Open Workspace…	Çalışma Alanı Aç…
+Reload Workspace	Çalışma Alanını Yeniden Yükle
+Cannot use shortcuts.xml	shortcuts.xml kullanılamıyor
+Export shortcuts.xml	shortcuts.xml Dışa Aktar
+Validate shortcuts.xml	shortcuts.xml Doğrula
+Review shortcuts.xml	shortcuts.xml Gözden Geçir
+Import	İçe Aktar
+Settings changed. Review again.	Ayarlar değişti. Tekrar gözden geçirin.
+No additional occurrence to undo	Geri alınacak başka geçiş yok
+No matching occurrences	Eşleşen geçiş yok
+Select up to 5,000 occurrences	En fazla 5.000 geçiş seçin
+Choose a UDL file under 1 MiB.	1 MiB’tan küçük bir UDL dosyası seçin.
+Definition removed	Tanım kaldırıldı
+Enter both block comment markers.	Blok yorumunun iki işaretini de girin.
+Ignore case	Harf boyutunu yoksay
+Use a language name of 1–48 characters.	1–48 karakterlik bir dil adı kullanın.
+Use a single token per marker, up to 40 bytes.	İşaret başına en fazla 40 baytlık tek bir sözcük kullanın.
+Use at most 2,048 keywords and 32 KiB.	En fazla 2.048 anahtar sözcük ve 32 KiB kullanın.
+Window level unavailable	Pencere düzeyi değiştirilemiyor
+✓ Ignore case	✓ Harf boyutunu yoksay
+Matches: {}	Eşleşme: {}
+Match on line {}	{}. satırda eşleşme
+Matches marked: {}	İşaretlenen eşleşme: {}
+Matches marked: {0} · Bookmarked lines: {1}	İşaretlenen eşleşme: {0} · Yer imi konan satır: {1}
+Matches styled: {}	Stil uygulanan eşleşme: {}
+Copied {} bytes	{} bayt kopyalandı
+Bookmark on line {}	{}. satırda yer imi
+Recorded {} steps	{} adım kaydedildi
+Column edited at {} positions	Sütun {} konumda düzenlendi
+Bookmarks inverted · {}	Yer imleri ters çevrildi · {}
+Relink the missing project file	Eksik proje dosyasını yeniden bağlayın
+Copy saved to {}	Kopya kaydedildi: {}
+Renamed to {}	Yeni ad: {}
+Could not save {}	Kaydedilemedi: {}
+Saved {}	Kaydedildi: {}
+Reloaded as {}	{} olarak yeniden yüklendi
+Save to write {}	{} olarak yazmak için kaydedin
+Normal	Normal
+Read only · editing locked	Salt okunur · düzenleme kilitli
+Opening…	Açılıyor…
+Choose File	Dosya Seç
+Add to Project	Projeye Ekle
+Open Workspace	Çalışma Alanını Aç
+Search Here	Burada Ara
+Document, selection or marks changed. Try again.	Belge, seçim veya işaretler değişti. Yeniden deneyin.
+Place the cursor in the document.	İmleci belgeye yerleştirin.
+No more matching occurrences	Başka eşleşme yok
+Place the caret beside a matching brace	İmleci eşi olan bir ayracın yanına yerleştirin
+Import UDL XML	UDL XML İçe Aktar
+Choose shortcuts.xml	shortcuts.xml Seç
+Phrase not found	Metin bulunamadı
+Search failed	Arama başarısız
+Run and Save Macros	Makroları Çalıştır ve Kaydet
+Language exported.	Dil dışa aktarıldı.
+Strike	Üstü çizili
+Panel {}:	Panel {}:

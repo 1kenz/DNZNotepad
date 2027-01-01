@@ -1,0 +1,1484 @@
+. matches newline	.は改行に一致
+1st Style	スタイル1
+2nd Style	スタイル2
+3rd Style	スタイル3
+4th Style	スタイル4
+5th Style	スタイル5
+Add Block Comment	ブロックコメントを追加
+Add Column Cursors	矩形カーソルを追加
+Add Line Comment	行コメントを追加
+Add files or folders on the left. Check the panels to include on the right.	左側にファイルやフォルダを追加し、右側で対象に含めるパネルを選択してください。
+Add files or folders…	ファイルやフォルダを追加…
+Advanced Find…	詳細検索…
+Advanced find  ⇧⌘F	詳細検索  ⇧⌘F
+All Styles	すべてのスタイル
+Always	常時
+Appearance	外観
+Applies to Save and Save All. Copies stay on this Mac until you delete them.	「保存」と「すべて保存」に適用されます。コピーは削除するまでこのMacに残ります。
+Apply	適用
+Ascending Ignoring Case	昇順（大文字/小文字を無視）
+Auto-Completion	自動補完
+Auto-indent	自動インデント
+Backup	バックアップ
+Backup on save	保存時にバックアップ
+Backward direction	逆方向に検索
+Behavior	動作
+Blank Operations	空白の操作
+Blue	青
+Bookmark	ブックマーク
+Bookmark line	行をブックマーク
+Browse for directory	フォルダを選択
+By Length Ascending	長さの昇順
+By Length Descending	長さの降順
+Cancel	キャンセル
+Change History	変更履歴
+Char	文字
+Character Panel	文字パネル
+Check for Updates…	アップデートを確認…
+Choose language  ⌥⌘L	言語を選択  ⌥⌘L
+Choose which file extensions open in NotepadRR. Search by extension or language and check the current default app.	NotepadRRで開くファイルの拡張子を選択します。拡張子や言語で検索し、現在のデフォルトアプリを確認できます。
+Clear	消去
+Clear 1st Style	スタイル1を解除
+Clear 2nd Style	スタイル2を解除
+Clear 3rd Style	スタイル3を解除
+Clear 4th Style	スタイル4を解除
+Clear 5th Style	スタイル5を解除
+Clear All Marks	すべてのマークを解除
+Clear All Styles	すべてのスタイルを解除
+Clear Bookmarks	ブックマークを解除
+Clear Recording	記録を消去
+Clear Style	スタイルを解除
+Clear clipboard history	クリップボード履歴を消去
+Clear history	履歴を消去
+Clipboard History	クリップボード履歴
+Clone to Other View	もう一方のビューに複製
+Close	閉じる
+Close All	すべて閉じる
+Close All Unchanged	未変更のものをすべて閉じる
+Close All but Active Document	現在のドキュメント以外を閉じる
+Close All but Pinned Documents	固定したもの以外を閉じる
+Close All to the Left	左側をすべて閉じる
+Close All to the Right	右側をすべて閉じる
+Close Multiple Documents	複数のドキュメントを閉じる
+Close Tab	タブを閉じる
+Close preferences	環境設定を閉じる
+Close search	検索を閉じる
+Close tab  ⌘W	タブを閉じる  ⌘W
+Close window	ウインドウを閉じる
+Column Editor	矩形編集
+Column Editor…	矩形編集…
+Comments	コメント
+Compare Editors	エディタを比較
+Compare editors  ⌥⌘D	エディタを比較  ⌥⌘D
+Complete Word	単語を補完
+Content Length Ascending	内容の長さの昇順
+Content Length Descending	内容の長さの降順
+Control-Space shows suggestions on demand.	Control+スペースキーでいつでも候補を表示できます。
+Convert Spaces to Tabs (All)	スペースをタブに変換（すべて）
+Convert Spaces to Tabs (Leading Only)	スペースをタブに変換（行頭のみ）
+Convert Tabs to Spaces	タブをスペースに変換
+Convert to CRLF	CRLFに変換
+Convert to Character Set	文字セットを指定して変換
+Convert to LF	LFに変換
+Convert to UTF-16 BE	UTF-16 BEに変換
+Convert to UTF-16 LE	UTF-16 LEに変換
+Convert to UTF-8	UTF-8に変換
+Convert to UTF-8 BOM	UTF-8 BOMに変換
+Convert to Windows-1252	Windows-1252に変換
+Convert to Windows-1254	Windows-1254に変換
+Copy	コピー
+Copy  ⌘C	コピー  ⌘C
+Copy Bookmarked Lines	ブックマークした行をコピー
+Copy Marked Text	マークしたテキストをコピー
+Copy Styled Text	スタイル付きテキストをコピー
+Copy or cut text in the editor to add it here.	エディタでテキストをコピーまたはカットすると、ここに追加されます。
+Count	カウント
+Current Line Indicator	現在行の表示
+Current document	現在のドキュメント
+Current page only	現在のページのみ
+Custom decimal range	10進数で範囲を指定
+Cut	カット
+Cut  ⌘X	カット  ⌘X
+Cut Bookmarked Lines	ブックマークした行をカット
+Paste to (Replace) Bookmarked Lines	ブックマークした行にペースト（置換）
+Dark	ダーク
+Dark Mode	ダークモード
+Decimals (Comma) Ascending	小数（コンマ）の昇順
+Decimals (Comma) Descending	小数（コンマ）の降順
+Decrease Font Size	フォントを縮小
+Default Style	デフォルトスタイル
+Default editor	デフォルトのエディタ
+Define your language…	言語を定義…
+Delete Lines	行を削除
+Descending Ignoring Case	降順（大文字/小文字を無視）
+Directory	フォルダ
+Directory:	フォルダ:
+Disable wrap for current tab	現在のタブの折り返しを無効にする
+Display	表示形式
+Display line numbers	行番号を表示
+Distraction Free Mode	集中モード
+Document List	ドキュメント一覧
+Document Map	ドキュメントマップ
+Done	完了
+Double click to close document	ダブルクリックでドキュメントを閉じる
+Down	下へ
+Draw a colored bar on active tab	アクティブなタブに色付きのバーを表示
+Duplicate Lines	行を複製
+Edit	編集
+Edit Large File	大きなファイルを編集
+Editing 1	編集 1
+Editing 2	編集 2
+Enable auto-completion on each input	入力時に自動補完を有効にする
+Enable wrap for current tab	現在のタブの折り返しを有効にする
+Encoding	エンコーディング
+Exit Distraction Free Mode  ·  Esc	集中モードを終了  ·  Esc
+Exit comparison  ⌥⌘D	比較を終了  ⌥⌘D
+Exit full screen	フルスクリーンを解除
+Export Notepad++ Session…	Notepad++セッションを書き出す…
+Export as PDF…	PDFとして書き出す…
+Extended (\n, \r, \t)	拡張 (\n, \r, \t)
+File	ファイル
+File Association	ファイルの関連付け
+Fill Find field with selected text	選択したテキストを検索文字列に入力
+Fill Find in Files directory from the active document	「ファイル内を検索」のフォルダを現在のドキュメントに合わせる
+Filters	フィルタ
+Filters:	フィルタ:
+Find	検索
+Find  ⌘F	検索  ⌘F
+Find All	すべて検索
+Find All in All Opened Documents	開いているすべてのドキュメントで検索
+Find All in All Pages	全ページですべて検索
+Find All in Current Document	現在のドキュメントですべて検索
+Find All in Selection	選択範囲ですべて検索
+Find All on Page	このページですべて検索
+Find Characters in Range	範囲内の文字を検索
+Find Characters in Range…	範囲内の文字を検索…
+Find Mark	検索マーク
+Find Mark Style	検索マークのスタイル
+Find Next	次を検索
+Find Previous	前を検索
+Find in Files	ファイル内を検索
+Find in Files…	ファイル内を検索…
+Find in Projects	プロジェクト内を検索
+Find in Projects…	プロジェクト内を検索…
+Find next	次を検索
+Find previous	前を検索
+Find text in the active document or all open tabs.	現在のドキュメントまたは開いているすべてのタブからテキストを検索します。
+Find what	検索文字列
+Find what:	検索文字列:
+Finder context menu	Finderのコンテキストメニュー
+First Page	最初のページ
+First Tab	最初のタブ
+First code point	開始コードポイント
+Focus Other Editor	もう一方のエディタに移動
+Fold All	すべて折りたたむ
+Fold Level	レベルを折りたたむ
+Fold all  ⌥⌘[	すべて折りたたむ  ⌥⌘[
+Folder as Workspace	フォルダワークスペース
+Font	フォント
+Font size	フォントサイズ
+Format	フォーマット
+From character	開始文字
+Full File Name Path	フルパス
+Full screen · Option-click to zoom	フルスクリーン · Optionキーを押しながらクリックで拡大/縮小
+Function List	関数リスト
+Function Parameters	関数の引数
+General	一般
+Global Styles	共通スタイル
+Go	移動
+Go To	移動
+Go to Line…	指定行へ移動…
+Go to Matching Brace	対応する括弧へ移動
+Go to line	指定行へ移動
+Green	緑
+Hex case	16進の表記
+Hide	非表示
+Hide when only one tab is open	タブが1つだけのときは非表示
+Highlight all	すべてハイライト
+Highlight matching text in the active document.	現在のドキュメントで一致するテキストをハイライトします。
+Horizontal Scrolling	横スクロール
+Icon size	アイコンのサイズ
+Ignore Case and Whole Word	大文字/小文字と単語単位を無視
+In all sub-folders	サブフォルダも検索
+In hidden folders	不可視フォルダも検索
+In selection	選択範囲内
+Increase Font Size	フォントを拡大
+Increase by	増分
+Incremental Search	インクリメンタル検索
+Indent Guide	インデントガイド
+Indent Settings	インデント設定
+Indentation	インデント
+Initial number	開始値
+Insert	挿入
+Insert Column Numbers	連番を挿入
+Install nrr Command…	nrrコマンドをインストール…
+Integers Ascending	整数の昇順
+Integers Descending	整数の降順
+Interface language	表示言語
+Invert Bookmarks	ブックマークを反転
+Invert Case	大文字/小文字を反転
+Join Lines	行を結合
+Join editors  ⌥⌘2	エディタを結合  ⌥⌘2
+Jump Down	次へジャンプ
+Jump Up	前へジャンプ
+Jump to Line	行へジャンプ
+Keep Find dialog open after Find All	「すべて検索」の後も検索ダイアログを開いておく
+Keep a copy of the previous version	以前のバージョンのコピーを残す
+Keywords and words	キーワードと単語
+Language	言語
+Language Menu	言語メニュー
+Language keywords	言語のキーワード
+Large icons	大きいアイコン
+Last Page	最後のページ
+Last Tab	最後のタブ
+Last code point	終了コードポイント
+Leading	桁埋め
+Light	ライト
+Line	行
+Line Number	行番号
+Line Wrap	行の折り返し
+Line numbers	行番号
+Lines	行
+Load Session…	セッションを読み込む…
+Locale Order Ascending	ロケール順の昇順
+Locale Order Descending	ロケール順の降順
+Lock (no drag and drop)	ロック（ドラッグ＆ドロップ不可）
+Look & feel	見た目
+Lower Case a–f	小文字 a–f
+Lowercase	小文字
+Macro	マクロ
+Macros	マクロ
+Main Menu	メインメニュー
+Main menu	メインメニュー
+Manage Finder Extensions…	Finder機能拡張を管理…
+Manage file associations…	ファイルの関連付けを管理…
+Margins/Border/Edge	余白/境界線/エッジ
+Mark	マーク
+Mark All	すべてマーク
+Mark…	マーク…
+Match Case	大文字/小文字を区別
+Match Case and Whole Word	大文字/小文字を区別し単語単位で一致
+Match Whole Word	単語単位で一致
+Match case	大文字/小文字を区別
+Match whole word only	単語単位でのみ検索
+Matching Braces	対応する括弧
+Max. number of entries	最大項目数
+Maximum Find All results	「すべて検索」の最大件数
+Minimize	最小化
+Modified Time Ascending	変更日時の昇順
+Modified Time Descending	変更日時の降順
+Monitoring (tail -f)	監視 (tail -f)
+Monitoring (tail -f)  ⇧⌘Y	監視 (tail -f)  ⇧⌘Y
+More Sort Options	その他の並べ替え
+Move Lines Down	行を下へ移動
+Move Lines Up	行を上へ移動
+Move Tab Backward	タブを前へ移動
+Move Tab Forward	タブを後ろへ移動
+Move Tab to New Window	タブを新規ウインドウに移動
+Move Tab to Other Window…	タブを別のウインドウに移動…
+Move to Trash…	ゴミ箱に入れる…
+Name	名前
+Name A to Z	名前の昇順
+Name Z to A	名前の降順
+New  ⌘N	新規  ⌘N
+New Document	新規ドキュメント
+New File	新規ファイル
+New Tab	新規タブ
+New Window	新規ウインドウ
+Next	次へ
+Next Bookmark	次のブックマーク
+Next Page	次のページ
+Next Saved Change	次の保存済みの変更
+Next Search Result	次の検索結果
+Next Tab	次のタブ
+Next Unsaved Change	次の未保存の変更
+No Color	色なし
+Non-ASCII (128 and higher)	非ASCII（128以上）
+Non-Printing Characters	不可視文字
+None	なし
+Number to Insert	挿入する数値
+OK	OK
+Occurrences	一致箇所
+Offset	バイト位置
+On losing focus	非アクティブ時
+Only File Name	ファイル名のみ
+Only when the editor has focus	エディタにフォーカスがあるときのみ
+Open  ⌘O	開く  ⌘O
+Open File…	ファイルを開く…
+Open Folder as Workspace…	フォルダをワークスペースとして開く…
+Open Folder…	フォルダを開く…
+Open Log…	ログを開く…
+Open a document to choose its language.	言語を選択するにはドキュメントを開いてください。
+Open as Windows-1252…	Windows-1252として開く…
+Open as Windows-1254…	Windows-1254として開く…
+Open with Encoding	エンコーディングを指定して開く
+Open…	開く…
+Orange	オレンジ
+Page	ページ
+Paged files are read-only.	ページ分割ファイルは読み出し専用です。
+Paste	ペースト
+Paste  ⌘V	ペースト  ⌘V
+Path A to Z	パスの昇順
+Path Z to A	パスの降順
+Pin Tab	タブを固定
+Play Last Macro	直前のマクロを再生
+Play macro  ⌥⌘P	マクロを再生  ⌥⌘P
+Preferences	環境設定
+Preferences…	環境設定…
+Preview	プレビュー
+Previous	前へ
+Previous Bookmark	前のブックマーク
+Previous Page	前のページ
+Previous Saved Change	前の保存済みの変更
+Previous Search Result	前の検索結果
+Previous Tab	前のタブ
+Previous Unsaved Change	前の未保存の変更
+Print  ⌘P	プリント  ⌘P
+Print…	プリント…
+Project	プロジェクト
+Project Panel 1	プロジェクトパネル1
+Project Panel 2	プロジェクトパネル2
+Project Panel 3	プロジェクトパネル3
+Proper Case	単語の先頭を大文字にする
+Proper Case (blend)	単語の先頭を大文字にする（他は維持）
+Purge for each search	検索ごとに以前の結果を消去
+Purple	紫
+Randomize Line Order	行をシャッフル
+Read Only	読み出し専用
+Read only	読み出し専用
+Recent Files	最近使ったファイル
+Recent Files History	最近使ったファイルの履歴
+Recent Files…	最近使ったファイル…
+Recent files…	最近使ったファイル…
+Record macro  ⌥⌘R	マクロを記録  ⌥⌘R
+Recovery stores unsaved text locally. Turning it off removes the saved session.	復元機能は未保存のテキストをローカルに保存します。オフにすると、保存されたセッションは削除されます。
+Red	赤
+Redo	やり直す
+Redo  ⇧⌘Z	やり直す  ⇧⌘Z
+Reduce	コンパクト表示
+Refresh	更新
+Regular expression	正規表現
+Reload from Disk	ディスクから再読み込み
+Remove Blank Lines	空行を削除（空白のみの行を含む）
+Remove Block Comment	ブロックコメントを解除
+Remove Bookmarked Lines	ブックマークした行を削除
+Remove Consecutive Duplicate Lines	連続する重複行を削除
+Remove Duplicate Lines	重複行を削除
+Remove Empty Lines	空行を削除
+Remove Line Comment	行コメントを解除
+Remove Unmarked Lines	ブックマークのない行を削除
+Rename…	名称変更…
+Reopen Closed Tab	閉じたタブを再度開く
+Reopen with Encoding	エンコーディングを指定して再度開く
+Repeat	繰り返し
+Replace	置換
+Replace  ⌥⌘F	置換  ⌥⌘F
+Replace All	すべて置換
+Replace All in All Opened Documents	開いているすべてのドキュメントで置換
+Replace a selected match or find the next one.	選択中の一致箇所を置換するか、次を検索します。
+Replace in Files	ファイル内を置換
+Replace in Projects	プロジェクト内を置換
+Replace with	置換文字列
+Replace with:	置換文字列:
+Reset Font Size	フォントサイズをリセット
+Reset preferences	環境設定をリセット
+Reset size	サイズをリセット
+Reverse Line Order	行の順序を反転
+Run a Macro Multiple Times…	マクロを繰り返し実行…
+Save	保存
+Save  ⌘S	保存  ⌘S
+Save All	すべて保存
+Save As…	別名で保存…
+Save Session…	セッションを保存…
+Save a Copy As…	コピーを別名で保存…
+Save all  ⌥⌘S	すべて保存  ⌥⌘S
+Save as  ⇧⌘S	別名で保存  ⇧⌘S
+Save or open a file to use its directory	フォルダを使用するには、ファイルを保存するか開いてください
+Saved Macros…	保存済みマクロ…
+Saved macros  ⇧⌘M	保存済みマクロ  ⇧⌘M
+Saving files…	ファイルを保存中…
+Search	検索
+Search Languages…	言語を検索…
+Search Mode	検索モード
+Search Results Window	検索結果ウインドウ
+Searching	検索
+Select All	すべてを選択
+Select All Occurrences	一致箇所をすべて選択
+Select Inside Matching Braces	対応する括弧内を選択
+Select Next Occurrence	次の一致箇所を選択
+Sentence case	文の先頭を大文字にする
+Sentence case (blend)	文の先頭を大文字にする（他は維持）
+Separate filters with semicolons. Disk replacement skips open files.	フィルタはセミコロンで区切ります。ディスク上の置換では、開いているファイルは対象外です。
+Session snapshot and periodic backup	セッションスナップショットと定期バックアップ
+Settings	設定
+Settings  ⌘,	設定  ⌘,
+Settings…	設定…
+Shortcut	ショートカット
+Activate Tab {}	タブ{}に切り替える
+Shortcut Mapper	ショートカットの管理
+Shortcut Mapper…	ショートカットの管理…
+Show All  ⇧⌘O	すべて表示  ⇧⌘O
+Show Backups in Finder	バックアップをFinderに表示
+Show close button	閉じるボタンを表示
+Show extension column	拡張子の列を表示
+Show indent guides	インデントガイドを表示
+Show Menus in Window	ウインドウ内にメニューを表示
+Show path column	パスの列を表示
+Show spaces and tabs	スペースとタブを表示
+Show status bar	ステータスバーを表示
+Side by side	左右に並べる
+Size	サイズ
+Skip to Next Occurrence	次の一致箇所へスキップ
+Small icons	小さいアイコン
+Smart	スマート
+Sort A to Z	昇順に並べ替え
+Sort By	並べ替え
+Sort Numbers Ascending	数値の昇順に並べ替え
+Sort Numbers Descending	数値の降順に並べ替え
+Sort Z to A	降順に並べ替え
+Spaces	スペース
+Split Lines	行を分割
+Split editor  ⌥⌘2	エディタを分割  ⌥⌘2
+Split or Join Editors	エディタを分割/結合
+Start or Stop Recording	記録を開始/停止
+Status Bar	ステータスバー
+Stop	停止
+Stop recording  ⌥⌘R	記録を停止  ⌥⌘R
+Style	スタイル
+Style All Occurrences of Token	一致する単語すべてにスタイルを適用
+Style Configurator	スタイル設定
+Style Configurator…	スタイル設定…
+Style One Token	1つの単語にスタイルを適用
+Synchronize Views	ビューを同期
+System	システム
+Tab Bar	タブバー
+Tab Color	タブの色
+Tab size	タブの幅
+Tabs	タブ
+Tabs and Spaces	タブとスペース
+Text to Insert	挿入するテキスト
+To switch back, use Finder → Get Info → Open with → Change All.	元に戻すには、Finderの「情報を見る」→「このアプリケーションで開く」→「すべてを変更」を使用してください。
+Toggle Block Comment	ブロックコメントを切り替え
+Toggle Bookmark	ブックマークを切り替え
+Toggle Line Comment	行コメントを切り替え
+Toggle Line Numbers	行番号の表示/非表示
+Toggle Local Recovery…	ローカル復元のオン/オフ…
+Toggle Toolbar	ツールバーの表示/非表示
+Toggle Whitespace	空白文字の表示/非表示
+Toggle Word Wrap	折り返しのオン/オフ
+Toggle bookmark  ⌘F2	ブックマークを切り替え  ⌘F2
+Toggle local recovery…	ローカル復元のオン/オフ…
+Toolbar	ツールバー
+Transparency	透明度
+Trim Leading Space	行頭の空白を削除
+Trim Leading and Trailing Space	行頭と行末の空白を削除
+Trim Trailing Space	行末の空白を削除
+Type A to Z	種類の昇順
+Type Z to A	種類の降順
+Undo	取り消す
+Undo  ⌘Z	取り消す  ⌘Z
+Undo Last Occurrence Selection	最後に選択した一致箇所を解除
+Unfold All	すべて展開
+Unfold Level	レベルを展開
+Unfold all  ⌥⌘]	すべて展開  ⌥⌘]
+Unicode code point	Unicodeコードポイント
+Unified	統合表示
+Unpin Tab	タブの固定を解除
+Up	上へ
+Upper Case A–F	大文字 A–F
+Uppercase	大文字
+Use current document directory	現在のドキュメントのフォルダを使用
+Use monospaced font in Find dialog	検索ダイアログで等幅フォントを使用
+Use word under caret when nothing is selected	選択範囲がないときはカーソル位置の単語を使用
+User Defined	ユーザ定義
+Using 1st Style	スタイル1を使用
+Using 2nd Style	スタイル2を使用
+Using 3rd Style	スタイル3を使用
+Using 4th Style	スタイル4を使用
+Using 5th Style	スタイル5を使用
+Vertical Scrolling	縦スクロール
+View	表示
+When Find Dialog is Invoked	検索ダイアログを開いたとき
+Whitespace	空白文字
+Window	ウインドウ
+Windows…	ウインドウ…
+Word completion	単語補完
+Word wrap	行の折り返し
+Word wrap  ⌥⌘W	行の折り返し  ⌥⌘W
+Wrap around	先頭に戻って検索
+Wrap new documents	新規ドキュメントで行を折り返す
+Zeros	ゼロ
+Zoom	拡大/縮小
+Zoom in  ⌘+	拡大  ⌘+
+Zoom out  ⌘−	縮小  ⌘−
+Tools	ツール
+Generate…	生成…
+Generate from files…	ファイルから生成…
+Generate from selection into clipboard	選択範囲から生成してクリップボードにコピー
+Run	実行
+Run…	実行…
+Select some text first.	先にテキストを選択してください。
+Copied to clipboard	クリップボードにコピーしました
+Choose at most 512 files.	ファイルは512個まで選択できます。
+Reading files…	ファイルを読み込み中…
+Select at most 10,000 lines.	選択できるのは10,000行までです。
+Paste up to 4 MiB or use a file.	ペーストできるのは4 MiBまでです。それ以上はファイルを使用してください。
+Error	エラー
+Remove	削除
+The program to run	実行するプログラム
+Browse…	選択…
+Use an absolute program path. Quote paths with spaces.	プログラムは絶対パスで指定してください。スペースを含むパスは引用符で囲みます。
+Text (UTF-8)	テキスト (UTF-8)
+Each line separately	1行ずつ個別に処理
+Result	結果
+Copy to clipboard	クリップボードにコピー
+Choose a unique name of 1–60 characters.	1～60文字の重複しない名前を指定してください。
+Save up to 32 commands.	保存できるコマンドは32個までです。
+Settings unavailable.	設定を利用できません。
+Could not save commands. Check your settings file.	コマンドを保存できませんでした。設定ファイルを確認してください。
+Could not start the program.	プログラムを起動できませんでした。
+Running command…	コマンドを実行中…
+Command completed.	コマンドが完了しました。
+Command failed.	コマンドが失敗しました。
+Use a single command of at most 4,096 bytes.	4,096バイト以内の単一のコマンドを使用してください。
+Check the quotation marks.	引用符を確認してください。
+Enter the full path of a program.	プログラムのフルパスを入力してください。
+Unknown command variable.	不明なコマンド変数です。
+Save the document first.	先にドキュメントを保存してください。
+Invalid file path.	ファイルパスが無効です。
+Command changed in another window. Reopen it.	コマンドが別のウインドウで変更されました。開き直してください。
+Releases	リリース
+View Release	リリースを表示
+No compatible release was found for this version.	このバージョンに対応するリリースが見つかりませんでした。
+A newer release is missing its Mac installer or checksum. Try again later.	新しいリリースにMac用インストーラまたはチェックサムがありません。後でもう一度お試しください。
+Retry	再試行
+Dismiss	閉じる
+Couldn’t check for updates. Try again later.	アップデートを確認できませんでした。後でもう一度お試しください。
+Checking for updates…	アップデートを確認中…
+Copy to Clipboard	クリップボードにコピー
+Paste Special	特殊ペースト
+Read-Only in NotepadRR	NotepadRRで読み出し専用にする
+Date Time (short)	日付と時刻（短い形式）
+Date Time (long)	日付と時刻（長い形式）
+Date Time (customized)	日付と時刻（カスタム）
+Copy Current Full File Path	現在のファイルのフルパスをコピー
+Copy Current Filename	現在のファイル名をコピー
+Copy Current Dir. Path	現在のフォルダのパスをコピー
+Copy All Filenames	すべてのファイル名をコピー
+Copy All File Paths	すべてのファイルパスをコピー
+Paste HTML Content	HTMLの内容をペースト
+Paste RTF Content	RTFの内容をペースト
+Copy Binary Content	バイナリの内容をコピー
+Cut Binary Content	バイナリの内容をカット
+Paste Binary Content	バイナリの内容をペースト
+Copy Hex as Binary	16進をバイナリとしてコピー
+Read-Only on Current Document	現在のドキュメントを読み出し専用にする
+Read-Only for All Documents	すべてのドキュメントを読み出し専用にする
+Clear Read-Only for All Documents	すべてのドキュメントの読み出し専用を解除
+Find (Volatile) Next	次を検索（一時）
+Find (Volatile) Previous	前を検索（一時）
+Begin/End Select	選択の開始/終了
+Begin/End Select in Column Mode	矩形選択の開始/終了
+Redact Selection █ (Shift: ●)	選択範囲を塗りつぶす █ (Shift: ●)
+Summary…	概要…
+Hide Lines	行を隠す
+Show All Lines	すべての行を表示
+Always on Top	常に手前に表示
+Post-It Mode	付箋モード
+Exit Post-It Mode  ·  Esc	付箋モードを終了  ·  Esc
+Automatic Text Direction	テキストの方向を自動判定
+Text Direction LTR	左から右へのテキスト
+Text Direction RTL	右から左へのテキスト
+Print Now	今すぐプリント
+Convert to CR (Classic Mac)	CRに変換（旧Mac形式）
+Help	ヘルプ
+About NotepadRR	NotepadRRについて
+Debug Info…	デバッグ情報…
+Highlighting	ハイライト
+Highlight Matching Tags	対応するタグをハイライト
+Smart Highlighting	スマートハイライト
+Use Find dialog settings	検索ダイアログの設定を使用
+Find in Search Results…	検索結果内を検索…
+Find in Search Results	検索結果内を検索
+Search results	検索結果
+Find in these search results…	この検索結果内を検索…
+Find in results…	結果内を検索…
+Search only in found lines	見つかった行のみを検索
+Search the full lines in these results.	この結果に含まれる行全体を検索します。
+Search all text in the listed documents.	一覧にあるドキュメントの全テキストを検索します。
+No search results	検索結果はありません
+Close results	結果を閉じる
+Previous results	前の結果
+Edit search	検索を編集
+Enter a search term	検索文字列を入力してください
+No match found	一致する項目が見つかりません
+Searching…	検索中…
+ · previous results limited	 · 以前の結果は一部のみ
+Results changed. Run the original search again.	結果が変更されました。元の検索をもう一度実行してください。
+File changed. Run the original search again.	ファイルが変更されました。元の検索をもう一度実行してください。
+Quit NotepadRR	NotepadRRを終了
+Settings store unavailable	設定の保存領域を利用できません
+Shortcut conflict. Clear the other assignment first.	ショートカットが競合しています。先にもう一方の割り当てを消去してください。
+Shortcut already used by a macro	ショートカットはすでにマクロで使用されています
+Could not save shortcut	ショートカットを保存できませんでした
+Press a shortcut or Escape to cancel	ショートカットを押すか、Escキーでキャンセルしてください
+Use Command, Control or F1–F24. Escape cancels.	Command、ControlまたはF1～F24を使用してください。Escキーでキャンセルします。
+Click a name to set or replace its shortcuts. Add keeps the defaults.	名前をクリックすると、ショートカットを設定または置き換えできます。「追加」ではデフォルトが維持されます。
+Add	追加
+Reset	リセット
+Filter commands or shortcuts	コマンドまたはショートカットで絞り込む
+Enable smart highlighting	スマートハイライトを有効にする
+Highlight another view	もう一方のビューもハイライト
+Highlight matching tags	対応するタグをハイライト
+Highlight tag attributes	タグの属性をハイライト
+Keyword	キーワード
+Comment	コメント
+String	文字列
+Number	数値
+Constant	定数
+Function	関数
+Type	種類
+Variable	変数
+Operator	演算子
+Property	プロパティ
+Attribute	属性
+Tag	タグ
+Punctuation	区切り記号
+Label	ラベル
+Preprocessor	プリプロセッサ
+Heading	見出し
+Foreground	前景色
+Background	背景色
+Bold	ボールド
+Italic	イタリック
+Underline	下線
+Reset style	スタイルをリセット
+Reset all styles	すべてのスタイルをリセット
+Import theme XML…	テーマXMLを読み込む…
+Apply styles	スタイルを適用
+Styles changed in another window. Reopen this dialog.	スタイルが別のウインドウで変更されました。このダイアログを開き直してください。
+Could not save styles.	スタイルを保存できませんでした。
+Styles saved.	スタイルを保存しました。
+Theme imported. Apply to replace saved styles.	テーマを読み込みました。適用すると保存済みのスタイルが置き換えられます。
+Apply to restore built-in colors.	適用すると内蔵の色に戻ります。
+Enter six hex digits or leave blank.	6桁の16進数を入力するか、空欄にしてください。
+Blank colors inherit the theme.	空欄の色はテーマを引き継ぎます。
+Invalid or unsupported style theme.	スタイルテーマが無効か、対応していません。
+Choose a theme XML file up to 2 MiB.	2 MiB以下のテーマXMLファイルを選択してください。
+Show Symbol	記号を表示
+Show Space and Tab	スペースとタブを表示
+Show End of Line	改行を表示
+Show Non-Printing Characters	不可視文字を表示
+Show Control Characters & Unicode EOL	制御文字とUnicode改行を表示
+Show All Characters	すべての文字を表示
+Show Indent Guide	インデントガイドを表示
+Show Wrap Symbol	折り返し記号を表示
+Function Parameters Previous Hint	関数の引数の前のヒント
+Function Parameters Next Hint	関数の引数の次のヒント
+Auto-Insert	自動挿入
+HTML/XML close tag	HTML/XMLの終了タグ
+Built-in pairs follow the document language.	内蔵のペアはドキュメントの言語に従います。
+Matched pair	対応するペア
+Apply pairs	ペアを適用
+Pairs applied.	ペアを適用しました。
+Pairs changed in another window. Reopen this page.	ペアが別のウインドウで変更されました。このページを開き直してください。
+Enter two visible characters per pair. Use a unique opener.	ペアごとに表示可能な文字を2つ入力してください。開始文字は重複できません。
+Opener	開始
+Closer	終了
+File changed on disk	ファイルがディスク上で変更されました
+File missing or inaccessible	ファイルが見つからないか、アクセスできません
+Your edits are still here	編集内容は残っています
+Reload	再読み込み
+Move to Other View	もう一方のビューに移動
+Rotate Views	ビューを回転
+File Status	ファイルの状態
+File Status Auto-Detection	ファイルの状態を自動検出
+Update unmodified files silently	未変更のファイルを確認なしで更新
+Scroll to the last line after update	更新後に最終行までスクロール
+Modified tabs keep your edits and show a warning.	変更されたタブでは編集内容が保持され、警告が表示されます。
+Open two tabs to move a document	ドキュメントを移動するにはタブを2つ開いてください
+Clone View requires an editable document	ビューの複製には編集可能なドキュメントが必要です
+Find history	検索の履歴
+Replace history	置換の履歴
+Filter history	フィルタの履歴
+Directory history	フォルダの履歴
+No history	履歴なし
+Swap Find with Replace	検索と置換の文字列を入れ替える
+Copy Find to Replace	検索文字列を置換文字列にコピー
+Copy Replace to Find	置換文字列を検索文字列にコピー
+Transfer search text	検索テキストを転送
+Two find buttons	検索ボタンを2つ表示
+Replace and stop	置換して停止
+Opacity	不透明度
+Document Switcher	ドキュメントスイッチャー
+Release Control to switch · Esc to cancel	Controlキーを放して切り替え · Escでキャンセル
+Align wrapped lines with indentation	折り返した行をインデントに揃える
+Automatic	自動
+Blink interval	点滅の間隔
+Caret Settings	カーソル設定
+Column	列
+Default language	デフォルトの言語
+Default settings	デフォルト設定
+Enable scrolling beyond last line	最終行より下へのスクロールを有効にする
+Format (Line ending)	フォーマット（改行コード）
+Macintosh (CR)	Macintosh (CR)
+Most recently used first	最近使った順
+Multi-line	複数行
+No edge	エッジなし
+Plain Text	標準テキスト
+Preview documents on hover	ポインタを合わせてドキュメントをプレビュー
+Show switcher on Control-Tab	Control+Tabでスイッチャーを表示
+Single line	1行
+Steady	点灯
+Tab layout	タブのレイアウト
+Unix (LF)	Unix (LF)
+Use default value	デフォルト値を使用
+Vertical	縦
+Vertical Edge Settings	縦方向のエッジ設定
+Width	幅
+Windows (CR LF)	Windows (CR LF)
+Relink Session…	セッションを再リンク…
+Relink Session	セッションを再リンク
+Load Session	セッションを読み込む
+Choose a new location for this folder	このフォルダの新しい場所を選択
+Choose Folder…	フォルダを選択…
+Rename	名称変更
+Duplicate	複製
+Set shortcut	ショートカットを設定
+Change shortcut	ショートカットを変更
+Clear shortcut	ショートカットを消去
+Confirm delete	削除を確認
+Delete	削除
+Save recording	記録を保存
+Run last recording	直前の記録を実行
+Until end of file	ファイルの末尾まで
+Prefix 1	接頭辞1
+Prefix 2	接頭辞2
+Extras 1	追加文字1
+Extras 2	追加文字2
+Suffix 1	接尾辞1
+Suffix 2	接尾辞2
+Range	範囲
+Decimal separator	小数点
+Dot	ドット
+Comma	コンマ
+Both	両方
+Numbers	数値
+Separate number tokens with spaces.	数値のトークンはスペースで区切ります。
+Print	プリント
+Print Settings…	プリント設定…
+Export Selection as PDF…	選択範囲をPDFとして書き出す…
+Print Selection…	選択範囲をプリント…
+Page layout	ページレイアウト
+Letter	レター
+Portrait	縦
+Landscape	横
+Print line numbers	行番号をプリント
+Margins (mm)	余白 (mm)
+Top	上
+Bottom	下
+Left	左
+Right	右
+Center	中央
+Header	ヘッダ
+Footer	フッタ
+File name	ファイル名
+Full path	フルパス
+Date	日付
+Time	時刻
+Page number	ページ番号
+Page / total	ページ/合計
+Total pages	総ページ数
+Reset print settings	プリント設定をリセット
+These settings also apply to PDF export.	この設定はPDFの書き出しにも適用されます。
+Simple backup	簡易バックアップ
+Verbose backup	詳細バックアップ
+Simple keeps the previous version. Verbose keeps a dated copy on every save.	「簡易」は直前のバージョンを残します。「詳細」は保存のたびに日付付きのコピーを残します。
+Save and Save All use a private folder on this Mac.	「保存」と「すべて保存」では、このMacの専用フォルダを使用します。
+Open Containing Folder	格納フォルダを開く
+Reveal in Finder	Finderに表示
+Open Folder in Finder	フォルダをFinderで開く
+Show Backups for This File	このファイルのバックアップを表示
+Open as Workspace	ワークスペースとして開く
+Reading file…	ファイルを読み込み中…
+Saving…	保存中…
+Byte	バイト
+Length	長さ
+Ln	行
+Col	列
+Page Ln	頁内行
+Page Col	頁内列
+Sel	選択
+Summary	概要
+Go to line  ⌘G	指定行へ移動  ⌘G
+Allow editing this document	このドキュメントの編集を許可
+Wrap on	折返しオン
+Wrap off	折返しオフ
+Classic Mac output or first line ending in the loaded text	旧Mac形式で出力、または読み込んだテキストの最初の改行コード
+Select and Find Next	選択して次を検索
+Select and Find Previous	選択して前を検索
+Show one entry per matching line	一致する行ごとに1項目を表示
+Fallback encoding	代替エンコーディング
+Select text or place the caret on a word	テキストを選択するか、単語にカーソルを置いてください
+Select one text range of 1–8192 bytes to find	検索するには1～8192バイトのテキスト範囲を1つ選択してください
+Next Change	次の変更
+Previous Change	前の変更
+Clear Change History	変更履歴を消去
+Import shortcuts.xml…	shortcuts.xmlを読み込む…
+Export shortcuts.xml…	shortcuts.xmlを書き出す…
+Validate shortcuts.xml…	shortcuts.xmlを検証…
+Default Directory	デフォルトのフォルダ
+Multi-Instance & Date	複数インスタンスと日付
+Delimiter	区切り文字
+Performance	パフォーマンス
+Cloud & Link	クラウドとリンク
+Search Engine	検索エンジン
+MISC.	その他
+Context Menus	コンテキストメニュー
+Edit Context Menus…	コンテキストメニューを編集…
+Search on Internet	インターネットで検索
+Change Search Engine…	検索エンジンを変更…
+Open in Default Viewer	デフォルトのビューアで開く
+Launch in Browser	ブラウザで開く
+Random Case	大文字/小文字をランダムにする
+Default Open/Save file Directory	ファイルを開く/保存するときのデフォルトのフォルダ
+Follow current document	現在のドキュメントに合わせる
+Remember last used directory	最後に使ったフォルダを記憶
+Always use this folder	常にこのフォルダを使用
+Multi-instance settings	複数インスタンスの設定
+Use the active window	アクティブなウインドウを使用
+Open external files in a new window	外部ファイルを新規ウインドウで開く
+Customize insert Date Time	日付と時刻の挿入をカスタマイズ
+Time before date (short and long)	日付の前に時刻を表示（短い形式と長い形式）
+Set the custom format in Edit → Insert → Date Time (customized).	カスタム形式は「編集」→「挿入」→「日付と時刻（カスタム）」で設定します。
+Word character list	単語の構成文字リスト
+Additional word characters	追加の単語構成文字
+Delimiter selection (⌥ double-click)	区切り文字による選択（⌥+ダブルクリック）
+Allow on several lines	複数行を許可
+Large File Restriction	大きなファイルの制限
+Disable syntax, completion and smart highlighting	シンタックス、補完、スマートハイライトを無効にする
+Large file size (1–2046 MiB)	大きなファイルのサイズ (1～2046 MiB)
+Paged files always use plain text.	ページ分割ファイルでは常に標準テキストが使用されます。
+Settings on cloud	クラウド上の設定
+No Cloud	クラウドなし
+Choose a synced folder	同期フォルダを選択
+An existing settings file will be loaded. Documents and local paths stay on this Mac.	既存の設定ファイルがあれば読み込まれます。ドキュメントとローカルのパスはこのMacに残ります。
+Clickable Link Settings	クリック可能なリンクの設定
+⌘ click to open HTTP and HTTPS links	⌘+クリックでHTTPとHTTPSのリンクを開く
+Custom HTTPS search URL	カスタムのHTTPS検索URL
+Custom engine active	カスタム検索エンジンを使用中
+Private local backup folder	ローカルの専用バックアップフォルダ
+Use default folder	デフォルトのフォルダを使用
+Enable Save All confirmation	「すべて保存」の確認を有効にする
+Updater proxy	アップデート用プロキシ
+HTTP proxy (host:port)	HTTPプロキシ（ホスト:ポート）
+Use system settings	システム設定を使用
+Using system settings	システム設定を使用中
+Custom proxy active	カスタムプロキシを使用中
+Tab menu	タブメニュー
+Editor menu	エディタメニュー
+Reset tab menu	タブメニューをリセット
+Reset editor menu	エディタメニューをリセット
+Save all modified documents?	変更されたドキュメントをすべて保存しますか？
+documents	件のドキュメント
+Applied	適用しました
+Enter one character on each side.	両側に1文字ずつ入力してください。
+Enter 1 to 2046 MiB.	1～2046 MiBの範囲で入力してください。
+Use an HTTPS search URL with one $(CURRENT_WORD) in the query	クエリに$(CURRENT_WORD)を1つ含むHTTPS検索URLを使用してください
+Update failed. Check Preferences → MISC. → Updater proxy.	アップデートに失敗しました。「環境設定」→「その他」→「アップデート用プロキシ」を確認してください。
+Skip this folder	このフォルダをスキップ
+Next results	次の結果
+Copy all results	すべての結果をコピー
+Delete from results	結果から削除
+Collapse all	すべて折りたたむ
+Expand all	すべて展開
+Paste Binary as Hex	バイナリを16進としてペースト
+Color Options	カラーオプション
+WYSIWYG	画面表示どおり
+Invert	反転
+Black on white	白地に黒
+No background color	背景色なし
+Print formfeed as page break	改ページ文字を改ページとしてプリント
+Enable virtual space	仮想スペースを有効にする
+Apply custom text	カスタムテキストを適用
+Custom text	カスタムテキスト
+Custom	カスタム
+Import language TSV…	言語TSVを読み込む…
+Language file imported	言語ファイルを読み込みました
+Invalid language row	言語ファイルに無効な行があります
+Language file exceeds 256 KiB	言語ファイルが256 KiBを超えています
+No translations found	翻訳が見つかりません
+Choose a regular file	通常のファイルを選択してください
+Restart before importing more languages	これ以上言語を読み込むには再起動してください
+Select the entire data URL to copy or cut the original bytes	元のバイトをコピーまたはカットするには、データURL全体を選択してください
+Select a complete binary data URL	バイナリデータURL全体を選択してください
+Pasted binary as hex · select it and use Copy Hex as Binary to restore bytes	バイナリを16進としてペーストしました · バイトに戻すには選択して「16進をバイナリとしてコピー」を使用してください
+Clipboard write failed. Text left unchanged.	クリップボードに書き込めませんでした。テキストは変更されていません。
+Select up to 16 MiB	選択できるのは16 MiBまでです
+Select one range up to 16 MiB. Cutting requires an editable document.	16 MiB以下の範囲を1つ選択してください。カットするには編集可能なドキュメントが必要です。
+Clipboard format unavailable or larger than 16 MiB	クリップボードの形式を利用できないか、16 MiBを超えています
+Pasted clipboard source	クリップボードのソースをペーストしました
+Select only hexadecimal pairs and whitespace	16進数のペアと空白だけを選択してください
+Select complete hexadecimal byte pairs	16進数のバイトペアを過不足なく選択してください
+Import completion API XML…	補完API XMLを読み込む…
+Import Function List XML…	関数リストXMLを読み込む…
+Reset language imports…	読み込んだ言語定義をリセット…
+Language definitions updated	言語定義を更新しました
+Language definitions unchanged	言語定義に変更はありません
+Language definitions unavailable	言語定義を利用できません
+User Defined Language	ユーザ定義言語
+Language name	言語名
+Extensions	拡張子
+Keywords	キーワード
+Line comment	行コメント
+Block start	ブロック開始
+Block end	ブロック終了
+Function keyword	関数キーワード
+Create new…	新規作成…
+Save language	言語を保存
+Import XML…	XMLを読み込む…
+Export XML…	XMLを書き出す…
+Enable advanced rules	高度なルールを有効にする
+Keywords Lists	キーワードリスト
+Comment & Number	コメントと数値
+Folding	折りたたみ
+Delimiters	区切り文字
+Styles & Nesting	スタイルとネスト
+Separate words with spaces. Custom extensions override built-in detection.	単語はスペースで区切ります。カスタム拡張子は内蔵の判定より優先されます。
+Use double quotes for multiline phrases and single quotes for one line.	複数行にわたる語句は二重引用符、1行の語句は一重引用符で囲みます。
+Separate alternatives with spaces. Pair matches open and close lists by position. Use EOL for end of line.	候補はスペースで区切ります。「ペア」では開始と終了のリストが順番どおりに対応します。行末にはEOLを使用します。
+Allow inside this region	この領域内で許可
+Prefix	接頭辞
+Operators 1	演算子1
+Operators 2	演算子2
+Line start	行の開始
+Continuation	継続
+Line end	行の終了
+Fold comments	コメントを折りたたむ
+Compact folds	空行も含めて折りたたむ
+Middle	中間
+Pair	ペア
+Escape	エスケープ
+Inherit font	フォントを継承
+DEFAULT	デフォルト
+COMMENTS	コメント
+LINE COMMENTS	行コメント
+NUMBERS	数値
+OPERATORS	演算子
+FOLDER IN CODE1	コードの折りたたみ1
+FOLDER IN CODE2	コードの折りたたみ2
+FOLDER IN COMMENT	コメントの折りたたみ
+KEYWORDS1	キーワード1
+DELIMITERS1	区切り文字1
+KEYWORDS2	キーワード2
+DELIMITERS2	区切り文字2
+KEYWORDS3	キーワード3
+DELIMITERS3	区切り文字3
+KEYWORDS4	キーワード4
+DELIMITERS4	区切り文字4
+KEYWORDS5	キーワード5
+DELIMITERS5	区切り文字5
+KEYWORDS6	キーワード6
+DELIMITERS6	区切り文字6
+KEYWORDS7	キーワード7
+DELIMITERS7	区切り文字7
+KEYWORDS8	キーワード8
+DELIMITERS8	区切り文字8
+Choose a folder	フォルダを選択
+Copy Selected Line(s)	選択した行をコピー
+Copy Selected Pathname(s)	選択したパスをコピー
+Open Selected Pathname(s)	選択したパスを開く
+Clear all results	すべての結果を消去
+Purge for every search	検索のたびに以前の結果を消去
+Word wrap long lines in results	結果の長い行を折り返す
+Prefer disk over open documents in this window	このウインドウでは開いているドキュメントよりディスク上のファイルを優先
+Results exceed 16 MiB. Select fewer lines.	結果が16 MiBを超えています。選択する行を減らしてください。
+Copying results…	結果をコピー中…
+Results copied	結果をコピーしました
+No file paths in this selection	選択範囲にファイルパスがありません
+Cannot represent this path as text	このパスはテキストとして表現できません
+File paths copied	ファイルパスをコピーしました
+Open selected files?	選択したファイルを開きますか？
+Macros require an editable tab and one cursor	マクロには編集可能なタブと1つのカーソルが必要です
+Macro clipboard limit is 1 MiB	マクロのクリップボードは1 MiBまでです
+Select clipboard text up to 1 MiB	1 MiB以下のクリップボードテキストを選択してください
+Macro cancelled. No changes made.	マクロをキャンセルしました。変更はありません。
+Check the tab or view. Switching requires a fixed repeat count and separate documents.	タブまたはビューを確認してください。切り替えには固定の繰り返し回数と別々のドキュメントが必要です。
+No match, missing bookmark, incompatible selection or playback limit reached. No changes made.	一致なし、ブックマークなし、選択範囲の不適合、または再生の上限に達しました。変更はありません。
+Running macro…	マクロを実行中…
+Macro cancelled because the document or selection changed	ドキュメントまたは選択範囲が変更されたため、マクロをキャンセルしました
+Macro must consume text and fit to the end within limits. No changes made.	マクロは繰り返しごとにテキストを処理し、上限内で末尾に達する必要があります。変更はありません。
+No bookmarks in this tab	このタブにブックマークはありません
+Recording editor actions	エディタの操作を記録中
+Change pages to edit other ranges. Save writes them together.	他の範囲を編集するにはページを切り替えます。保存するとまとめて書き込まれます。
+Save pending edits before copying a line across ranges	範囲をまたいで行をコピーする前に、保留中の編集を保存してください
+Save before jumping to a disk position	ディスク上の位置へジャンプする前に保存してください
+Save edited ranges before searching all pages	全ページを検索する前に、編集した範囲を保存してください
+The edited window exceeds 4 MiB	編集中の範囲が4 MiBを超えています
+Pending edit limit reached. Save before changing ranges.	保留中の編集が上限に達しました。範囲を切り替える前に保存してください。
+File changed on disk. Your edits have been kept.	ファイルがディスク上で変更されました。編集内容は保持されています。
+Maximum interval during continuous editing	連続編集中の最大間隔
+Use the first line as the tab title for untitled documents	名称未設定ドキュメントの最初の行をタブのタイトルに使用
+Apply restrictions at this size	このサイズから制限を適用
+Disable syntax highlighting	シンタックスハイライトを無効にする
+Disable completion and automatic pairs	補完と自動ペアを無効にする
+Disable smart highlighting and tag matching	スマートハイライトと対応タグの表示を無効にする
+Activate	切り替える
+Add a folder…	フォルダを追加…
+Backup folder unavailable	バックアップフォルダを利用できません
+Bookmarks cleared	ブックマークを解除しました
+Bookmarks require an editable document	ブックマークには編集可能なドキュメントが必要です
+Change history cleared	変更履歴を消去しました
+Choose Edit → Modify File Path to link this file on Mac	このファイルをMac上でリンクするには「編集」→「ファイルパスを変更」を選択してください
+Choose a name of 1–512 bytes	1～512バイトの名前を指定してください
+Choose an editable document	編集可能なドキュメントを選択してください
+Cleared marked text	テキストのマークを解除しました
+Close Document List	ドキュメント一覧を閉じる
+Close Document Map	ドキュメントマップを閉じる
+Close dialog	ダイアログを閉じる
+Close folder panel	フォルダパネルを閉じる
+Close function list	関数リストを閉じる
+Close project panel	プロジェクトパネルを閉じる
+Close tab	タブを閉じる
+Close the workspace XML tab before saving or choose Save As	保存する前にワークスペースXMLのタブを閉じるか、「別名で保存」を選択してください
+Column Editor requires an editable document	矩形編集には編集可能なドキュメントが必要です
+Comparison requires two editable tabs	比較には編集可能なタブが2つ必要です
+Confirm name	名前を確定
+Could not open another window · tabs restored here	別のウインドウを開けませんでした · タブをここに復元しました
+Could not read custom shortcuts	カスタムショートカットを読み込めませんでした
+Could not read settings · using defaults	設定を読み込めませんでした · デフォルトを使用中
+Could not read syntax styles	シンタックススタイルを読み込めませんでした
+Current file is outside the workspace	現在のファイルはワークスペースの外にあります
+Date and time inserted	日付と時刻を挿入しました
+Document or bookmarks changed. Try again.	ドキュメントまたはブックマークが変更されました。もう一度お試しください。
+Document or selection changed. Insert the date again.	ドキュメントまたは選択範囲が変更されました。日付をもう一度挿入してください。
+Document or selection changed. Try again.	ドキュメントまたは選択範囲が変更されました。もう一度お試しください。
+Edit large file	大きなファイルを編集
+Enter a Unicode code point, such as U+1F980 or 129408	U+1F980または129408のようなUnicodeコードポイントを入力してください
+Enter a count from 1 to 10,000	1～10,000の回数を入力してください
+Enter a positive line number	1以上の行番号を入力してください
+Enter a valid UTF-8 byte offset outside a CRLF pair	CRLFの途中ではない有効なUTF-8のバイト位置を入力してください
+File changed. Search the open tab again.	ファイルが変更されました。開いているタブをもう一度検索してください。
+File is hidden or unavailable in this folder	ファイルは不可視か、このフォルダでは利用できません
+Filter symbols	シンボルを絞り込む
+Finding occurrences…	一致箇所を検索中…
+Finish file operations and close Compare before moving a tab	タブを移動する前に、ファイル操作を完了して比較を閉じてください
+Finish file operations and close Compare before replacing	置換する前に、ファイル操作を完了して比較を閉じてください
+Finish file operations and close Compare first	先にファイル操作を完了して比較を閉じてください
+Go to page	ページへ移動
+I'm going nowhere	どこにも行かない
+Invalid date and time format	日付と時刻の形式が無効です
+Language, extension or file name	言語、拡張子またはファイル名
+Line outside the file	行がファイルの範囲外です
+Loading session…	セッションを読み込み中…
+Local profile unavailable. Reopen this panel after startup.	ローカルプロファイルを利用できません。起動後にこのパネルを開き直してください。
+Macro cleared	マクロを消去しました
+Macro list changed in another window	マクロのリストが別のウインドウで変更されました
+Macro name	マクロ名
+Macro stopped. Edit or recording too large.	マクロを停止しました。編集または記録が大きすぎます。
+Macro stopped. Recording too large.	マクロを停止しました。記録が大きすぎます。
+Macros are being updated in another window	マクロは別のウインドウで更新中です
+Move cancelled because the document changed	ドキュメントが変更されたため、移動をキャンセルしました
+Moved to Trash	ゴミ箱に入れました
+Moved to Trash · new edits kept in this tab	ゴミ箱に入れました · 新しい編集内容はこのタブに残っています
+No changes to save	保存する変更はありません
+No closed files to reopen	再度開けるファイルはありません
+No matching language	一致する言語はありません
+No matching tabs to close	閉じる対象のタブはありません
+No other match for this selection	選択範囲と一致する箇所は他にありません
+No styled text to copy	コピーするスタイル付きテキストはありません
+No text with this style	このスタイルのテキストはありません
+Number of repetitions	繰り返し回数
+Open	開く
+Open Folder as Workspace	フォルダをワークスペースとして開く
+Open two tabs to compare	比較するにはタブを2つ開いてください
+Opening editable buffer…	編集用バッファを開いています…
+PDF exported	PDFを書き出しました
+Paged files are read-only	ページ分割ファイルは読み出し専用です
+Preparing document…	ドキュメントを準備中…
+Press an unused Command or Control combination, or Escape	未使用のCommandまたはControlの組み合わせ、またはEscキーを押してください
+Printing and PDF export require an editable document	プリントとPDFの書き出しには編集可能なドキュメントが必要です
+Project or folder name	プロジェクト名またはフォルダ名
+Record a macro first	先にマクロを記録してください
+Record and stop a macro first	先にマクロを記録し、停止してください
+Recovered an earlier checkpoint	以前のチェックポイントを復元しました
+Reload cancelled because the tab changed	タブが変更されたため、再読み込みをキャンセルしました
+Remove this definition from every tab?	この定義をすべてのタブから削除しますか？
+Result changed. Run the search again.	結果が変更されました。もう一度検索してください。
+Result moved or outside the current page	結果が移動したか、現在のページの外にあります
+Review the imported language and save it to enable its rules.	読み込んだ言語を確認し、保存するとルールが有効になります。
+Save a copy or discard your edits before reloading	再読み込みする前に、コピーを保存するか編集内容を破棄してください
+Save a document before copying its path	パスをコピーする前にドキュメントを保存してください
+Save cancelled	保存をキャンセルしました
+Save changes and finish file operations before monitoring	監視を始める前に、変更を保存してファイル操作を完了してください
+Save edits, unlock the tab and finish file operations first	先に編集内容を保存し、タブのロックを解除して、ファイル操作を完了してください
+Save this document first	先にこのドキュメントを保存してください
+Save this tab before monitoring	監視を始める前にこのタブを保存してください
+Save this tab first	先にこのタブを保存してください
+Select an editable document to insert text	テキストを挿入するには編集可能なドキュメントを選択してください
+Select text first	先にテキストを選択してください
+Select text or place the caret in a word	テキストを選択するか、単語にカーソルを置いてください
+Select text to print or export	プリントまたは書き出すテキストを選択してください
+Selection changed. Try again.	選択範囲が変更されました。もう一度お試しください。
+Session cancelled during replacement	置換中にセッションがキャンセルされました
+Settings apply to this window only	設定はこのウインドウにのみ適用されます
+Show all recent files	最近使ったファイルをすべて表示
+Skipped invalid or conflicting shortcuts	無効または競合するショートカットをスキップしました
+Sort Tabs	タブを並べ替え
+Stop monitoring and finish file operations before changing modes	モードを切り替える前に、監視を停止してファイル操作を完了してください
+Stop monitoring before renaming	名称変更する前に監視を停止してください
+Stopped because the document changed during save	保存中にドキュメントが変更されたため停止しました
+Syntax highlighting requires an editable tab and the syntax build	シンタックスハイライトには、編集可能なタブとシンタックス対応ビルドが必要です
+Tabs changed. Compare again.	タブが変更されました。もう一度比較してください。
+Text styles require a fully loaded document	テキストスタイルを使うには、ドキュメント全体が読み込まれている必要があります
+The active document is read-only	現在のドキュメントは読み出し専用です
+The document changed. Reopen Column Editor to update its selection.	ドキュメントが変更されました。選択範囲を更新するには矩形編集を開き直してください。
+The tab changed while opening the editable buffer	編集用バッファを開いている間にタブが変更されました
+This document is read-only	このドキュメントは読み出し専用です
+This tab has no file on disk	このタブのファイルはディスク上にありません
+Tree limit reached · collapse folders	ツリーの上限に達しました · フォルダを折りたたんでください
+U+1F980 or 129408	U+1F980または129408
+Unlock this tab before renaming	名称変更する前にこのタブのロックを解除してください
+Unlock this tab before saving, or use Save a Copy As	保存する前にこのタブのロックを解除するか、「コピーを別名で保存」を使用してください
+Use Find All or Replace All in a selection	選択範囲では「すべて検索」または「すべて置換」を使用してください
+Use Find All to search all pages	全ページを検索するには「すべて検索」を使用してください
+Use Save to write the edited range to the original file	編集した範囲を元のファイルに書き込むには「保存」を使用してください
+Use an editable document after file operations finish	ファイル操作の完了後に、編集可能なドキュメントで実行してください
+Use an editable document to redact text	テキストを塗りつぶすには編集可能なドキュメントを使用してください
+Use an editable tab after file operations finish	ファイル操作の完了後に、編集可能なタブで実行してください
+Use one selection in an editable document	編集可能なドキュメントで選択範囲を1つだけ指定してください
+Wait for file operations to finish	ファイル操作が完了するまでお待ちください
+Wait for replacement to finish	置換が完了するまでお待ちください
+Wait for saving to finish	保存が完了するまでお待ちください
+Wait for session restore to finish	セッションの復元が完了するまでお待ちください
+Wait for settings to load	設定が読み込まれるまでお待ちください
+Wait for settings to load and stop macro recording first	設定が読み込まれるのを待ち、先にマクロの記録を停止してください
+Wait for startup or replacement to finish	起動または置換が完了するまでお待ちください
+Wait for the current page	現在のページが読み込まれるまでお待ちください
+Windows	ウインドウ
+Workspace limit reached	ワークスペースの上限に達しました
+Workspace ready	ワークスペースの準備ができました
+Name:	名前:
+times	回
+Path	パス
+Modified (UTC)	変更日時 (UTC)
+Close Tabs	タブを閉じる
+Go To…	移動…
+You are here:	現在の位置:
+You want to go to:	移動先:
+You can’t go further than:	移動できる最大値:
+Line number	行番号
+Byte offset	バイト位置
+Paged file	ページ分割ファイル
+Scanned on demand	必要に応じて走査
+No recent files	最近使ったファイルはありません
+Recent files	最近使ったファイル
+selected	件選択
+open	件オープン
+projects	件のプロジェクト
+Enter a page from 1 to {}	1～{}のページを入力してください
+Enter a byte offset from 0 to {}	0～{}のバイト位置を入力してください
+Enter a line from 1 to {}	1～{}の行を入力してください
+Collapse	折りたたむ
+Expand	展開
+First	最初
+Last	最後
+Tail	末尾を追尾
+Editing range	範囲を編集中
+Edit range	範囲を編集
+other unsaved ranges	か所の他の未保存範囲
+pages	ページ
+Expand all folders	すべてのフォルダを展開
+Collapse all folders	すべてのフォルダを折りたたむ
+Looking for line {}…	{}行目を検索中…
+Large-file editing is enabled	大きなファイルの編集が有効です
+Save All finished. New changes remain unsaved	「すべて保存」が完了しました。その後の変更は未保存です
+All changes saved	すべての変更を保存しました
+The file changed on disk. Reload before editing.	ファイルがディスク上で変更されました。編集する前に再読み込みしてください。
+Search cancelled	検索をキャンセルしました
+This pattern needs the whole file (limit 64 MiB) or a line exceeds the 8 MiB scan window. Use a bounded pattern or search the current page.	このパターンにはファイル全体（上限64 MiB）が必要か、行が8 MiBの走査範囲を超えています。範囲を限定したパターンを使うか、現在のページを検索してください。
+Ext.	拡張子
+Locate current file	現在のファイルの場所を表示
+Add to	追加先
+New search	新規検索
+Open files	開いているファイル
+Saved	保存済み
+Restoring session…	セッションを復元中…
+Recovery off	復元オフ
+Checkpoint pending…	チェックポイント待機中…
+Local recovery on	ローカル復元オン
+Recovery unavailable	復元を利用できません
+Recovery failed	復元に失敗しました
+Restored {} unsaved tab(s)	未保存のタブを{}個復元しました
+Could not reopen {} file(s)	{}個のファイルを再度開けませんでした
+Loaded {} session files	セッションのファイルを{}個読み込みました
+Turn on local recovery?	ローカル復元をオンにしますか？
+Turn off local recovery?	ローカル復元をオフにしますか？
+Unsaved tabs will be stored as plain text in your private application support folder.	未保存のタブは、専用のアプリケーションサポートフォルダに標準テキストとして保存されます。
+This removes the current and previous checkpoints. Open documents stay in the editor.	現在と以前のチェックポイントが削除されます。開いているドキュメントはエディタに残ります。
+Save references to files on disk?	ディスク上のファイルへの参照を保存しますか？
+This session excludes untitled tabs and unsaved edits. Your open documents stay unchanged.	このセッションには、名称未設定のタブと未保存の編集内容は含まれません。開いているドキュメントは変更されません。
+Continue	続ける
+Save Session	セッションを保存
+Save changes before closing?	閉じる前に変更を保存しますか？
+Discard	破棄
+Discard unsaved changes and quit?	未保存の変更を破棄して終了しますか？
+Recovery is off or unavailable. Save your changes before quitting.	復元がオフか、利用できません。終了する前に変更を保存してください。
+Quit cancelled. Review changes in all windows and try again.	終了をキャンセルしました。すべてのウインドウの変更を確認して、もう一度お試しください。
+Discard and Quit	破棄して終了
+Discard changes in this window?	このウインドウの変更を破棄しますか？
+Unsaved documents and projects in this window will be removed from recovery.	このウインドウの未保存のドキュメントとプロジェクトは、復元データから削除されます。
+Discard and Close	破棄して閉じる
+Welcome	ようこそ
+Move tab to window	タブをウインドウに移動
+Session saved	セッションを保存しました
+Could not save session	セッションを保存できませんでした
+Desktop preferences reset	デスクトップの環境設定をリセットしました
+Local copy unavailable	ローカルコピーを利用できません
+Using local settings	ローカル設定を使用中
+Language file unavailable	言語ファイルを利用できません
+Macro completed · {} run	マクロが完了しました · {}回実行
+Macro completed · {} runs	マクロが完了しました · {}回実行
+Macro saved	マクロを保存しました
+Macro removed	マクロを削除しました
+Macro renamed	マクロの名称を変更しました
+Macro duplicated	マクロを複製しました
+Shortcut saved	ショートカットを保存しました
+Shortcut cleared	ショートカットを消去しました
+Working…	処理中…
+Save the document first	先にドキュメントを保存してください
+Save your changes before opening another application	別のアプリケーションを開く前に変更を保存してください
+Invalid file name	ファイル名が無効です
+Opened in another application	別のアプリケーションで開きました
+Browser not installed	ブラウザがインストールされていません
+No default viewer for this file	このファイルのデフォルトのビューアがありません
+NotepadRR is the default viewer for this file	このファイルのデフォルトのビューアはNotepadRRです
+Could not open this file in another application	このファイルを別のアプリケーションで開けませんでした
+Select a word or up to 4096 bytes of text	単語または4096バイト以内のテキストを選択してください
+Could not save preferences	環境設定を保存できませんでした
+Settings storage unavailable	設定の保存領域を利用できません
+Could not save settings	設定を保存できませんでした
+Cloud settings unavailable	クラウドの設定を利用できません
+Folder unavailable	フォルダを利用できません
+Preferences reset	環境設定をリセットしました
+Choose	選択
+Unmapped or merged	未対応または統合
+Menu	メニュー
+Show in File Manager	ファイルマネージャに表示
+Open Folder in File Manager	フォルダをファイルマネージャで開く
+Show Backups in File Manager	バックアップをファイルマネージャに表示
+Applies to Save and Save All. Copies stay on this computer until you delete them.	「保存」と「すべて保存」に適用されます。コピーは削除するまでこのコンピュータに残ります。
+Save and Save All use a private folder on this computer.	「保存」と「すべて保存」では、このコンピュータの専用フォルダを使用します。
+An existing settings file will be loaded. Documents and local paths stay on this computer.	既存の設定ファイルがあれば読み込まれます。ドキュメントとローカルのパスはこのコンピュータに残ります。
+A newer release is missing its Linux package or checksum. Try again later.	新しいリリースにLinux用パッケージまたはチェックサムがありません。後でもう一度お試しください。
+Choose Edit → Modify File Path to link this file on this computer	このファイルをこのコンピュータ上でリンクするには「編集」→「ファイルパスを変更」を選択してください
+Delimiter selection (Ctrl+double-click)	区切り文字による選択（Ctrl+ダブルクリック）
+Ctrl+click to open HTTP and HTTPS links	Ctrl+クリックでHTTPとHTTPSのリンクを開く
+Ctrl+Space shows suggestions on demand.	Ctrl+スペースキーでいつでも候補を表示できます。
+Show switcher on Ctrl+Tab	Ctrl+Tabでスイッチャーを表示
+Release Ctrl to switch · Esc to cancel	Ctrlキーを放して切り替え · Escでキャンセル
+Not available here. Right-click the title bar for the window menu.	ここでは利用できません。ウインドウメニューを開くにはタイトルバーを右クリックしてください。
+Maximize	最大化
+Restore	元のサイズに戻す
+Full Screen	フルスクリーン
+Use Ctrl, Super or F1–F24. Escape cancels.	Ctrl、SuperまたはF1～F24を使用してください。Escキーでキャンセルします。
+Rename File	ファイルの名称を変更
+The file stays in its current folder. Unsaved edits stay in this tab.	ファイルは現在のフォルダに残ります。未保存の編集内容はこのタブに残ります。
+New filename	新しいファイル名
+Insert Date and Time	日付と時刻を挿入
+Use a date pattern such as yyyy-MM-dd HH:mm:ss. Put literal words in single quotes.	yyyy-MM-dd HH:mm:ssのような日付パターンを使用してください。そのまま表示する語は一重引用符で囲みます。
+Date and time format	日付と時刻の形式
+Your desktop decides which application opens a type of file. Choose NotepadRR in its settings, or right-click a file in the file manager and choose Open With.	ファイルの種類ごとにどのアプリケーションで開くかは、デスクトップ環境が決定します。その設定でNotepadRRを選択するか、ファイルマネージャでファイルを右クリックして「別のアプリケーションで開く」を選択してください。
+File changed. Nothing moved.	ファイルが変更されました。何も移動していません。
+Could not move this file to the Trash	このファイルをゴミ箱に入れられませんでした
+Open dialog unavailable	「開く」ダイアログを利用できません
+Quit {}	{}を終了
+NotepadRR {0} is available. You have {1}.	NotepadRR {0}を利用できます。現在のバージョンは{1}です。
+NotepadRR {} is up to date.	NotepadRR {}は最新です。
+No public release found on GitHub. You have {}.	GitHubに公開リリースが見つかりませんでした。現在のバージョンは{}です。
+1 position	1か所
+{} positions	{}か所
+Enabled. Right-click a folder background for New File or a text file for Open with {}.	有効です。新規ファイルを作成するにはフォルダの背景を、{}で開くにはテキストファイルを右クリックしてください。
+Off. In Login Items & Extensions, find {} (nrr) under By App. Click ⓘ and enable File Provider (Finder on earlier macOS versions).	オフです。「ログイン項目と機能拡張」の「アプリ別」で{} (nrr)を探し、ⓘをクリックして「ファイルプロバイダ」（以前のmacOSでは「Finder」）を有効にしてください。
+Loaded page only	読み込んだページのみ
+Full file path	ファイルのフルパス
+Created	作成日時
+Modified	変更日時
+Bytes on disk	ディスク上のバイト数
+Document	ドキュメント
+Scope	対象範囲
+Characters without line endings	改行を除く文字数
+Words	単語数
+Document length (UTF-8 bytes)	ドキュメントの長さ（UTF-8バイト）
+Selected characters	選択した文字数
+Selected UTF-8 bytes	選択したUTF-8バイト数
+Selection ranges	選択範囲の数
+Search “{}”	「{}」を検索
+{0} hits in {1} files	{1}個のファイルで{0}件
+limit reached	上限に達しました
+An independent project bringing the Notepad++ experience to macOS in Rust.	Notepad++の使い心地をRustでmacOSに届ける独立プロジェクトです。
+An independent project bringing the Notepad++ experience to Linux in Rust.	Notepad++の使い心地をRustでLinuxに届ける独立プロジェクトです。
+Version	バージョン
+Debug Info	デバッグ情報
+All lines are already bookmarked	すべての行がすでにブックマークされています
+Copy some text before replacing bookmarked lines	ブックマークした行を置き換える前にテキストをコピーしてください
+Inverting would exceed 10,000 bookmarks	反転するとブックマークが10,000個を超えます
+No bookmarked lines in this tab	このタブにブックマークした行はありません
+Over 10,000 bookmarks. Clear bookmarks or narrow your search.	ブックマークが10,000個を超えています。ブックマークを解除するか、検索を絞り込んでください。
+Replacement exceeds 16 MiB. Copy less text or use fewer bookmarks.	置換結果が16 MiBを超えています。コピーするテキストかブックマークを減らしてください。
+Column edited at 1 position	1か所で矩形編集しました
+Enter the text to insert.	挿入するテキストを入力してください。
+Choose an XML file up to 4 MiB	4 MiB以下のXMLファイルを選択してください
+Import Function List XML	関数リストXMLを読み込む
+Import completion API XML	補完API XMLを読み込む
+Remove imported API and Function List?	読み込んだAPIと関数リストを削除しますか？
+Copy Full File Path	ファイルのフルパスをコピー
+Selection changed	選択範囲が変更されました
+Selection found	選択範囲が見つかりました
+Selection found · wrapped	選択範囲が見つかりました · 反対側の端から検索
+Classic Mac output disabled	旧Mac形式の出力を無効にしました
+Save to write classic Mac CR line endings	保存すると旧Mac形式の改行コードCRで書き込まれます
+Another tab already uses this path.	別のタブがすでにこのパスを使用しています。
+Could not lay out the document	ドキュメントをレイアウトできませんでした
+Could not open the print panel.	プリントパネルを開けませんでした。
+Could not start printing. Check the default printer.	プリントを開始できませんでした。デフォルトのプリンタを確認してください。
+Document output failed	ドキュメントの出力に失敗しました
+Editing enabled	編集を有効にしました
+File changed or protected. Nothing moved.	ファイルが変更されたか、保護されています。何も移動していません。
+Move this file to the Trash?	このファイルをゴミ箱に入れますか？
+Move to Trash	ゴミ箱に入れる
+No backups for this file yet	このファイルのバックアップはまだありません
+Printing cancelled because the active document changed.	現在のドキュメントが変更されたため、プリントをキャンセルしました。
+Rename failed	名称変更に失敗しました
+Save dialog unavailable	保存ダイアログを利用できません
+Cancelled	キャンセルしました
+Choose an absolute directory path	フォルダの絶対パスを指定してください
+Enter decimal code points in order, from 0 to 1114111.	0～1114111の10進コードポイントを小さい順に入力してください。
+Match found	一致する箇所が見つかりました
+No character in range	範囲内に文字がありません
+Wrapped to the bottom	末尾に移って検索しました
+Wrapped to the top	先頭に戻って検索しました
+Cancelled · no documents changed	キャンセルしました · ドキュメントは変更されていません
+Cancelled · nothing written	キャンセルしました · 何も書き込まれていません
+Documents changed. Try again.	ドキュメントが変更されました。もう一度お試しください。
+Open files changed. Try again.	開いているファイルが変更されました。もう一度お試しください。
+Over 64 MiB of output. Narrow your search.	出力が64 MiBを超えています。検索を絞り込んでください。
+Replace and save files on disk?	ディスク上のファイルを置換して保存しますか？
+Replace in opened documents?	開いているドキュメントで置換しますか？
+Use Undo in each tab to revert. Files will stay unsaved.	元に戻すには各タブで「取り消す」を使用してください。ファイルは未保存のままです。
+Changes on disk cannot be undone in the editor.	ディスク上の変更はエディタで取り消せません。
+Document changed. Try again.	ドキュメントが変更されました。もう一度お試しください。
+Over 50,000 highlights. Clear this style or narrow your search.	ハイライトが50,000件を超えています。このスタイルを解除するか、検索を絞り込んでください。
+Could not install nrr	nrrをインストールできませんでした
+Create a link in ~/.local/bin to this copy of NotepadRR. Your shell settings and existing commands will stay unchanged.	~/.local/binにこのNotepadRRへのリンクを作成します。シェルの設定と既存のコマンドは変更されません。
+Install	インストール
+Install the nrr command?	nrrコマンドをインストールしますか？
+nrr installed	nrrをインストールしました
+Copy file name	ファイル名をコピー
+Copy path	パスをコピー
+Remove All	すべて削除
+unavailable	利用不可
+Redact up to 16 MiB at a time	一度に塗りつぶせるのは16 MiBまでです
+Select text to redact	塗りつぶすテキストを選択してください
+Select up to 10,000 separate ranges	選択できる範囲は10,000個までです
+Macros are stored locally in plain text, including inserted text and search terms.	マクロは、挿入したテキストや検索文字列も含めて標準テキストでローカルに保存されます。
+Use Record, edit or search, then Stop to save a new macro.	新しいマクロを保存するには、記録を開始し、編集や検索を行ってから停止してください。
+Select a smaller area for the column edit.	矩形編集の範囲を小さくしてください。
+Select two or more lines first.	先に2行以上を選択してください。
+Select up to 5,000 insertion points.	選択できる挿入位置は5,000か所までです。
+Select up to 5,000 lines for the column edit.	矩形編集で選択できるのは5,000行までです。
+Select up to 5,000 lines.	選択できるのは5,000行までです。
+The column edit exceeds 32 MiB. Select a smaller area.	矩形編集が32 MiBを超えています。範囲を小さくしてください。
+Log rotated	ログがローテーションされました
+Log truncated	ログが切り詰められました
+Log updated	ログが更新されました
+Monitoring	監視中
+Pause	一時停止
+Paused	一時停止中
+Resume	再開
+First 2,000 symbols	最初の2,000個のシンボル
+No matching symbols	一致するシンボルはありません
+No symbols found	シンボルが見つかりません
+Indexing…	索引を作成中…
+Available for editable files up to 2 MiB.	2 MiB以下の編集可能なファイルで利用できます。
+{} symbols	{}個のシンボル
+Dec	10進
+Hex	16進
+Comparing…	比較中…
+Comparison is limited to 2 MiB and 50,000 lines per tab.	比較できるのはタブごとに2 MiB、50,000行までです。
+Comparison is limited to 2 MiB per tab.	比較できるのはタブごとに2 MiBまでです。
+Document text	ドキュメントのテキスト
+Other document	もう一方のドキュメント
+No text differences	テキストの違いはありません
+Cancel to save the workspace first. Files on disk stay in place.	先にワークスペースを保存する場合はキャンセルしてください。ディスク上のファイルはそのまま残ります。
+Choose File…	ファイルを選択…
+Discard changes to this workspace?	このワークスペースの変更を破棄しますか？
+Nested items will also leave the project. Files on disk stay in place.	中の項目もプロジェクトから外れます。ディスク上のファイルはそのまま残ります。
+Remove this item from the workspace?	この項目をワークスペースから削除しますか？
+Workspace	ワークスペース
+Workspace save dialog unavailable	ワークスペースの保存ダイアログを利用できません
+Add Files from Directory…	フォルダからファイルを追加…
+Add Files…	ファイルを追加…
+Add Folder	フォルダを追加
+Add New Project	新規プロジェクトを追加
+Import Folder Contents	フォルダの内容を読み込む
+Modify File Path…	ファイルパスを変更…
+Move Down	下へ移動
+Move Up	上へ移動
+New Workspace	新規ワークスペース
+Open Workspace…	ワークスペースを開く…
+Reload Workspace	ワークスペースを再読み込み
+Cannot use shortcuts.xml	shortcuts.xmlを使用できません
+Export shortcuts.xml	shortcuts.xmlを書き出す
+Validate shortcuts.xml	shortcuts.xmlを検証
+Review shortcuts.xml	shortcuts.xmlを確認
+Import	読み込む
+Settings changed. Review again.	設定が変更されました。もう一度確認してください。
+No additional occurrence to undo	取り消せる一致箇所の選択はありません
+No matching occurrences	一致する箇所はありません
+Select up to 5,000 occurrences	選択できる一致箇所は5,000件までです
+Choose a UDL file under 1 MiB.	1 MiB未満のUDLファイルを選択してください。
+Definition removed	定義を削除しました
+Enter both block comment markers.	ブロックコメントの記号を両方入力してください。
+Ignore case	大文字/小文字を無視
+Use a language name of 1–48 characters.	言語名は1～48文字で指定してください。
+Use a single token per marker, up to 40 bytes.	記号ごとに40バイト以内のトークンを1つ使用してください。
+Use at most 2,048 keywords and 32 KiB.	キーワードは2,048個、32 KiBまでです。
+Window level unavailable	ウインドウレベルを利用できません
+✓ Ignore case	✓ 大文字/小文字を無視
+Matches: {}	一致: {}件
+Match on line {}	{}行目で一致
+Matches marked: {}	マークした一致: {}件
+Matches marked: {0} · Bookmarked lines: {1}	マークした一致: {0}件 · ブックマークした行: {1}行
+Matches styled: {}	スタイルを適用した一致: {}件
+Copied {} bytes	{}バイトをコピーしました
+Bookmark on line {}	{}行目のブックマーク
+Recorded {} steps	{}ステップを記録しました
+Column edited at {} positions	{}か所で矩形編集しました
+Bookmarks inverted · {}	ブックマークを反転しました · {}
+Relink the missing project file	見つからないプロジェクトファイルを再リンクしてください
+Copy saved to {}	コピーを{}に保存しました
+Renamed to {}	名前を{}に変更しました
+Could not save {}	{}を保存できませんでした
+Saved {}	{}を保存しました
+Reloaded as {}	{}として再読み込みしました
+Save to write {}	保存すると{}で書き込まれます
+Normal	標準
+Read only · editing locked	読み取り専用 · 編集をロック中
+Opening…	開いています…
+Choose File	ファイルを選択
+Add to Project	プロジェクトに追加
+Open Workspace	ワークスペースを開く
+Search Here	ここを検索
+Document, selection or marks changed. Try again.	ドキュメント、選択範囲、またはマークが変更されました。もう一度お試しください。
+Place the cursor in the document.	ドキュメント内にカーソルを置いてください。
+No more matching occurrences	一致する箇所はこれ以上ありません
+Place the caret beside a matching brace	対応する括弧の横にカーソルを置いてください
+Import UDL XML	UDL XMLを読み込む
+Choose shortcuts.xml	shortcuts.xmlを選択
+Phrase not found	テキストが見つかりません
+Search failed	検索に失敗しました
+Run and Save Macros	マクロの実行と保存
+Language exported.	言語を書き出しました。
+Strike	取り消し線
+Panel {}:	パネル {}:
