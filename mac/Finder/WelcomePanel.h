@@ -10,10 +10,10 @@ static NSString *const welcomeCompleted = @"DidCompleteWelcome";
 // A mounted installer or a translocated copy can disappear after launch.
 // Keep other writable locations usable, including external Applications folders.
 static inline BOOL canConfigureMac(NSURL *bundle, BOOL readOnly, NSString *identifier) {
-    if (!bundle.isFileURL || readOnly || [identifier hasPrefix:@"me.ymg.notepadrr.check."]) return NO;
+    if (!bundle.isFileURL || readOnly || [identifier hasPrefix:@"com.dnz.notepad.check."]) return NO;
     NSString *path = bundle.URLByResolvingSymlinksInPath.path;
     return ![path containsString:@"/AppTranslocation/"] &&
-           [path rangeOfString:@"^/Volumes/NotepadRR [0-9]+[.][0-9]+[.][0-9]+[^/]*/"
+           [path rangeOfString:@"^/Volumes/DNZ Notepad [0-9]+[.][0-9]+[.][0-9]+[^/]*/"
                        options:NSRegularExpressionSearch].location == NSNotFound;
 }
 

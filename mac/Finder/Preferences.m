@@ -16,8 +16,8 @@ int nrr_finder_enabled(void) {
 
 static void showInstallHint(NSWindow *window) {
     NSAlert *alert = [NSAlert new];
-    alert.messageText = @"Open NotepadRR from Applications";
-    alert.informativeText = @"Copy NotepadRR to Applications, quit this copy and eject the installer. Open the installed app to set up Finder and file associations.";
+    alert.messageText = @"Open DNZ Notepad from Applications";
+    alert.informativeText = @"Copy DNZ Notepad to Applications, quit this copy and eject the installer. Open the installed app to set up Finder and file associations.";
     [alert addButtonWithTitle:@"Continue Editing"];
     [alert beginSheetModalForWindow:window completionHandler:nil];
 }
@@ -70,7 +70,7 @@ static BOOL tryStartupCheck(void) {
         return YES;
     }
     NSURL *plugins = NSBundle.mainBundle.builtInPlugInsURL;
-    NSURL *extension = [plugins URLByAppendingPathComponent:@"NotepadRR.appex"];
+    NSURL *extension = [plugins URLByAppendingPathComponent:@"DNZNotepad.appex"];
     BOOL installed = extension && [NSBundle bundleWithURL:extension].executableURL != nil;
     BOOL completed = [NSUserDefaults.standardUserDefaults boolForKey:welcomeCompleted];
     if (shouldShowWelcome(completed, installed, nrr_finder_enabled(), !completed && nrr_is_default_text())) {
@@ -98,5 +98,5 @@ static void scheduleStartup(void) {
 }
 
 void nrr_startup_check(void) {
-    if ([NSBundle.mainBundle.bundleIdentifier isEqualToString:@"me.ymg.notepadrr"]) scheduleStartup();
+    if ([NSBundle.mainBundle.bundleIdentifier isEqualToString:@"com.dnz.notepad"]) scheduleStartup();
 }

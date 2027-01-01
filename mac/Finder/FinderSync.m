@@ -3,10 +3,10 @@
 #import <FinderSync/FinderSync.h>
 #import <UniformTypeIdentifiers/UniformTypeIdentifiers.h>
 
-@interface NotepadRRFinder : FIFinderSync
+@interface DNZNotepadFinder : FIFinderSync
 @end
 
-@implementation NotepadRRFinder
+@implementation DNZNotepadFinder
 - (instancetype)init {
     if ((self = [super init])) {
         // Only supply menus. No badges, directory scans or file observers.
@@ -140,7 +140,7 @@ static BOOL canOpenSelection(NSArray<NSURL *> *urls) {
         [menu addItem:parent];
     } else if (kind == FIMenuKindContextualMenuForItems) {
         if (!canOpenSelection(controller.selectedItemURLs)) return nil;
-        NSString *name = [NSBundle.mainBundle objectForInfoDictionaryKey:@"CFBundleDisplayName"] ?: @"NotepadRR";
+        NSString *name = [NSBundle.mainBundle objectForInfoDictionaryKey:@"CFBundleDisplayName"] ?: @"DNZ Notepad";
         NSString *title = [NSString stringWithFormat:@"Open with %@", name];
         [menu addItem:item(title, @selector(openText:), EditorIcon)];
     } else {
@@ -152,7 +152,7 @@ static BOOL canOpenSelection(NSArray<NSURL *> *urls) {
 - (void)deliver:(NSURL *)request {
     if (!request) return;
     NSURL *app = NSBundle.mainBundle.bundleURL;
-    // NotepadRR.app/Contents/PlugIns/NotepadRR.appex
+    // DNZ Notepad.app/Contents/PlugIns/DNZNotepad.appex
     for (int i = 0; i < 3; i++) app = app.URLByDeletingLastPathComponent;
     if (![app.pathExtension isEqual:@"app"]) return;
     [NSWorkspace.sharedWorkspace openURLs:@[request] withApplicationAtURL:app
@@ -160,7 +160,7 @@ static BOOL canOpenSelection(NSArray<NSURL *> *urls) {
         completionHandler:^(NSRunningApplication *running, NSError *error) {
             if (error) {
                 NRRDiscardSelection(request);
-                NSLog(@"NotepadRR could not launch (%ld)", (long)error.code);
+                NSLog(@"DNZ Notepad could not launch (%ld)", (long)error.code);
             }
         }];
 }
@@ -183,7 +183,7 @@ static BOOL canOpenSelection(NSArray<NSURL *> *urls) {
     if (!canOpenSelection(urls)) return;
     NSURL *request = NRRPublishSelection(urls);
     if (!request) {
-        NSLog(@"NotepadRR could not prepare the Finder selection");
+        NSLog(@"DNZ Notepad could not prepare the Finder selection");
         return;
     }
     [self deliver:request];

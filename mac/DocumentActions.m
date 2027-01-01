@@ -9,6 +9,7 @@ static NSString *translated(NSString *label) {
     const char *text = nrrLookup ? nrrLookup(label.UTF8String) : NULL;
     return text ? @(text) : label;
 }
+NSString *nrrTranslated(NSString *label) { return translated(label); }
 
 static NSAlert *renamePrompt(const char *title) {
     NSAlert *alert = [NSAlert new];
@@ -326,7 +327,7 @@ int nrr_trash_file(const char *path, uint64_t device, uint64_t inode, int64_t se
 }
 
 // Return the source representation without interpreting HTML or loading attachments.
-static NSString *const nrrBinaryType = @"me.ymg.notepadrr.bytes";
+static NSString *const nrrBinaryType = @"com.dnz.notepad.bytes";
 static const NSUInteger maxClipboardBytes = 16 * 1024 * 1024;
 
 static NSPasteboardItem *binaryItem(NSData *data) {
@@ -443,10 +444,10 @@ static NSDictionary<NSAboutPanelOptionKey, id> *aboutOptions(NSString *version) 
     NSString *description =
         translated(@"An independent project bringing the Notepad++ experience to macOS in Rust.");
     NSMutableAttributedString *credits = [[NSMutableAttributedString alloc] initWithString:
-        [description stringByAppendingString:@"\n\nMIT · github.com/0xymg/notepadrr"]];
+        [description stringByAppendingString:@"\n\nBased on NotepadRR (MIT) · github.com/0xymg/notepadrr"]];
     [credits addAttribute:NSLinkAttributeName value:[NSURL URLWithString:@"https://github.com/0xymg/notepadrr"]
                     range:[credits.string rangeOfString:@"github.com/0xymg/notepadrr"]];
-    return @{NSAboutPanelOptionApplicationName: @"NotepadRR",
+    return @{NSAboutPanelOptionApplicationName: @"DNZ Notepad",
              NSAboutPanelOptionApplicationVersion: version,
              NSAboutPanelOptionVersion: nrrBuild(),
              NSAboutPanelOptionCredits: credits};
@@ -470,11 +471,11 @@ static NSString *diagnosticReport(NSString *version, NSUInteger modes, NSUIntege
     NSString *architecture = @"x86_64";
 #endif
     return [NSString stringWithFormat:
-        @"NotepadRR %@ (build %@)\nmacOS %ld.%ld.%ld · %@\nUI: %@\nSyntax highlighting: %@\nLanguage modes: %lu\nEncodings: %lu\nFinder extension bundled: %@\nQuick Look extension bundled: %@",
+        @"DNZ Notepad %@ (build %@)\nmacOS %ld.%ld.%ld · %@\nUI: %@\nSyntax highlighting: %@\nLanguage modes: %lu\nEncodings: %lu\nFinder extension bundled: %@\nQuick Look extension bundled: %@",
         version, nrrBuild(), (long)os.majorVersion, (long)os.minorVersion, (long)os.patchVersion,
         architecture, language, syntax ? @"on" : @"off", (unsigned long)modes, (unsigned long)encodings,
-        bundledExtension(@"NotepadRR.appex") ? @"yes" : @"no",
-        bundledExtension(@"NotepadRRPreview.appex") ? @"yes" : @"no"];
+        bundledExtension(@"DNZNotepad.appex") ? @"yes" : @"no",
+        bundledExtension(@"DNZNotepadPreview.appex") ? @"yes" : @"no"];
 }
 
 void nrr_show_debug(const char *version, size_t modes, size_t encodings, int syntax, const char *language) {
@@ -510,7 +511,7 @@ void nrr_choose_document(const char *directory, void *context, void (*reply)(voi
 
 static int viewerStatus(NSURL *application, NSString *identifier) {
     if (!application) return 1;
-    if ([identifier isEqualToString:@"me.ymg.notepadrr"] ||
+    if ([identifier isEqualToString:@"com.dnz.notepad"] ||
         [identifier isEqualToString:NSBundle.mainBundle.bundleIdentifier] ||
         [application.URLByResolvingSymlinksInPath isEqual:NSBundle.mainBundle.bundleURL.URLByResolvingSymlinksInPath]) return 2;
     return 0;

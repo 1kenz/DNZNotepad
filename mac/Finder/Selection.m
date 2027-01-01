@@ -4,7 +4,7 @@
 // Finder Sync can report the selection without granting its sandbox read access.
 // The editor performs normal file I/O with its own macOS permissions. Never put
 // a file URL in the launch request or touch the user's general pasteboard.
-static NSString *const selectionType = @"me.ymg.notepadrr.finder-selection";
+static NSString *const selectionType = @"com.dnz.notepad.finder-selection";
 static NSString *const prefix = @"nrr-open://selection/";
 static const NSTimeInterval lifetime = 60;
 

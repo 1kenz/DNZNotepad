@@ -2,24 +2,24 @@
 #import <assert.h>
 
 int main(void) {
-    NSString *suite = [@"me.ymg.notepadrr.tests." stringByAppendingString:NSUUID.UUID.UUIDString];
+    NSString *suite = [@"com.dnz.notepad.tests." stringByAppendingString:NSUUID.UUID.UUIDString];
     NSUserDefaults *settings = [[NSUserDefaults alloc] initWithSuiteName:suite];
-    NSURL *installed = [NSURL fileURLWithPath:@"/Applications/NotepadRR.app"];
-    NSString *identifier = @"me.ymg.notepadrr";
+    NSURL *installed = [NSURL fileURLWithPath:@"/Applications/DNZ Notepad.app"];
+    NSString *identifier = @"com.dnz.notepad";
     assert(canConfigureMac(installed, NO, identifier));
     assert(!canConfigureMac(installed, YES, identifier));
-    assert(!canConfigureMac(installed, NO, @"me.ymg.notepadrr.check.test-gpui-123"));
-    assert(!canConfigureMac([NSURL fileURLWithPath:@"/Volumes/NotepadRR 0.9.52 (73)/NotepadRR.app"], NO, identifier));
-    assert(!canConfigureMac([NSURL fileURLWithPath:@"/private/tmp/AppTranslocation/uuid/d/NotepadRR.app"], NO, identifier));
-    assert(canConfigureMac([NSURL fileURLWithPath:@"/Volumes/Work/Applications/NotepadRR.app"], NO, identifier));
-    assert(!beginTextSetup(settings, [NSURL fileURLWithPath:@"/Volumes/Setup/NotepadRR.app"]));
-    assert(!beginTextSetup(settings, [NSURL fileURLWithPath:@"/tmp/NotepadRR.app"]));
+    assert(!canConfigureMac(installed, NO, @"com.dnz.notepad.check.test-gpui-123"));
+    assert(!canConfigureMac([NSURL fileURLWithPath:@"/Volumes/DNZ Notepad 0.9.52 (73)/DNZ Notepad.app"], NO, identifier));
+    assert(!canConfigureMac([NSURL fileURLWithPath:@"/private/tmp/AppTranslocation/uuid/d/DNZ Notepad.app"], NO, identifier));
+    assert(canConfigureMac([NSURL fileURLWithPath:@"/Volumes/Work/Applications/DNZ Notepad.app"], NO, identifier));
+    assert(!beginTextSetup(settings, [NSURL fileURLWithPath:@"/Volumes/Setup/DNZ Notepad.app"]));
+    assert(!beginTextSetup(settings, [NSURL fileURLWithPath:@"/tmp/DNZ Notepad.app"]));
     assert(beginTextSetup(settings, installed));
     assert(!beginTextSetup(settings, installed));
     [settings removePersistentDomainForName:suite];
     [settings setBool:YES forKey:welcomeCompleted];
     assert(beginTextSetup(settings, [NSURL fileURLWithPath:[NSHomeDirectory()
-        stringByAppendingString:@"/Applications/NotepadRR.app"]]));
+        stringByAppendingString:@"/Applications/DNZ Notepad.app"]]));
     assert(!beginTextSetup(settings, installed));
     [settings removePersistentDomainForName:suite];
     // A fully configured installation skips onboarding, even on first launch.
