@@ -68,7 +68,7 @@ On an Intel Mac or Linux, or if you do not need the additions, NotepadRR is the 
 - Only the update check uses the network by itself, and it asks you first.
 - Unsaved text and backups are stored on your Mac as plain text. See [SECURITY.md](SECURITY.md) before you work with secrets.
 
-Report a vulnerability to **security@dnz.com.tr**, not in a public issue.
+Found a vulnerability? [Report it privately on GitHub](https://github.com/1kenz/dnz-notepad/security/advisories/new) if it is serious, otherwise [open a pull request](https://github.com/1kenz/dnz-notepad/pulls). See [SECURITY.md](SECURITY.md) for what to include.
 
 ## Build on macOS
 

@@ -2,8 +2,11 @@
 
 ## Reporting a vulnerability
 
-Email **security@dnz.com.tr** with a description, steps to reproduce and the affected version.
-Please do not open a public issue. We acknowledge reports within 3 business days.
+- **Serious, or not sure:** [report it privately on GitHub](https://github.com/1kenz/dnz-notepad/security/advisories/new). Only the maintainers can see it.
+- **Minor, or you have a fix that is safe to show:** [open a pull request](https://github.com/1kenz/dnz-notepad/pulls). Pull requests are public.
+
+Include a description, steps to reproduce and the affected version. Leave out passwords, keys and personal data.
+We acknowledge reports within 3 business days.
 
 ## Design
 
