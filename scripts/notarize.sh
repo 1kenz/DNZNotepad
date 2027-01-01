@@ -33,7 +33,7 @@ scripts/package-dmg.sh --developer-id "$identities" "$team" "${@:3}"
 info="$app/Contents/Info.plist"
 version=$(plutil -extract NRRReleaseVersion raw "$info")
 build=$(plutil -extract CFBundleVersion raw "$info")
-base="$name-$version-$build-$(lipo -archs "$app/Contents/MacOS/$name")"
+base="${name// /}-$version-$build-$(lipo -archs "$app/Contents/MacOS/$name")"
 signed="dist/$base-signed.dmg"
 final="dist/$base-notarized.dmg"
 mkdir -p target/notary

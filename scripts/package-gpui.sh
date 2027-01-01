@@ -36,6 +36,9 @@ else
     features=
     # Left over in a shell, it would put the diagnostics code into a release.
     unset NRR_DIAGNOSTICS
+    # Panic messages name source files. Keep the folders of the person who builds out of them.
+    # The last matching prefix wins. Cargo splits RUSTFLAGS at spaces, which a path may contain.
+    export CARGO_ENCODED_RUSTFLAGS="--remap-path-prefix=$HOME=/user"$'\x1f'"--remap-path-prefix=$PWD=/build"
 fi
 executable="${CARGO_TARGET_DIR:-gpui/target}/${triple:+$triple/}release/rspad-gpui"
 if [[ -n "${NRR_ORDER:-}" ]]; then
