@@ -55,8 +55,10 @@ pub(super) enum Op {
     Occurrence { all: bool, case: bool, whole: bool },
     SkipOccurrence,
     UndoOccurrence,
+    Format(Tool),
 }
 use Op::*;
+use rspad::formats::{self, Tool};
 use rspad::recovery::macros::{Step, TextCommand};
 
 // Keep the saved format independent of view-only and layout-dependent actions.
@@ -186,6 +188,47 @@ pub(super) fn editing_items() -> Vec<MenuItem> {
             MenuItem::action("Skip to Next Occurrence", Edit(SkipOccurrence)),
             MenuItem::action("Undo Last Occurrence Selection", Edit(UndoOccurrence)),
         ])),
+    ]
+}
+
+pub(super) fn format_items() -> Vec<MenuItem> {
+    let menu = |name: &'static str, tools: &[(&'static str, Tool)]| {
+        MenuItem::submenu(
+            Menu::new(name).items(
+                tools
+                    .iter()
+                    .map(|&(name, tool)| MenuItem::action(name, Edit(Format(tool)))),
+            ),
+        )
+    };
+    vec![
+        MenuItem::Separator,
+        menu(
+            "JSON",
+            &[
+                ("Format JSON", Tool::JsonFormat),
+                ("Minify JSON", Tool::JsonMinify),
+                ("Validate JSON", Tool::JsonCheck),
+                ("Escape JSON String", Tool::JsonEscape),
+                ("Unescape JSON String", Tool::JsonUnescape),
+            ],
+        ),
+        menu(
+            "XML",
+            &[
+                ("Format XML", Tool::XmlFormat),
+                ("Validate XML", Tool::XmlCheck),
+            ],
+        ),
+        menu(
+            "Encode and Decode",
+            &[
+                ("Base64 Encode", Tool::Base64Encode),
+                ("Base64 Decode", Tool::Base64Decode),
+                ("URL Encode", Tool::UrlEncode),
+                ("URL Decode", Tool::UrlDecode),
+            ],
+        ),
     ]
 }
 
@@ -408,7 +451,9 @@ fn transform(text: &Rope, selected: Range<usize>, op: Op, options: Options) -> O
             range = new_range;
             new_body
         }
-        MatchBrace(_) | Occurrence { .. } | SkipOccurrence | UndoOccurrence => return None,
+        MatchBrace(_) | Occurrence { .. } | SkipOccurrence | UndoOccurrence | Format(_) => {
+            return None;
+        }
         Duplicate => {
             let sep = if body.ends_with('\n') {
                 ""
@@ -551,6 +596,43 @@ fn transform(text: &Rope, selected: Range<usize>, op: Op, options: Options) -> O
     })
 }
 
+/// Replace exactly the selection, or the whole document without one.
+fn format_text(
+    text: &Rope,
+    selected: Range<usize>,
+    tool: Tool,
+    indent: &str,
+) -> Result<Option<Patch>, String> {
+    let range = if selected.is_empty() {
+        0..text.len()
+    } else {
+        selected.clone()
+    };
+    let eol = if text.lines_len() > 1 {
+        separator(text, text.line_start_offset(1))
+    } else {
+        "\n"
+    };
+    let body = text.slice(range.clone()).to_string();
+    let Some(replacement) = formats::apply(tool, &body, indent, eol)? else {
+        return Ok(None);
+    };
+    if replacement == body {
+        return Ok(None);
+    }
+    let end = range.start + replacement.len();
+    let selection = if selected.is_empty() {
+        0..0
+    } else {
+        range.start..end
+    };
+    Ok(Some(Patch {
+        range,
+        replacement,
+        selection,
+    }))
+}
+
 impl Pad {
     pub(super) fn transform(&mut self, op: Op, w: &mut Window, cx: &mut Context<Self>) {
         let Some(t) = self.tabs.get(self.active) else {
@@ -689,11 +771,37 @@ impl Pad {
         }
         let tab_width = tab_size.tab_size as u8;
         let job = cx.background_spawn(async move {
-            transform(&text, selection.clone(), op, options).map(|p| (p, selection))
+            let patch = match op {
+                Format(tool) => {
+                    let indent = if tab_size.hard_tabs {
+                        "\t".to_owned()
+                    } else {
+                        " ".repeat(tab_size.tab_size)
+                    };
+                    format_text(&text, selection.clone(), tool, &indent)
+                }
+                _ => Ok(transform(&text, selection.clone(), op, options)),
+            };
+            (patch, selection)
         });
         cx.spawn_in(w, async move |view, cx| {
-            let Some((patch, selected)) = job.await else {
-                return;
+            let (result, selected) = job.await;
+            let patch = match result {
+                Ok(Some(patch)) => patch,
+                Ok(None) if !matches!(op, Format(_)) => return,
+                unchanged => {
+                    let status = match unchanged {
+                        Err(message) => message,
+                        _ if matches!(op, Format(Tool::JsonCheck)) => "Valid JSON".into(),
+                        _ if matches!(op, Format(Tool::XmlCheck)) => "Valid XML".into(),
+                        _ => "Nothing to change".into(),
+                    };
+                    let _ = view.update(cx, |pad, cx| {
+                        pad.status = status;
+                        cx.notify();
+                    });
+                    return;
+                }
             };
             let _ = view.update_in(cx, |pad, w, cx| {
                 let Some(t) = pad.tabs.get(pad.active) else {
@@ -756,6 +864,26 @@ mod tests {
             assert!(out.get(p.selection).is_some());
         }
         out
+    }
+    #[test]
+    fn format_tools_use_the_selection_or_the_whole_document() {
+        use super::{Tool, format_text};
+        let text = Rope::from("x [1]\r\ny");
+        let p = format_text(&text, 2..5, Tool::JsonFormat, "  ")
+            .unwrap()
+            .unwrap();
+        assert_eq!((p.range, p.replacement.as_str()), (2..5, "[\r\n  1\r\n]"));
+        assert_eq!(p.selection, 2..11);
+        assert!(format_text(&text, 0..0, Tool::JsonFormat, "  ").is_err());
+        let p = format_text(&Rope::from("a b"), 1..1, Tool::UrlEncode, "")
+            .unwrap()
+            .unwrap();
+        assert_eq!((p.range, p.replacement.as_str()), (0..3, "a%20b"));
+        assert!(
+            format_text(&Rope::from("[]"), 0..0, Tool::JsonCheck, "")
+                .unwrap()
+                .is_none()
+        );
     }
     #[test]
     fn move_last_and_first_with_crlf() {
