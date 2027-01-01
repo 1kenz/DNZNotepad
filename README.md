@@ -10,11 +10,6 @@
 DNZ Notepad is a text editor for macOS with tabs, macros and the familiar Notepad++ menus. JSON, XML, Markdown
 and HTML tools are built in, so there are no plugins to install or trust.
 
-It is based on **[NotepadRR](https://github.com/0xymg/notepadrr)** by Yunus Melih Gözütok, who wrote nearly all of
-the editor. [What DNZ Notepad adds](#what-dnz-notepad-adds) is listed below.
-
-**Status:** in development. There is no ready-made download yet, so you build it yourself.
-
 ![Two files side by side in DNZ Notepad](docs/images/split.png)
 
 ## A tour
@@ -27,8 +22,8 @@ Format, minify and validate JSON and XML. Key order, duplicate keys and numbers 
 
 ### Read Markdown beside its source
 
-Press **⇧⌘V**. Headings, code and file paths have their own colors, and **Reading View** hides the source. HTML files
-open as a finished page in a window of their own. Neither preview loads anything from the internet.
+Press **⇧⌘V**. The page follows your typing, and headings, links, quotes, code and file paths have their own colors.
+**Reading View** hides the source when you only want to read.
 
 ![Markdown source on the left and the finished page on the right](docs/images/markdown.png)
 
@@ -46,21 +41,43 @@ open as a finished page in a window of their own. Neither preview loads anything
 
 ![The same two files in the dark theme](docs/images/dark.png)
 
-## What DNZ Notepad adds
+## Features
 
-| | NotepadRR 1.0.3 | DNZ Notepad |
-|---|---|---|
-| Tabs, split view, macros, comparison, large files, crash recovery | ✓ | ✓, from NotepadRR |
-| JSON and XML format and validation, Base64, URL encoding | | ✓ |
-| Markdown preview with colors, and reading view | | ✓ |
-| HTML, CSS and JavaScript preview | | ✓ |
-| Named tab groups | | ✓ |
-| Updates | Own update check | Signed feed, asks before the first check, never installs by itself |
-| Quick commands in the macOS menu bar | | ✓ |
-| Backup of the previous version on save | Optional | On by default |
-| Packages for Intel Macs and Linux | ✓ | Not offered |
+### Markdown reader
+- The finished page beside the source, updated while you type, or alone in **Reading View**
+- Separate colors for headings, links, quotes, code and file paths
+- Pictures from your project. Remote pictures are never loaded
+- Links to other Markdown files of the project open in the editor
 
-On an Intel Mac or Linux, or if you do not need the additions, NotepadRR is the better choice.
+### HTML, CSS and JavaScript preview
+- Right-click a tab and choose **HTML Preview** to see the finished page in its own window
+- Follows unsaved changes in the HTML, CSS, JavaScript and SVG files you have open
+- Phone, tablet and full width at a click
+- JavaScript stays off until you allow it, and the page cannot load anything from the network
+
+### Code and data tools
+- **JSON:** format, minify, validate, escape and unescape
+- **XML:** format and validate
+- **Base64 and URL:** encode and decode
+- Syntax colors for 171 modes, so code is easy to read
+- Everything runs on your Mac. A tool that finds an error leaves your text as it was
+
+### Folders and tabs
+- Folder sidebar with **⌘B**: one click opens a file, and you drag its edge to resize it
+- Tab groups with a name and one of five colors. Click the name to fold a group, drag tabs to add them
+- Groups come back when you reopen the app
+- The middle mouse button closes a tab
+- Drag the line between two files, or between source and page
+
+### On your Mac
+- Quick commands in the menu bar
+- A warm dark gray theme that is easier on the eyes than black
+- A backup of the previous version when you save, on by default
+- Signed updates that ask before the first check and never install by themselves
+
+### And the everyday editor
+Tabs, split view, macros, sessions, search and replace in folders, file comparison, a log viewer, large files,
+crash recovery and menus in 12 languages.
 
 ## Privacy and security
 
@@ -87,6 +104,10 @@ open "dist/gpui/DNZ Notepad.app"
 Tests: `cargo test --locked` for the core and `scripts/gpui.sh test` for the editor.
 
 ## License and credits
+
+DNZ Notepad is based on [NotepadRR](https://github.com/0xymg/notepadrr) 1.0.3 by Yunus Melih Gözütok, who wrote nearly
+all of the editor. Added here: the Markdown and HTML previews, the JSON, XML, Base64 and URL tools, tab groups, menu
+bar commands and signed updates.
 
 MIT. © 2026 Yunus Melih Gözütok for NotepadRR, © 2027 DNZ Security & Software for the additions. See
 [LICENSE](LICENSE), [UPSTREAM.md](UPSTREAM.md) and [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
