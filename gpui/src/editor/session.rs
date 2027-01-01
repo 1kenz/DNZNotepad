@@ -559,6 +559,7 @@ impl Pad {
             last.pinned = tab.pinned;
             last.read_only = tab.read_only;
             last.tab_color = tab.tab_color.filter(|color| *color < 5);
+            last.group = tab.tab_group.filter(|group| group.is_valid());
             last.output_encoding = tab.output_encoding;
             if dirty || last.file.is_none() {
                 last.classic_mac |= tab.classic_mac;
@@ -696,6 +697,7 @@ impl Pad {
                         pinned: tab.pinned,
                         read_only: tab.read_only,
                         tab_color: tab.tab_color,
+                        tab_group: tab.group.clone(),
                         scroll_y: Some(state.scroll_y_f64()),
                         bookmarks: tab.marked_rows(cx),
                         cursor: (pos.line, pos.character),

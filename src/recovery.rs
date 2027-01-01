@@ -39,6 +39,8 @@ pub struct Record<T> {
     pub pinned: bool,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub tab_color: Option<u8>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub tab_group: Option<TabGroup>,
     #[serde(default, skip_serializing_if = "std::ops::Not::not")]
     pub read_only: bool,
     #[serde(default, skip_serializing_if = "Option::is_none")]
@@ -49,6 +51,26 @@ pub struct Record<T> {
     pub cursor: (u32, u32),
     // None means reopen from disk. An empty draft is a real edit.
     pub draft: Option<T>,
+}
+
+/// A named group of tabs. Every member carries a copy, and the name identifies the group.
+#[derive(Serialize, Deserialize, Debug, Clone, PartialEq, Eq)]
+pub struct TabGroup {
+    pub name: String,
+    pub color: u8,
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub folded: bool,
+}
+
+impl TabGroup {
+    pub const MAX_NAME: usize = 120;
+
+    pub fn is_valid(&self) -> bool {
+        self.color < 5
+            && !self.name.trim().is_empty()
+            && self.name.len() <= Self::MAX_NAME
+            && !self.name.contains(char::is_control)
+    }
 }
 
 /// Indices follow the same tab order as Layout. A shared document has a
@@ -273,6 +295,7 @@ impl Store {
                         title: t.title,
                         pinned: t.pinned,
                         tab_color: t.tab_color.filter(|&c| c < 5),
+                        tab_group: t.tab_group.filter(TabGroup::is_valid),
                         read_only: t.read_only,
                         scroll_y: t.scroll_y,
                         wrap: t.wrap,
@@ -364,6 +387,7 @@ mod tests {
                     title: "Untitled 1".into(),
                     pinned: false,
                     tab_color: None,
+                    tab_group: None,
                     read_only: false,
                     scroll_y: None,
                     wrap: false,
@@ -381,6 +405,7 @@ mod tests {
                     title: "Untitled 2".into(),
                     pinned: false,
                     tab_color: None,
+                    tab_group: None,
                     read_only: false,
                     scroll_y: None,
                     wrap: true,
@@ -443,6 +468,13 @@ mod tests {
         state.tabs[0].pinned = true;
         state.tabs[0].crlf = true;
         state.tabs[0].tab_color = Some(2);
+        let group = |color| super::TabGroup {
+            name: "Ağ".into(),
+            color,
+            folded: true,
+        };
+        state.tabs[0].tab_group = Some(group(4));
+        state.tabs[1].tab_group = Some(group(5));
         state.tabs[0].read_only = true;
         state.tabs[1].scroll_y = Some(-225.5);
         let split = Layout::Split { left: 1, right: 0 };
@@ -464,6 +496,8 @@ mod tests {
         assert!(!state.windows[0].tabs[0].crlf);
         assert!(state.tabs[0].read_only);
         assert_eq!(state.tabs[0].tab_color, Some(2));
+        assert_eq!(state.tabs[0].tab_group, Some(group(4)));
+        assert_eq!(state.tabs[1].tab_group, None);
         assert_eq!(state.tabs[1].scroll_y, Some(-225.5));
         assert_eq!(state.windows[0].layout, Some(clone));
         assert_eq!(state.windows[0].tabs.len(), 2);

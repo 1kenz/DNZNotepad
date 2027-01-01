@@ -125,6 +125,8 @@ impl Pad {
         let pinned = !self.tabs[from].pinned;
         let to = if pinned { boundary } else { boundary - 1 };
         self.tabs[from].pinned = pinned;
+        // Pinned tabs have a place of their own.
+        self.tabs[from].group = None;
         self.active = move_tab(&mut self.tabs, from, from, to);
         self.frame.dirty = true;
         self.reveal_current_tab();

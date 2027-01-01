@@ -181,7 +181,7 @@ impl SessionFile {
             return Err("Session exceeds 4 MiB".into());
         }
         let result: Self =
-            serde_json::from_slice(data).map_err(|_| "Invalid NotepadRR session file")?;
+            serde_json::from_slice(data).map_err(|_| "Invalid DNZ Notepad session file")?;
         result.validate()?;
         Ok(result)
     }
@@ -290,6 +290,7 @@ impl SessionFile {
                 pinned: tab.pinned,
                 read_only: tab.read_only,
                 tab_color: tab.tab_color,
+                tab_group: None,
                 wrap: tab.wrap,
                 cursor: tab.cursor,
                 scroll_y: tab.scroll_y,
@@ -355,6 +356,7 @@ mod tests {
             pinned: true,
             read_only: true,
             tab_color: Some(2),
+            tab_group: None,
             wrap: true,
             scroll_y: Some(-45.),
             cursor: (2, 1),

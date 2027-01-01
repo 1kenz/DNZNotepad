@@ -350,6 +350,21 @@ impl Pad {
         w: &mut Window,
         cx: &mut Context<Self>,
     ) {
+        let active = self.active;
+        self.close_tabs(
+            |index, tab| group.includes(index, active, tab.pinned, tab.dirty()),
+            w,
+            cx,
+        );
+    }
+
+    /// Closes the chosen tabs one by one and asks about unsaved changes.
+    pub(super) fn close_tabs(
+        &mut self,
+        chosen: impl Fn(usize, &Tab) -> bool,
+        w: &mut Window,
+        cx: &mut Context<Self>,
+    ) {
         if self.loading() || self.busy() || self.replacing(cx) || self.panes.comparing() {
             self.status = "Finish file operations and close Compare first".into();
             cx.notify();
@@ -358,7 +373,7 @@ impl Pad {
         let mut batch = Batch::closing();
         for (index, tab) in self.tabs.iter().enumerate() {
             let id = tab.editor.entity_id();
-            if group.includes(index, self.active, tab.pinned, tab.dirty()) {
+            if chosen(index, tab) {
                 batch.pending.push_back((id, tab.revision));
             } else if index == self.active {
                 batch.restore = Some(id);
