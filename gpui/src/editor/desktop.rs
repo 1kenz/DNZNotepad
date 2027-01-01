@@ -51,6 +51,23 @@ pub(super) fn register(cx: &mut App) {
     .detach();
 }
 
+/// The window that commands from outside go to.
+pub(super) fn in_front(cx: &mut App, run: impl FnOnce(&mut Pad, &mut Window, &mut Context<Pad>)) {
+    let active = cx.active_window();
+    let entries = &cx.global::<Desktop>().windows;
+    let Some(entry) = entries
+        .iter()
+        .find(|entry| Some(entry.window) == active)
+        .or_else(|| entries.last())
+    else {
+        return;
+    };
+    let (window, view) = (entry.window, entry.view.clone());
+    let _ = window.update(cx, |_, w, cx| {
+        let _ = view.update(cx, |pad, cx| run(pad, w, cx));
+    });
+}
+
 // Decide before allocating a window. receive_item and focus_existing still
 // handle activation, line positions and monitoring in the owning window.
 fn needs_window(batch: &[Item], mut is_open: impl FnMut(&std::path::Path) -> bool) -> bool {
