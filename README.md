@@ -1,6 +1,7 @@
 <p align="center"><img src="docs/images/banner.jpg" alt="DNZ Notepad, a calm text editor for the Mac. A chameleon sleeps on a green stem."></p>
 
 <p align="center">
+  <a href="https://github.com/1kenz/dnz-releases/releases/tag/dnz-notepad-v0.1.0"><b>Download</b></a> ·
   <a href="https://1kenz.github.io/DNZNotepad/">Website</a> ·
   <a href="docs/guide.md">Guide</a> ·
   <a href="SECURITY.md">Security</a> ·
@@ -86,6 +87,14 @@ crash recovery and menus in 12 languages.
 - Unsaved text and backups are stored on your Mac as plain text. See [SECURITY.md](SECURITY.md) before you work with secrets.
 
 Found a vulnerability? [Report it privately on GitHub](https://github.com/1kenz/DNZNotepad/security/advisories/new) if it is serious, otherwise [open a pull request](https://github.com/1kenz/DNZNotepad/pulls). See [SECURITY.md](SECURITY.md) for what to include.
+
+## Install
+
+Download [DNZ Notepad 0.1.0](https://github.com/1kenz/dnz-releases/releases/tag/dnz-notepad-v0.1.0) for Macs with Apple silicon and macOS 14 or later. It is an early preview.
+
+1. Open the `.dmg` file and drag DNZ Notepad to Applications.
+2. Open it once. macOS blocks it, because this version is not notarized by Apple.
+3. If you trust the download, go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
 ## Build on macOS
 
