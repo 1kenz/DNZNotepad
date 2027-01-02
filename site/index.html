@@ -45,7 +45,7 @@ footer{margin-top:7rem;background:var(--deep);color:#dbe8d2;padding:3rem 0}foote
 <div class="scene"><svg viewBox="110 110 804 804" aria-hidden="true"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3fbb4"/><stop offset=".12" stop-color="#dfe85c"/><stop offset=".45" stop-color="#cbe34e"/><stop offset=".68" stop-color="#a5c41f"/><stop offset=".8" stop-color="#6c8f05"/><stop offset="1" stop-color="#4f7202"/></linearGradient></defs>
 <g transform="translate(840 353) rotate(-35.15)"><rect x="-5000" y="-22" width="8000" height="44" fill="url(#s)"/></g></svg><img src="assets/chameleon.webp" alt="A chameleon asleep on a green stem with a ladybird on its head" width="804" height="804"></div>
 <div class="copy"><h1>A text editor that stays calm</h1><p>Tabs, macros and the familiar Notepad++ menus on your Mac, with JSON, XML, Markdown and HTML tools already inside.</p>
-<div class="btns"><a class="btn a" href="#build">Build it from source</a><a class="btn b" href="https://github.com/1kenz/DNZNotepad">View the code</a></div></div>
+<div class="btns"><a class="btn a" href="https://github.com/1kenz/dnz-releases/releases/tag/dnz-notepad-v0.1.0">Download for Mac</a><a class="btn b" href="https://github.com/1kenz/DNZNotepad">View the code</a></div></div>
 </div></header>
 <div class="wrap window"><img src="assets/split.webp" width="1800" height="1145" alt="DNZ Notepad with a JSON file and a TypeScript file side by side"></div>
 <main><section id="features"><div class="wrap"><h2>Everything you open, easy to read</h2><p class="lead">Code, Markdown, web pages and data files, each shown the way it makes sense.</p><div class="feat">
@@ -63,7 +63,7 @@ footer{margin-top:7rem;background:var(--deep);color:#dbe8d2;padding:3rem 0}foote
 <div class="night"><div class="wrap"><h2>It changes colour at night</h2><p class="lead">Light, dark, or whatever your Mac is set to. Syntax colours for 171 modes, menus in 12 languages.</p><img class="shot" src="assets/dark.webp" alt="The same two files in the dark theme" loading="lazy"></div></div>
 <section id="privacy"><div class="wrap wont"><div><h2>What it leaves alone</h2><p class="lead">Your files hold passwords, logs and half-finished thoughts. The editor treats them that way.</p></div><dl>
 <div><dt>No plugins to trust</dt><dd>The functions you need most are built in. The editor cannot load plugins.</dd></div><div><dt>No telemetry</dt><dd>It works offline. Only the update check uses the network by itself, and it asks you first.</dd></div><div><dt>No surprise installs</dt><dd>Updates are signed with a hardware key and checked before you see them. You click install.</dd></div></dl></div></section>
-<section id="build"><div class="wrap pair"><div><h2>Build it on your Mac</h2><p class="lead">You need a Mac with Apple silicon and macOS 14 or later, Rust 1.95, Python 3 and the full version of Xcode.</p></div><pre tabindex="0">git clone https://github.com/1kenz/DNZNotepad
+<section id="build"><div class="wrap pair"><div><h2>Build it on your Mac</h2><p class="lead">Or <a href="https://github.com/1kenz/dnz-releases/releases/tag/dnz-notepad-v0.1.0">download the early preview</a>, and allow it once under System Settings, Privacy &amp; Security, because Apple has not notarized it. To build, you need a Mac with Apple silicon and macOS 14 or later, Rust 1.95, Python 3 and the full version of Xcode.</p></div><pre tabindex="0">git clone https://github.com/1kenz/DNZNotepad
 cd DNZNotepad
 xcodebuild -downloadComponent MetalToolchain
 scripts/fetch.sh
